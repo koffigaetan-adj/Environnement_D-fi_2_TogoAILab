@@ -1,0 +1,21 @@
+Le problème
+Le Togo a pour ambition de garantir l'accès à l'électricité pour tous d'ici 2030, tout en développant les énergies propres et en protégeant son environnement. Aujourd'hui, la situation présente un contraste important : si les villes sont bien électrifiées, les campagnes restent en retard. De plus, une très grande majorité des ménages utilise encore le bois de chauffe et le charbon de bois pour cuisiner, ce qui fragilise nos forêts face à des températures en hausse.
+
+
+
+ À l'aide des 6 jeux de données fournis (accès à l'électricité, météo, pollution, sources d'énergie et forêts), créez un tableau de bord interactif et proposez des solutions concrètes pour apporter l'électricité dans les villages, développer les énergies propres et protéger nos forêts.
+
+Objectifs
+Analyser l'accès à l'électricité : Comparer l'évolution de l'accès à l'électricité entre les villes et les villages et mesurer la fiabilité du réseau (coupures).
+Évaluer la consommation d'énergie des ménages : Mesurer la dépendance au bois et au charbon de bois pour la cuisson et son impact sur le recul des forêts.
+Dresser le bilan des émissions polluantes : Analyser les rejets de gaz (CO2, méthane, etc.) du secteur de l'énergie par rapport aux autres secteurs (industrie, agriculture, déchets).
+Observer les variations du climat : Analyser l'évolution des températures du Sud au Nord du Togo (10 villes) et comprendre le lien avec les besoins en énergie.
+Cartographier les aires protégées : Situer les 53 forêts classées et zones protégées pour repérer les zones naturelles les plus vulnérables.
+Formuler des recommandations pratiques : Proposer des actions concrètes pour installer des panneaux solaires dans les villages, encourager les modes de cuisson propres (gaz/foyers améliorés) .
+Livrables attendus
+Un tableau de bord interactif (.zip) : Réalisé avec Power BI (.pbix) ou Python.
+Un rapport PowerPoint (maximum 10 diapositives) expliquant les analyses effectuées, les résultats obtenus et les recommandations stratégiques.
+
+Ergonomie, clarté visuelle et facilité de navigation dans le dashboard.
+Pertinence des analyses, compréhension des données et qualité des conclusions.
+Richesse des interactions, filtres disponibles et fluidité d’utilisation du dashboard.

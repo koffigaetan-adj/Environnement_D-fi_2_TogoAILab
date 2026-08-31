@@ -1,0 +1,13 @@
+# pandas 3.x importe pyarrow au chargement ; pyarrow est bloque par Windows
+# Smart App Control sur le poste de dev -> on reste en 2.x et on desinstalle
+# pyarrow apres coup s'il est retire par pip (streamlit le liste en dep).
+pandas>=2.2,<3
+numpy
+streamlit>=1.30
+plotly>=5.18
+kaleido>=1          # export PNG des figures Plotly (Chrome/Edge systeme requis)
+geopandas
+shapely
+pydeck
+openpyxl
+jupyter
