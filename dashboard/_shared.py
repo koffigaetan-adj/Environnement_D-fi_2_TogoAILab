@@ -35,8 +35,8 @@ LOGO = ASSETS / "togo_armoiries.png"        # armoiries pleine hauteur (barre la
 AUTHOR_NAME = "Gaëtan Adjaï"
 GITHUB_URL = "https://github.com/koffigaetan-adj"
 LINKEDIN_URL = "https://www.linkedin.com/in/gaetanadjai/"
-REPO_URL = "https://github.com/koffigaetan-adj"   # TODO : URL du dépôt du projet
-PPTX_URL = ""                                     # TODO : lien vers le rapport d'analyse .pptx
+REPO_URL = "https://github.com/koffigaetan-adj/Environnement_D-fi_2_TogoAILab"
+PPTX_URL = "https://canva.link/wf65lgpc2p7e9bu"   # rapport d'analyse (présentation en ligne)
 
 # Hauteur unique pour tous les graphiques (hors cartes)
 CHART_H = 360
@@ -81,9 +81,9 @@ _TOGO_SVG_URI = _togo_svg_uri()
 
 _CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
 
-/* Polices : Poppins pour les titres, Inter pour le corps (Fraunces réservé au logo) */
+/* Polices : Poppins pour les titres et les menus, Inter pour le corps */
 :root { --accent: #044E56; }
 html, body, [class*="css"], .stMarkdown, p, li, td, th, label, input, button,
 [data-testid="stMetricValue"], [data-testid="stMetricLabel"], [data-testid="stCaptionContainer"] {
@@ -110,27 +110,46 @@ h1, h2, h3, h4, [data-testid="stHeading"] {
 }
 @keyframes splashout { to { opacity: 0; visibility: hidden; } }
 
-/* Bandeau natif Streamlit : fin, vert translucide + flou */
+/* Bandeau natif Streamlit : fin, vert #006A4E + flou */
 [data-testid="stHeader"] {
     height: 2.8rem;
-    background: rgba(0, 106, 78, 0.72);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(0, 106, 78, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 [data-testid="stHeader"] button, [data-testid="stHeader"] svg {
     color: #FFFFFF !important; fill: #FFFFFF !important;
 }
 
-/* Barre latérale non repliable : contrôles de collapse masqués */
+/* Barre latérale NON repliable.
+   1) On masque le bouton « replier » (flèche dans l'en-tête).
+   2) On neutralise la poignée de redimensionnement du bord droit.
+   3) On force la barre à rester ouverte et à pleine largeur même si un
+      repli est déclenché : ainsi personne ne peut se retrouver bloqué. */
 [data-testid="stSidebarCollapseButton"],
-[data-testid="stSidebarCollapsedControl"],
-[data-testid="collapsedControl"],
-[data-testid="stExpandSidebarButton"] { display: none !important; }
+[data-testid="stSidebarHeader"] button,
+section[data-testid="stSidebar"] button[kind="headerNoPadding"],
+button[aria-label="Close sidebar"],
+button[aria-label="Collapse sidebar"] { display: none !important; }
+
+section[data-testid="stSidebar"] > span,
+section[data-testid="stSidebar"] [style*="col-resize"] {
+    display: none !important; pointer-events: none !important;
+}
+
+section[data-testid="stSidebar"],
+section[data-testid="stSidebar"][aria-expanded="false"] {
+    min-width: 240px !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    left: 0 !important;
+    visibility: visible !important;
+}
 
 [data-testid="stMain"] .block-container { padding-top: 3rem; }
 
 section[data-testid="stSidebar"] > div:first-child {
-    background: linear-gradient(180deg, #006D5A 0%, #047592 100%);
+    background: #006A4E;
 }
 section[data-testid="stSidebar"] * { color: #EAF7F4 !important; }
 section[data-testid="stSidebar"] a:hover { color: #FFFFFF !important; }
@@ -149,10 +168,21 @@ h2, h3 { color: #044E56; }
 [data-testid="stLogo"] img, [data-testid="stSidebarLogo"] img {
     height: 40px !important; width: auto !important; max-width: none !important;
 }
-[data-testid="stSidebarHeader"]::after {
+/* Le logo ET le nom du site pointent vers l'accueil. Streamlit ne rend
+   l'élément cliquable `stLogoLink` que hors de la page d'accueil ; sur
+   l'accueil, le logo est un simple <div> et le nom est posé sur l'en-tête.
+   On force le même alignement (flex + centré) dans les deux cas. */
+[data-testid="stSidebarHeader"] [data-testid="stLogoLink"],
+[data-testid="stSidebarHeader"] > div:not([data-testid="stLogoSpacer"]) {
+    display: flex !important; flex-direction: row !important;
+    align-items: center; gap: 12px; cursor: pointer; text-decoration: none;
+}
+[data-testid="stSidebarHeader"] img { display: block; }
+[data-testid="stSidebarHeader"] [data-testid="stLogoLink"]::after,
+[data-testid="stSidebarHeader"]:not(:has([data-testid="stLogoLink"]))::after {
     content: "Togo \\00B7 \\00C9nergie,\\A Climat & For\\00EAts";
     white-space: pre-line;
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Poppins', system-ui, 'Segoe UI', sans-serif;
     font-size: .84rem; font-weight: 700; line-height: 1.22;
     color: #FFFFFF;
 }
@@ -165,8 +195,12 @@ h2, h3 { color: #044E56; }
     transition: background .12s ease;
 }
 [data-testid="stSidebarNav"] a span,
+[data-testid="stSidebarNav"] a p { color: #EAF7F4 !important; }
+/* Police Poppins sur le libellé uniquement : surtout PAS sur l'icône
+   (span.stIconMaterial), sinon la ligature Material se transforme en texte. */
+[data-testid="stSidebarNav"] a span:not([data-testid="stIconMaterial"]),
 [data-testid="stSidebarNav"] a p {
-    color: #EAF7F4 !important;
+    font-family: 'Poppins', system-ui, 'Segoe UI', sans-serif !important;
     font-size: .85rem !important;
     font-weight: 500 !important;
     letter-spacing: .01em;
@@ -178,9 +212,10 @@ h2, h3 { color: #044E56; }
 [data-testid="stSidebarNav"] a[aria-current="page"] span,
 [data-testid="stSidebarNav"] a[aria-current="page"] p { font-weight: 700 !important; }
 [data-testid="stSidebarNav"] a [data-testid="stIconMaterial"] {
-    color: #EAF7F4 !important; font-size: 1.15rem;
+    font-family: 'Material Symbols Rounded' !important;
+    color: #EAF7F4 !important; font-size: 1.15rem !important;
 }
-[data-testid="stSidebarNavSeparator"] { border-color: rgba(255,255,255,.22); }
+[data-testid="stSidebarNavSeparator"] { display: none !important; }
 section[data-testid="stSidebar"] .stMarkdown,
 section[data-testid="stSidebar"] label,
 section[data-testid="stSidebar"] p { color: #EAF7F4 !important; }
@@ -206,6 +241,15 @@ section[data-testid="stSidebar"] p { color: #EAF7F4 !important; }
 [data-testid="stMetricValue"] { color: #044E56; font-weight: 750; font-size: 1.9rem; }
 [data-testid="stMetricDelta"] svg { display: none; }
 [data-testid="stMetricDelta"] { color: #5B6B6A; font-size: .84rem; }
+
+/* Slider « frise chronologique » : le rouge Streamlit vire vers l'accent
+   chaud de la page (hue-rotate préserve la limite rempli / non-rempli ;
+   le gris de la piste, désaturé, n'est pas affecté). */
+[data-testid="stSlider"] [data-baseweb="slider"] {
+    filter: hue-rotate(30deg) saturate(.82) brightness(.92);
+}
+[data-testid="stSlider"] [role="slider"] { box-shadow: none !important; }
+[data-testid="stSliderThumbValue"] { font-weight: 700; }
 
 /* Chaque graphique dans une carte, comme les KPI (pas de barre de défilement) */
 [data-testid="stPlotlyChart"] {
@@ -314,7 +358,24 @@ def fnum(x, decimals: int = 0, unit: str = "") -> str:
 
 
 def download_buttons(*, report: bool = True) -> None:
-    """Boutons de téléchargement des données traitées (+ rapport)."""
+    """Boutons de téléchargement des rapports puis des données traitées."""
+    if report:
+        st.markdown("**Rapports**")
+        reps = [
+            ("Rapport_Defi2_Togo.pdf", "application/pdf", ":material/picture_as_pdf:"),
+            ("Rapport_Defi2_Togo.pptx",
+             "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+             ":material/slideshow:"),
+            ("rapport_powerpoint.txt", "text/plain", ":material/description:"),
+        ]
+        rc = st.columns(3)
+        for i, (name, mime, icon) in enumerate(reps):
+            p = ROOT / "reports" / name
+            if p.exists():
+                rc[i].download_button(name, p.read_bytes(), file_name=name, mime=mime,
+                                      icon=icon, key=f"dl_rep_{name}")
+        st.markdown("**Données traitées** (`data/processed/`)")
+
     files = sorted(PROC.glob("*.csv")) + sorted(PROC.glob("*.geojson"))
     cols = st.columns(3)
     for i, p in enumerate(files):
@@ -323,12 +384,6 @@ def download_buttons(*, report: bool = True) -> None:
             mime="application/json" if p.suffix == ".geojson" else "text/csv",
             icon=":material/download:", key=f"dl_{p.name}",
         )
-    if report:
-        rp = ROOT / "reports" / "rapport_powerpoint.txt"
-        if rp.exists():
-            st.download_button("rapport_powerpoint.txt", rp.read_bytes(),
-                               file_name="rapport_powerpoint.txt", mime="text/plain",
-                               icon=":material/description:", key="dl_report")
 
 
 @st.cache_data(show_spinner=False)

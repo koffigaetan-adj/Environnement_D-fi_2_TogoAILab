@@ -25,7 +25,8 @@ elec = acces[acces.indicateur == "electricite"].copy()
 piv = elec.pivot(index="annee", columns="zone", values="valeur")
 d = demo.set_index("annee")
 
-an = st.select_slider("Année de référence des indicateurs", options=list(piv.index),
+sc, _ = st.columns([2, 3])
+an = sc.select_slider("Année de référence", options=list(piv.index),
                       value=int(piv.index.max()), key="elec_annee")
 prev = piv.loc[piv.index[0]]
 

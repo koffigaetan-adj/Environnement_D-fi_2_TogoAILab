@@ -32,7 +32,7 @@ st.markdown(
     <div class="hero">
       <p>Électrifier les villages, développer les énergies propres et protéger les forêts classées.<br>
       <b>Le fil rouge de ce diagnostic : le déficit est rural, concentré au Nord, et il se paie sur la forêt.</b></p>
-      <span class="badge">Défi 2 · analyses 02 → 07</span>
+      <span class="badge">Environnement | Défi 2</span>
     </div>
     """,
     unsafe_allow_html=True,
@@ -91,7 +91,7 @@ with right:
     for col, big, txt in CLES:
         st.markdown(
             f"<div style='display:flex;gap:12px;align-items:baseline;background:#F7FAFA;"
-            f"border-left:4px solid {col};border-radius:8px;padding:8px 14px;margin-bottom:8px'>"
+            f"border:1px solid #E4EAE9;border-radius:10px;padding:9px 15px;margin-bottom:8px'>"
             f"<span style='font-family:Poppins,sans-serif;font-weight:700;font-size:1.1rem;"
             f"color:{col};min-width:96px'>{big}</span>"
             f"<span style='font-size:.9rem;color:#33403F'>{txt}</span></div>",

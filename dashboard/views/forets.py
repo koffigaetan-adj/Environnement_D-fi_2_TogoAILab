@@ -34,10 +34,10 @@ st.markdown("<div class='takeaway'>L'effort de conservation est <b>concentré da
             "<b>quasi absent là où la pression climatique est la plus forte</b> : le Nord.</div>",
             unsafe_allow_html=True)
 
-fc1, fc2 = st.columns([2, 3])
-regions = fc1.multiselect("Filtrer par région", sorted(forets.region.unique()),
+fc1, fc2 = st.columns(2)
+regions = fc1.multiselect("Filtrer par région (carte de gauche)", sorted(forets.region.unique()),
                           default=sorted(forets.region.unique()), key="forets_regions")
-cible_nom = fc2.selectbox("Localiser une forêt sur la carte", ["-"] + sorted(forets.nom),
+cible_nom = fc2.selectbox("Localiser une forêt (carte de gauche)", ["-"] + sorted(forets.nom),
                           key="forets_recherche")
 sel = forets[forets.region.isin(regions)]
 if sel.empty:

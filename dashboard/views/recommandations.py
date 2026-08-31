@@ -152,10 +152,9 @@ axe(5, "Fiabiliser les données et le pilotage", "insights",
 
 st.divider()
 st.subheader("Tester ces cibles")
-st.markdown(
-    "La page **:material/trending_up: Simulation 2030** permet de faire varier l'effort sur chaque "
-    "axe et de visualiser la cible atteinte en 2030 : trajectoire « au fil de l'eau » vs « avec effort »."
-)
+st.page_link("views/simulation.py", icon=":material/trending_up:",
+             label="**Simulation 2030** : faire varier l'effort sur chaque axe")
+st.caption("Trajectoire « au fil de l'eau » vs « avec effort » pour chacune des cibles ci-dessus.")
 
 st.divider()
 st.subheader("Indicateurs de suivi proposés")
@@ -178,7 +177,5 @@ cc2.markdown(
 | Superficie classée : Savanes | 92 km² | **en hausse** |
 """
 )
-st.info("Détail complet : `notebooks/07_synthese_recommandations.ipynb` · `reports/rapport_powerpoint.txt` "
-        "(téléchargeable depuis la page Méthodologie).")
 source("Synthèse des analyses · articulation avec les orientations nationales "
        "(accès universel 2030, électrification décentralisée type CIZO / AT2ER, solaire de Blitta, reboisement MERF)")

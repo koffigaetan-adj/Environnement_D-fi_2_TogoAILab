@@ -15,14 +15,14 @@ set_accent("methodo")
 st.title(":material/menu_book: Méthodologie, sources & données")
 st.caption("D'où viennent les chiffres, ce que couvrent les séries, et ce qu'elles ne permettent pas de dire.")
 
-lc1, lc2, lc3 = st.columns(3)
-lc1.link_button("Code source sur GitHub", REPO_URL or GITHUB_URL,
+lc1, lc2 = st.columns(2)
+lc1.link_button("Code source (GitHub)", REPO_URL or GITHUB_URL,
                 icon=":material/code:", use_container_width=True)
-if PPTX_URL:
-    lc2.link_button("Rapport d'analyse (PPTX)", PPTX_URL,
-                    icon=":material/slideshow:", use_container_width=True)
-lc3.link_button("Profil de l'auteur", GITHUB_URL,
-                icon=":material/person:", use_container_width=True)
+lc2.link_button("Rapport d'analyse (présentation en ligne)", PPTX_URL or REPO_URL or GITHUB_URL,
+                icon=":material/slideshow:", use_container_width=True,
+                disabled=not PPTX_URL, help=None if PPTX_URL else "Lien à ajouter")
+st.caption("Deux rapports : le **rapport d'analyse** est la présentation (PPTX) ; le **rapport "
+           "détaillé** est le PDF (couverture + une section par analyse).")
 
 st.subheader("Sources et couverture")
 st.markdown(
@@ -81,5 +81,5 @@ st.markdown(
 
 st.divider()
 st.subheader("Télécharger les données")
-st.caption("Fichiers `data/processed/` (produits par `notebooks/01_nettoyage_export.ipynb`) et le rapport.")
-download_buttons()
+st.caption("Les 12 fichiers `data/processed/`, produits par `notebooks/01_nettoyage_export.ipynb`.")
+download_buttons(report=False)
