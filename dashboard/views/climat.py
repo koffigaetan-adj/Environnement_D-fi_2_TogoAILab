@@ -95,7 +95,10 @@ with c4:
     cr["mois_lbl"] = cr.mois.map(lambda m: MOIS[m - 1])
     fig = px.line(cr, x="mois_lbl", y="valeur_moy", color="region", color_discrete_map=REG_COLORS,
                   category_orders={"mois_lbl": MOIS}, labels={"valeur_moy": "T° max moyenne (°C)", "mois_lbl": "", "region": ""})
-    apply_theme(fig, "Saison sèche : pic de mars, du Sud au Nord")
+    apply_theme(fig, "Cycle annuel : pic de mars")
+    # colonne étroite : légende sous le graphique pour ne pas chevaucher le titre
+    fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="left", x=0),
+                      margin=dict(t=52, b=82))
     show(fig)
     interpret(
         "Ce que montre le graphique",
