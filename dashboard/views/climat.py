@@ -9,7 +9,8 @@ import numpy as np  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, REG_COLORS, apply_theme, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, REG_COLORS, apply_theme, fnum, interpret,  # noqa: E402
+                     load, show, source)
 
 set_accent("climat")
 from src.viz import VILLES_REGION, VILLES_SUD_NORD  # noqa: E402
@@ -27,8 +28,8 @@ g["amplitude"] = g["max"] - g["min"]
 gi = g.set_index("ville")
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Côte (Lomé)", f"{gi.loc['Lomé', 'max']:.0f} °C", "T° max moyenne")
-k2.metric("Savanes (Mango)", f"{gi.loc['Mango', 'max']:.0f} °C", "+3 °C vs la côte")
+k1.metric("Côte (Lomé)", fnum(gi.loc['Lomé', 'max'], 0, "°C"), "T° max moyenne")
+k2.metric("Savanes (Mango)", fnum(gi.loc['Mango', 'max'], 0, "°C"), "+3 °C vs la côte")
 k3.metric("Pic pré-mousson", "≈ 40 °C", "Mango, Dapaong : fév-mars")
 k4.metric("Amplitude jour/nuit", "7,5 → 13 °C", "côte → Nord")
 
@@ -117,7 +118,9 @@ with c5:
                   labels={"valeur": "°C (moyenne nationale)", "annee": "", "mesure": ""})
     for mes, sub in ann.groupby("mesure"):
         sl = np.polyfit(sub.annee, sub.valeur, 1)[0]
-        fig.add_annotation(x=2019, y=sub.valeur.iloc[-1], text=f"{sl:+.02f} °C/an", showarrow=False, xshift=42, font=dict(size=10))
+        fig.add_annotation(x=2019, y=sub.valeur.iloc[-1],
+                           text=f"{'+' if sl >= 0 else '−'}{fnum(abs(sl), 2)} °C/an",
+                           showarrow=False, xshift=42, font=dict(size=10))
     fig.update_yaxes(range=[20, 35])
     apply_theme(fig, "Évolution 2013-2019 (série courte)")
     show(fig)
@@ -164,9 +167,9 @@ if len(duo) >= 2:
            .groupby("ville").valeur_moy.agg(["mean", "min", "max"]).round(1))
     interpret("Lecture",
               "superposition des climatologies mensuelles. Sur l'année, l'écart de température "
-              f"maximale moyenne entre <b>{duo[0]}</b> ({ecs.loc[duo[0], 'mean']} °C) et "
-              f"<b>{duo[1]}</b> ({ecs.loc[duo[1], 'mean']} °C) est de "
-              f"<b>{abs(ecs.loc[duo[0], 'mean'] - ecs.loc[duo[1], 'mean']):.1f} °C</b> ; il se creuse "
+              f"maximale moyenne entre <b>{duo[0]}</b> ({fnum(ecs.loc[duo[0], 'mean'], 1)} °C) et "
+              f"<b>{duo[1]}</b> ({fnum(ecs.loc[duo[1], 'mean'], 1)} °C) est de "
+              f"<b>{fnum(abs(ecs.loc[duo[0], 'mean'] - ecs.loc[duo[1], 'mean']), 1)} °C</b> ; il se creuse "
               "surtout en saison sèche (déc-mars) et se referme pendant la mousson.")
 else:
     st.info("Sélectionnez au moins deux villes.")

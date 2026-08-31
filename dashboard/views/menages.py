@@ -9,7 +9,8 @@ import pandas as pd  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, apply_theme, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
+                     show, source)
 
 set_accent("menages")
 
@@ -27,10 +28,12 @@ cp = acces[acces.indicateur == "cuisson_propre"].pivot(index="annee", columns="z
 perte_an = foret.perte_cumulee_km2.iloc[-1] / (foret.annee.iloc[-1] - foret.annee.iloc[0])
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Ménages au bois / charbon", f"{lig.loc[2017]:.0f} %", "en 2017")
+k1.metric("Ménages au bois / charbon", fnum(lig.loc[2017], unit="%"), "en 2017")
 k2.metric("GPL / gaz", "9 %", "électricité : 0,3 %")
-k3.metric("Cuisson propre : villages", f"{cp.loc[2022, 'rural']:.1f} %", f"villes {cp.loc[2022, 'urbain']:.0f} %")
-k4.metric("Recul de la forêt", f"~{perte_an:.0f} km²/an", f"−{foret.perte_cumulee_km2.iloc[-1]:.0f} km² depuis 1990")
+k3.metric("Cuisson propre : villages", fnum(cp.loc[2022, 'rural'], 1, "%"),
+          f"villes {fnum(cp.loc[2022, 'urbain'])} %")
+k4.metric("Recul de la forêt", f"~{fnum(perte_an)} km²/an",
+          f"−{fnum(foret.perte_cumulee_km2.iloc[-1])} km² depuis 1990")
 
 st.markdown("<div class='takeaway'>La transition de la cuisson <b>n'a pas commencé hors des villes</b> : le milieu "
             "rural a un meilleur accès à l'électricité (25 %) qu'à une cuisson propre (0,9 %).</div>",
@@ -114,8 +117,8 @@ with c5:
     fig.update_traces(line_color=PALETTE["foret"], fillcolor="rgba(46,125,70,0.15)")
     for an in (foret.annee.iloc[0], foret.annee.iloc[-1]):
         v = float(foret.loc[foret.annee == an, "surface_km2"].iloc[0])
-        fig.add_annotation(x=an, y=v, text=f"{v:,.0f} km²".replace(",", " "), showarrow=True, arrowhead=2, ay=-22)
-    apply_theme(fig, f"La forêt recule : −{foret.perte_cumulee_km2.iloc[-1]:,.0f} km² depuis 1990".replace(",", " "))
+        fig.add_annotation(x=an, y=v, text=f"{fnum(v)} km²", showarrow=True, arrowhead=2, ay=-22)
+    apply_theme(fig, f"La forêt recule : −{fnum(foret.perte_cumulee_km2.iloc[-1])} km² depuis 1990")
     show(fig)
     interpret(
         "Ce que montre le graphique",
@@ -129,7 +132,7 @@ with c6:
     kg = st.slider("Consommation de bois (kg / personne / jour)", 0.5, 1.5, 1.0, 0.1,
                    help="Déplacez le curseur : l'estimation ci-dessous se met à jour.")
     mt = pop_rurale * kg * 365 / 1e9
-    st.metric("Bois-énergie prélevé (estimation)", f"≈ {mt:.2f} Mt/an", f"{kg:.1f} kg/personne/jour")
+    st.metric("Bois-énergie prélevé (estimation)", f"≈ {fnum(mt, 2)} Mt/an", f"{fnum(kg, 1)} kg/personne/jour")
     xs = [round(0.5 + 0.1 * i, 1) for i in range(11)]
     courbe = pd.DataFrame({"kg": xs, "mt": [pop_rurale * x * 365 / 1e9 for x in xs]})
     fig = px.line(courbe, x="kg", y="mt", markers=True,
@@ -137,15 +140,15 @@ with c6:
     fig.update_traces(line_color="#8C6239")
     fig.add_scatter(x=[kg], y=[mt], mode="markers", showlegend=False,
                     marker=dict(size=16, color="#5B3A1E"))
-    fig.add_annotation(x=kg, y=mt, text=f"{mt:.2f} Mt", showarrow=True, arrowhead=2, ay=-28)
+    fig.add_annotation(x=kg, y=mt, text=f"{fnum(mt, 2)} Mt", showarrow=True, arrowhead=2, ay=-28)
     apply_theme(fig, "Prélèvement selon l'hypothèse retenue")
     show(fig)
     interpret(
         "Comment lire ce curseur",
-        f"on multiplie la population rurale 2021 (<b>{pop_rurale / 1e6:.1f} M</b>) par une "
+        f"on multiplie la population rurale 2021 (<b>{fnum(pop_rurale / 1e6, 1)} M</b>) par une "
         "consommation quotidienne de bois par personne : la <b>fourchette FAO</b> pour l'Afrique "
         f"subsaharienne va de 0,5 à 1,5 kg/j. Le point noir suit votre hypothèse : à "
-        f"<b>{kg:.1f} kg/j</b>, le prélèvement est de <b>≈ {mt:.2f} Mt de bois par an</b>. "
+        f"<b>{fnum(kg, 1)} kg/j</b>, le prélèvement est de <b>≈ {fnum(mt, 2)} Mt de bois par an</b>. "
         "Même l'hypothèse basse donne près d'un million de tonnes : l'ordre de grandeur, à lui seul, "
         "explique pourquoi la forêt ne peut pas suivre.",
     )

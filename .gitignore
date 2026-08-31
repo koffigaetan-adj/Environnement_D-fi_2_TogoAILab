@@ -6,8 +6,6 @@ venv/
 .env
 .streamlit/secrets.toml
 
-# donnees generees : on garde le dossier, pas les fichiers
-data/processed/*
-!data/processed/.gitkeep
-.venv/
-venv/
+# Les sorties data/processed/ SONT versionnées : le dashboard en dépend au
+# démarrage et Streamlit Cloud ne peut pas exécuter les notebooks.
+# Elles restent régénérables via notebooks/01_nettoyage_export.ipynb.

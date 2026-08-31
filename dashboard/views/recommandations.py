@@ -8,7 +8,8 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, apply_theme, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
+                     show, source)
 
 set_accent("recommandations")
 
@@ -36,9 +37,9 @@ for i, (label, r, u) in enumerate(pairs):
     fig.add_scatter(x=[r, u], y=[label, label], mode="lines", line=dict(color="#D0D5DD", width=7),
                     showlegend=False, hoverinfo="skip")
     fig.add_scatter(x=[r], y=[label], mode="markers+text", marker=dict(size=20, color=PALETTE["rural"]),
-                    text=[f"{r:.1f} %"], textposition="bottom center", name="Villages", showlegend=(i == 0))
+                    text=[f"{fnum(r, 1)} %"], textposition="bottom center", name="Villages", showlegend=(i == 0))
     fig.add_scatter(x=[u], y=[label], mode="markers+text", marker=dict(size=20, color=PALETTE["urbain"]),
-                    text=[f"{u:.0f} %"], textposition="top center", name="Villes", showlegend=(i == 0))
+                    text=[f"{fnum(u)} %"], textposition="top center", name="Villes", showlegend=(i == 0))
 fig.update_xaxes(range=[-6, 106], ticksuffix=" %", title="% de la population : 2022")
 apply_theme(fig, "")
 show(fig)

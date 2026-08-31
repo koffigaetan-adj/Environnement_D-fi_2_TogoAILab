@@ -9,7 +9,8 @@ import pandas as pd  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, apply_theme, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
+                     show, source)
 
 set_accent("ges")
 
@@ -35,9 +36,10 @@ co2e_energie = agg.loc[agg.secteur_court == "Énergie", "part"].iloc[0]
 
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Poste n°1 (masse)", "AFAT : 88 %", "déforestation, feux, sols")
-k2.metric("Part énergie : masse", f"{masse_energie:.0f} %")
-k3.metric("Part énergie : en CO₂e", f"~{co2e_energie:.0f} %", "GWP 100 ans")
-k4.metric("CO₂ du secteur électrique", f"{ge[ge.gaz == 'CO2'].valeur_mt_co2e.iloc[-1]:.2f} Mt", "2022 · négligeable")
+k2.metric("Part énergie : masse", fnum(masse_energie, unit="%"))
+k3.metric("Part énergie : en CO₂e", f"~{fnum(co2e_energie)} %", "GWP 100 ans")
+k4.metric("CO₂ du secteur électrique", f"{fnum(ge[ge.gaz == 'CO2'].valeur_mt_co2e.iloc[-1], 2)} Mt",
+          "2022 · négligeable")
 
 st.markdown("<div class='takeaway'>« 6 % pour l'énergie » vient d'une addition de masses de gaz différents. "
             "En <b>impact climatique réel (CO₂-équivalent), l'énergie pèse ~27 %</b> : pas un enjeu mineur.</div>",
@@ -47,9 +49,10 @@ st.markdown("<div class='takeaway'>« 6 % pour l'énergie » vient d'une additio
 c1, c2 = st.columns(2)
 with c1:
     s = gs[(gs.gaz == "Total") & (gs.secteur != "Total")].sort_values("valeur_gg")
-    fig = px.bar(s, x="valeur_gg", y="secteur_court", orientation="h", text="part_pct",
+    s = s.assign(lbl=s.part_pct.map(lambda v: f"{fnum(v, 1)} %"))
+    fig = px.bar(s, x="valeur_gg", y="secteur_court", orientation="h", text="lbl",
                  labels={"valeur_gg": "Émissions 2018 (Gg, masse déclarée)", "secteur_court": ""})
-    fig.update_traces(marker_color=PALETTE["neutre"], texttemplate="%{text:.1f} %", textposition="outside")
+    fig.update_traces(marker_color=PALETTE["neutre"], textposition="outside")
     apply_theme(fig, "Par secteur : masse brute de gaz")
     show(fig)
     interpret(
@@ -60,9 +63,10 @@ with c1:
         "effet : ce qui est faux. Le graphique de droite corrige ce biais.",
     )
 with c2:
-    fig = px.bar(agg.sort_values("co2e"), x="co2e", y="secteur_court", orientation="h", text="part",
+    d2 = agg.sort_values("co2e").assign(lbl=lambda x: x.part.map(lambda v: f"{fnum(v)} %"))
+    fig = px.bar(d2, x="co2e", y="secteur_court", orientation="h", text="lbl",
                  labels={"co2e": "Émissions 2018 (Gg CO₂e, estimation GWP100)", "secteur_court": ""})
-    fig.update_traces(marker_color=PALETTE["climat_chaud"], texttemplate="%{text:.0f} %", textposition="outside")
+    fig.update_traces(marker_color=PALETTE["climat_chaud"], textposition="outside")
     apply_theme(fig, "Par secteur : en CO₂-équivalent")
     show(fig)
     interpret(
@@ -116,7 +120,7 @@ fig = px.area(co2, x="annee", y="valeur_mt_co2e",
               labels={"valeur_mt_co2e": "CO₂ du secteur électrique (Mt CO₂e)", "annee": ""})
 fig.update_traces(line_color=PALETTE["emission"], fillcolor="rgba(122,81,149,0.15)")
 pk = co2.loc[co2.valeur_mt_co2e.idxmax()]
-fig.add_annotation(x=pk.annee, y=pk.valeur_mt_co2e, text=f"pic {pk.valeur_mt_co2e:.2f} Mt ({int(pk.annee)})",
+fig.add_annotation(x=pk.annee, y=pk.valeur_mt_co2e, text=f"pic {fnum(pk.valeur_mt_co2e, 2)} Mt ({int(pk.annee)})",
                    showarrow=True, arrowhead=2, ay=-25)
 apply_theme(fig, "Émissions de CO₂ de la production d'électricité (1970-2022)")
 show(fig)

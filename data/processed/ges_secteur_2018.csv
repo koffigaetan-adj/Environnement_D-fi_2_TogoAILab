@@ -1,0 +1,21 @@
+secteur,gaz,valeur_gg,part_pct
+Total,Dioxyde de carbone (CO2),38783.08,100.0
+"Agriculture, Foresterie et autres Affectations des Terres (AFAT)",Dioxyde de carbone (CO2),35677.83,91.99
+Energie,Dioxyde de carbone (CO2),2007.05,5.18
+Procédés Industriels et Utilisation des Produits (PIUP),Dioxyde de carbone (CO2),1095.63,2.83
+Déchets,Dioxyde de carbone (CO2),2.57,0.01
+Total,Méthane (CH4),1926.89,100.0
+Procédés Industriels et Utilisation des Produits (PIUP),Méthane (CH4),1385.16,71.89
+Energie,Méthane (CH4),434.87,22.57
+"Agriculture, Foresterie et autres Affectations des Terres (AFAT)",Méthane (CH4),95.52,4.96
+Déchets,Méthane (CH4),11.34,0.59
+Total,Protoxyde d’azote (N2O),133.37,100.0
+Energie,Protoxyde d’azote (N2O),76.0,56.98
+"Agriculture, Foresterie et autres Affectations des Terres (AFAT)",Protoxyde d’azote (N2O),57.1,42.81
+Déchets,Protoxyde d’azote (N2O),0.27,0.2
+Procédés Industriels et Utilisation des Produits (PIUP),Protoxyde d’azote (N2O),0.0,0.0
+Total,Total,40843.34,100.0
+"Agriculture, Foresterie et autres Affectations des Terres (AFAT)",Total,35830.45,87.73
+Energie,Total,2517.92,6.16
+Procédés Industriels et Utilisation des Produits (PIUP),Total,2480.79,6.07
+Déchets,Total,14.18,0.03

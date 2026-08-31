@@ -59,8 +59,8 @@ with st.container(border=True):
                       CUIS_LVL, "Soutenu", "eff_cuis")
     eff_for = niveau(c3, "Recul forestier évité", "part de la perte annuelle stoppée",
                      FOR_LVL, "Fort", "eff_for")
-    st.caption(f"Effort retenu : électricité **+{eff_elec:.1f} pt/an** · cuisson **+{eff_cuis:.2f} pt/an** · "
-               f"forêt **{eff_for}% de perte évitée**.")
+    st.caption(f"Effort retenu : électricité **+{fnum(eff_elec, 1)} pt/an** · "
+               f"cuisson **+{fnum(eff_cuis, 2)} pt/an** · forêt **{fnum(eff_for)} % de perte évitée**.")
 
 
 def project(v0, y0, slope, y1=Y1):
@@ -88,33 +88,42 @@ CARBONE_THA = 60          # tonnes de carbone par hectare (forêt tropicale sèc
 km2_preserves = for_2030 - for_2030_base
 co2_preserve_mt = km2_preserves * 100 * CARBONE_THA * 44 / 12 / 1e6   # Mt CO2
 
+OBJ_ELEC, OBJ_CUIS = 60, 15          # cibles 2030 (% d'accès rural)
+OBJ_SANS_ELEC_M = 2.0                # cible « moins de 2 M » de ruraux non raccordés
+
 st.subheader("Vision 2030 : résultat")
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Accès électricité rural", f"{elec_2030:.0f} %",
-          f"+{elec_2030 - elec_2030_base:.0f} pts vs fil de l'eau ({elec_2030_base:.0f} %)")
-k2.metric("Cuisson propre rurale", f"{cuis_2030:.0f} %",
-          f"+{cuis_2030 - cuis_2030_base:.0f} pts vs fil de l'eau ({cuis_2030_base:.0f} %)")
-k3.metric("Ruraux sans électricité", f"{sans_elec_2030 / 1e6:.1f} M",
-          f"−{(sans_elec_2030_base - sans_elec_2030) / 1e6:.1f} M vs fil de l'eau")
+k1.metric("Accès électricité rural", fnum(elec_2030, unit="%"),
+          f"+{fnum(elec_2030 - elec_2030_base)} pts vs fil de l'eau ({fnum(elec_2030_base, unit='%')})")
+k2.metric("Cuisson propre rurale", fnum(cuis_2030, unit="%"),
+          f"+{fnum(cuis_2030 - cuis_2030_base)} pts vs fil de l'eau ({fnum(cuis_2030_base, unit='%')})")
+k3.metric("Ruraux sans électricité", fnum(sans_elec_2030 / 1e6, 1, "M"),
+          f"−{fnum((sans_elec_2030_base - sans_elec_2030) / 1e6, 1)} M vs fil de l'eau")
 k4.metric("Forêt nationale", f"{fnum(for_2030)} km²",
           f"+{fnum(for_2030 - for_2030_base)} km² vs fil de l'eau")
 
+# --- écart restant à la cible, en toutes lettres, sous chaque jauge --------
+elec_gap, cuis_gap = OBJ_ELEC - elec_2030, OBJ_CUIS - cuis_2030
+sans_gap = sans_elec_2030 / 1e6 - OBJ_SANS_ELEC_M
+for_residuel = FOR_LOSS * (1 - eff_for / 100)
+k1.caption(f"Cible {fnum(OBJ_ELEC)} % atteinte, avec {fnum(-elec_gap, 1)} point de marge."
+           if elec_gap <= 0 else
+           f"Il manque encore {fnum(elec_gap, 1)} point pour atteindre la cible de {fnum(OBJ_ELEC)} %.")
+k2.caption(f"Cible {fnum(OBJ_CUIS)} % atteinte, avec {fnum(-cuis_gap, 1)} point de marge."
+           if cuis_gap <= 0 else
+           f"Il manque encore {fnum(cuis_gap, 1)} point pour atteindre la cible de {fnum(OBJ_CUIS)} %.")
+k3.caption(f"Cible « moins de {fnum(OBJ_SANS_ELEC_M, 1)} M » atteinte."
+           if sans_gap <= 0 else
+           f"Encore {fnum(sans_gap, 1)} M au-dessus de la cible « moins de {fnum(OBJ_SANS_ELEC_M, 1)} M ».")
+k4.caption("Cible « perte nette nulle » atteinte : la courbe devient horizontale."
+           if eff_for >= 100 else
+           f"Il se perd encore {fnum(for_residuel)} km² de forêt par an ; cible « perte nette nulle » non atteinte.")
+
 st.markdown(
     f"<div class='takeaway'><b>Co-bénéfice climat :</b> les <b>{fnum(km2_preserves)} km²</b> de forêt "
-    f"préservés d'ici 2030 représentent de l'ordre de <b>{co2_preserve_mt:.0f} Mt de CO₂</b> maintenues "
+    f"préservés d'ici 2030 représentent de l'ordre de <b>{fnum(co2_preserve_mt)} Mt de CO₂</b> maintenues "
     f"dans le stock forestier (hyp. {CARBONE_THA} tC/ha, forêt tropicale sèche) · à comparer aux "
     f"~0,24 Mt/an émises par la production d'électricité.</div>",
-    unsafe_allow_html=True,
-)
-
-OBJ_ELEC, OBJ_CUIS = 60, 15
-verdict = []
-verdict.append("atteint" if elec_2030 >= OBJ_ELEC else f"manqué ({OBJ_ELEC} % visé)")
-verdict.append("atteint" if cuis_2030 >= OBJ_CUIS else f"manqué ({OBJ_CUIS} % visé)")
-verdict.append("perte nette stoppée" if eff_for >= 100 else "la forêt continue de reculer")
-st.markdown(
-    f"<div class='takeaway'><b>Cibles proposées</b> : accès rural {OBJ_ELEC} % : {verdict[0]} · "
-    f"cuisson propre rurale {OBJ_CUIS} % : {verdict[1]} · forêt : {verdict[2]}.</div>",
     unsafe_allow_html=True,
 )
 
@@ -138,15 +147,15 @@ with g1:
     fig = trio(er.annee, er.valeur, ye, elec_base, ye, elec_scen,
                "% des villages", "Accès à l'électricité : milieu rural", PALETTE["energie"])
     fig.add_hline(y=OBJ_ELEC, line_dash="dash", line_color=PALETTE["foret"],
-                  annotation_text=f"cible {OBJ_ELEC} %")
+                  annotation_text=f"cible {fnum(OBJ_ELEC)} %")
     show(fig)
     interpret(
         "Ce que montre la courbe",
-        f"au rythme actuel (~{ELEC_TREND:.1f} pt/an), les villages plafonneraient à "
-        f"<b>{elec_2030_base:.0f} % en 2030</b> : l'objectif d'accès universel resterait hors de portée. "
-        f"Avec <b>+{eff_elec:.1f} pt/an</b> d'effort supplémentaire (déploiement de kits solaires et de "
-        f"mini-réseaux), la trajectoire « avec effort » atteint <b>{elec_2030:.0f} %</b>, soit "
-        f"<b>{(sans_elec_2030_base - sans_elec_2030) / 1e6:.1f} million de personnes</b> raccordées en plus "
+        f"au rythme actuel (~{fnum(ELEC_TREND, 1)} pt/an), les villages plafonneraient à "
+        f"<b>{fnum(elec_2030_base)} % en 2030</b> : l'objectif d'accès universel resterait hors de portée. "
+        f"Avec <b>+{fnum(eff_elec, 1)} pt/an</b> d'effort supplémentaire (déploiement de kits solaires et de "
+        f"mini-réseaux), la trajectoire « avec effort » atteint <b>{fnum(elec_2030)} %</b>, soit "
+        f"<b>{fnum((sans_elec_2030_base - sans_elec_2030) / 1e6, 1)} million de personnes</b> raccordées en plus "
         "par rapport au fil de l'eau. L'écart entre les deux traits pointillé/plein est exactement l'enjeu "
         "de la décennie.",
     )
@@ -154,14 +163,14 @@ with g2:
     fig = trio(cr.annee, cr.valeur, yc, cuis_base, yc, cuis_scen,
                "% des villages", "Accès à une cuisson propre : milieu rural", "#8C6239")
     fig.add_hline(y=OBJ_CUIS, line_dash="dash", line_color=PALETTE["foret"],
-                  annotation_text=f"cible {OBJ_CUIS} %")
+                  annotation_text=f"cible {fnum(OBJ_CUIS)} %")
     show(fig)
     interpret(
         "Ce que montre la courbe",
         f"la tendance observée est quasi plate : sans rupture, la cuisson propre rurale serait encore "
-        f"à <b>{cuis_2030_base:.0f} % en 2030</b> : autrement dit, rien n'aurait changé depuis 2000. "
-        f"L'effort simulé (<b>+{eff_cuis:.2f} pt/an</b> : subvention du GPL, bouteilles consignées, "
-        f"foyers améliorés) porte la cible à <b>{cuis_2030:.0f} %</b>. C'est l'indicateur le plus difficile "
+        f"à <b>{fnum(cuis_2030_base)} % en 2030</b> : autrement dit, rien n'aurait changé depuis 2000. "
+        f"L'effort simulé (<b>+{fnum(eff_cuis, 2)} pt/an</b> : subvention du GPL, bouteilles consignées, "
+        f"foyers améliorés) porte la cible à <b>{fnum(cuis_2030)} %</b>. C'est l'indicateur le plus difficile "
         "à bouger : il part de presque zéro et demande une politique dédiée, découplée de l'électrification.",
     )
 
@@ -170,8 +179,8 @@ fig = trio(foret_nat[foret_nat.annee >= 1990].annee, foret_nat[foret_nat.annee >
 show(fig)
 interpret(
     "Ce que montre la courbe",
-    f"prolongée telle quelle, la perte de ~{FOR_LOSS:.0f} km²/an amène la forêt à "
-    f"<b>{fnum(for_2030_base)} km² en 2030</b>. En évitant <b>{eff_for} %</b> de cette perte "
+    f"prolongée telle quelle, la perte de ~{fnum(FOR_LOSS)} km²/an amène la forêt à "
+    f"<b>{fnum(for_2030_base)} km² en 2030</b>. En évitant <b>{fnum(eff_for)} %</b> de cette perte "
     "(surveillance des aires classées, filière bois-énergie durable, reboisement : cf. page "
     "<i>Recommandations</i>), la courbe « avec effort » se stabilise à "
     f"<b>{fnum(for_2030)} km²</b>, soit <b>{fnum(for_2030 - for_2030_base)} km² de forêt préservés</b>. "

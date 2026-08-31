@@ -1,0 +1,241 @@
+ville,region,ordre_sud_nord,mois,mesure,valeur_moy
+Lomé,Maritime,0,1,max,33.4
+Lomé,Maritime,0,1,min,24.3
+Lomé,Maritime,0,2,max,34.1
+Lomé,Maritime,0,2,min,26.0
+Lomé,Maritime,0,3,max,33.7
+Lomé,Maritime,0,3,min,25.7
+Lomé,Maritime,0,4,max,33.7
+Lomé,Maritime,0,4,min,25.9
+Lomé,Maritime,0,5,max,32.7
+Lomé,Maritime,0,5,min,25.3
+Lomé,Maritime,0,6,max,30.9
+Lomé,Maritime,0,6,min,24.1
+Lomé,Maritime,0,7,max,29.9
+Lomé,Maritime,0,7,min,24.0
+Lomé,Maritime,0,8,max,29.9
+Lomé,Maritime,0,8,min,23.6
+Lomé,Maritime,0,9,max,30.4
+Lomé,Maritime,0,9,min,24.0
+Lomé,Maritime,0,10,max,31.9
+Lomé,Maritime,0,10,min,24.4
+Lomé,Maritime,0,11,max,33.3
+Lomé,Maritime,0,11,min,25.1
+Lomé,Maritime,0,12,max,33.7
+Lomé,Maritime,0,12,min,25.0
+Tabligbo,Maritime,1,1,max,36.0
+Tabligbo,Maritime,1,1,min,22.4
+Tabligbo,Maritime,1,2,max,36.6
+Tabligbo,Maritime,1,2,min,24.3
+Tabligbo,Maritime,1,3,max,35.7
+Tabligbo,Maritime,1,3,min,24.9
+Tabligbo,Maritime,1,4,max,35.1
+Tabligbo,Maritime,1,4,min,24.4
+Tabligbo,Maritime,1,5,max,34.4
+Tabligbo,Maritime,1,5,min,24.1
+Tabligbo,Maritime,1,6,max,32.3
+Tabligbo,Maritime,1,6,min,23.1
+Tabligbo,Maritime,1,7,max,31.6
+Tabligbo,Maritime,1,7,min,22.7
+Tabligbo,Maritime,1,8,max,30.7
+Tabligbo,Maritime,1,8,min,22.6
+Tabligbo,Maritime,1,9,max,31.7
+Tabligbo,Maritime,1,9,min,23.0
+Tabligbo,Maritime,1,10,max,33.4
+Tabligbo,Maritime,1,10,min,23.4
+Tabligbo,Maritime,1,11,max,34.3
+Tabligbo,Maritime,1,11,min,23.3
+Tabligbo,Maritime,1,12,max,35.4
+Tabligbo,Maritime,1,12,min,22.3
+Kouma konda,Plateaux,2,1,max,31.4
+Kouma konda,Plateaux,2,1,min,20.9
+Kouma konda,Plateaux,2,2,max,32.3
+Kouma konda,Plateaux,2,2,min,21.4
+Kouma konda,Plateaux,2,3,max,31.4
+Kouma konda,Plateaux,2,3,min,21.6
+Kouma konda,Plateaux,2,4,max,30.3
+Kouma konda,Plateaux,2,4,min,21.4
+Kouma konda,Plateaux,2,5,max,29.3
+Kouma konda,Plateaux,2,5,min,21.1
+Kouma konda,Plateaux,2,6,max,27.6
+Kouma konda,Plateaux,2,6,min,20.6
+Kouma konda,Plateaux,2,7,max,26.1
+Kouma konda,Plateaux,2,7,min,20.0
+Kouma konda,Plateaux,2,8,max,25.9
+Kouma konda,Plateaux,2,8,min,19.7
+Kouma konda,Plateaux,2,9,max,26.7
+Kouma konda,Plateaux,2,9,min,20.0
+Kouma konda,Plateaux,2,10,max,28.1
+Kouma konda,Plateaux,2,10,min,20.3
+Kouma konda,Plateaux,2,11,max,29.4
+Kouma konda,Plateaux,2,11,min,20.7
+Kouma konda,Plateaux,2,12,max,30.6
+Kouma konda,Plateaux,2,12,min,20.7
+Atakpamé,Plateaux,3,1,max,34.0
+Atakpamé,Plateaux,3,1,min,22.7
+Atakpamé,Plateaux,3,2,max,35.7
+Atakpamé,Plateaux,3,2,min,23.6
+Atakpamé,Plateaux,3,3,max,34.7
+Atakpamé,Plateaux,3,3,min,23.1
+Atakpamé,Plateaux,3,4,max,33.4
+Atakpamé,Plateaux,3,4,min,22.9
+Atakpamé,Plateaux,3,5,max,32.3
+Atakpamé,Plateaux,3,5,min,22.9
+Atakpamé,Plateaux,3,6,max,30.6
+Atakpamé,Plateaux,3,6,min,21.7
+Atakpamé,Plateaux,3,7,max,29.4
+Atakpamé,Plateaux,3,7,min,21.6
+Atakpamé,Plateaux,3,8,max,28.9
+Atakpamé,Plateaux,3,8,min,21.1
+Atakpamé,Plateaux,3,9,max,29.9
+Atakpamé,Plateaux,3,9,min,21.4
+Atakpamé,Plateaux,3,10,max,31.3
+Atakpamé,Plateaux,3,10,min,21.7
+Atakpamé,Plateaux,3,11,max,33.4
+Atakpamé,Plateaux,3,11,min,22.4
+Atakpamé,Plateaux,3,12,max,33.7
+Atakpamé,Plateaux,3,12,min,23.1
+Sokodé,Centrale,4,1,max,35.1
+Sokodé,Centrale,4,1,min,19.6
+Sokodé,Centrale,4,2,max,36.6
+Sokodé,Centrale,4,2,min,21.6
+Sokodé,Centrale,4,3,max,36.3
+Sokodé,Centrale,4,3,min,23.3
+Sokodé,Centrale,4,4,max,35.0
+Sokodé,Centrale,4,4,min,23.3
+Sokodé,Centrale,4,5,max,33.4
+Sokodé,Centrale,4,5,min,22.9
+Sokodé,Centrale,4,6,max,31.4
+Sokodé,Centrale,4,6,min,22.0
+Sokodé,Centrale,4,7,max,30.1
+Sokodé,Centrale,4,7,min,21.9
+Sokodé,Centrale,4,8,max,29.0
+Sokodé,Centrale,4,8,min,21.6
+Sokodé,Centrale,4,9,max,30.1
+Sokodé,Centrale,4,9,min,21.9
+Sokodé,Centrale,4,10,max,32.6
+Sokodé,Centrale,4,10,min,21.7
+Sokodé,Centrale,4,11,max,34.9
+Sokodé,Centrale,4,11,min,20.3
+Sokodé,Centrale,4,12,max,34.7
+Sokodé,Centrale,4,12,min,19.1
+Sotouboua,Centrale,5,1,max,34.9
+Sotouboua,Centrale,5,1,min,18.0
+Sotouboua,Centrale,5,2,max,35.0
+Sotouboua,Centrale,5,2,min,19.7
+Sotouboua,Centrale,5,3,max,36.3
+Sotouboua,Centrale,5,3,min,22.9
+Sotouboua,Centrale,5,4,max,35.3
+Sotouboua,Centrale,5,4,min,23.4
+Sotouboua,Centrale,5,5,max,33.9
+Sotouboua,Centrale,5,5,min,23.1
+Sotouboua,Centrale,5,6,max,31.6
+Sotouboua,Centrale,5,6,min,22.7
+Sotouboua,Centrale,5,7,max,30.3
+Sotouboua,Centrale,5,7,min,22.0
+Sotouboua,Centrale,5,8,max,29.4
+Sotouboua,Centrale,5,8,min,21.9
+Sotouboua,Centrale,5,9,max,30.3
+Sotouboua,Centrale,5,9,min,22.0
+Sotouboua,Centrale,5,10,max,32.1
+Sotouboua,Centrale,5,10,min,22.1
+Sotouboua,Centrale,5,11,max,34.7
+Sotouboua,Centrale,5,11,min,21.0
+Sotouboua,Centrale,5,12,max,34.3
+Sotouboua,Centrale,5,12,min,17.9
+Kara,Kara,6,1,max,36.3
+Kara,Kara,6,1,min,19.0
+Kara,Kara,6,2,max,37.9
+Kara,Kara,6,2,min,21.9
+Kara,Kara,6,3,max,37.6
+Kara,Kara,6,3,min,24.1
+Kara,Kara,6,4,max,36.6
+Kara,Kara,6,4,min,24.4
+Kara,Kara,6,5,max,34.1
+Kara,Kara,6,5,min,23.1
+Kara,Kara,6,6,max,32.4
+Kara,Kara,6,6,min,22.4
+Kara,Kara,6,7,max,30.7
+Kara,Kara,6,7,min,22.4
+Kara,Kara,6,8,max,29.4
+Kara,Kara,6,8,min,21.7
+Kara,Kara,6,9,max,31.1
+Kara,Kara,6,9,min,21.9
+Kara,Kara,6,10,max,33.3
+Kara,Kara,6,10,min,21.7
+Kara,Kara,6,11,max,35.9
+Kara,Kara,6,11,min,19.4
+Kara,Kara,6,12,max,35.9
+Kara,Kara,6,12,min,18.7
+Niamtougou,Kara,7,1,max,33.9
+Niamtougou,Kara,7,1,min,19.0
+Niamtougou,Kara,7,2,max,36.0
+Niamtougou,Kara,7,2,min,21.3
+Niamtougou,Kara,7,3,max,36.7
+Niamtougou,Kara,7,3,min,23.0
+Niamtougou,Kara,7,4,max,34.9
+Niamtougou,Kara,7,4,min,23.0
+Niamtougou,Kara,7,5,max,32.9
+Niamtougou,Kara,7,5,min,22.3
+Niamtougou,Kara,7,6,max,30.7
+Niamtougou,Kara,7,6,min,21.6
+Niamtougou,Kara,7,7,max,29.1
+Niamtougou,Kara,7,7,min,21.0
+Niamtougou,Kara,7,8,max,28.4
+Niamtougou,Kara,7,8,min,20.7
+Niamtougou,Kara,7,9,max,29.9
+Niamtougou,Kara,7,9,min,20.4
+Niamtougou,Kara,7,10,max,32.1
+Niamtougou,Kara,7,10,min,21.0
+Niamtougou,Kara,7,11,max,34.1
+Niamtougou,Kara,7,11,min,19.4
+Niamtougou,Kara,7,12,max,34.0
+Niamtougou,Kara,7,12,min,18.4
+Mango,Savanes,8,1,max,36.1
+Mango,Savanes,8,1,min,20.1
+Mango,Savanes,8,2,max,38.0
+Mango,Savanes,8,2,min,22.9
+Mango,Savanes,8,3,max,39.7
+Mango,Savanes,8,3,min,26.6
+Mango,Savanes,8,4,max,38.7
+Mango,Savanes,8,4,min,26.7
+Mango,Savanes,8,5,max,36.4
+Mango,Savanes,8,5,min,25.6
+Mango,Savanes,8,6,max,33.7
+Mango,Savanes,8,6,min,24.3
+Mango,Savanes,8,7,max,32.0
+Mango,Savanes,8,7,min,23.4
+Mango,Savanes,8,8,max,31.1
+Mango,Savanes,8,8,min,23.3
+Mango,Savanes,8,9,max,31.7
+Mango,Savanes,8,9,min,23.4
+Mango,Savanes,8,10,max,35.0
+Mango,Savanes,8,10,min,23.0
+Mango,Savanes,8,11,max,37.7
+Mango,Savanes,8,11,min,21.7
+Mango,Savanes,8,12,max,36.1
+Mango,Savanes,8,12,min,19.9
+Dapaong,Savanes,9,1,max,34.1
+Dapaong,Savanes,9,1,min,20.9
+Dapaong,Savanes,9,2,max,36.4
+Dapaong,Savanes,9,2,min,23.6
+Dapaong,Savanes,9,3,max,38.7
+Dapaong,Savanes,9,3,min,25.9
+Dapaong,Savanes,9,4,max,38.1
+Dapaong,Savanes,9,4,min,26.3
+Dapaong,Savanes,9,5,max,35.9
+Dapaong,Savanes,9,5,min,25.0
+Dapaong,Savanes,9,6,max,32.6
+Dapaong,Savanes,9,6,min,23.3
+Dapaong,Savanes,9,7,max,30.6
+Dapaong,Savanes,9,7,min,22.3
+Dapaong,Savanes,9,8,max,29.9
+Dapaong,Savanes,9,8,min,21.9
+Dapaong,Savanes,9,9,max,30.7
+Dapaong,Savanes,9,9,min,21.6
+Dapaong,Savanes,9,10,max,33.4
+Dapaong,Savanes,9,10,min,22.3
+Dapaong,Savanes,9,11,max,36.7
+Dapaong,Savanes,9,11,min,23.0
+Dapaong,Savanes,9,12,max,34.6
+Dapaong,Savanes,9,12,min,21.1

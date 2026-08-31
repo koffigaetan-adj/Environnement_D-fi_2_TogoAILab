@@ -388,7 +388,17 @@ def download_buttons(*, report: bool = True) -> None:
 
 @st.cache_data(show_spinner=False)
 def load(name: str) -> pd.DataFrame:
-    return pd.read_csv(PROC / name)
+    path = PROC / name
+    if not path.exists():
+        st.error(
+            f"Fichier introuvable : `data/processed/{name}`.\n\n"
+            "Le dossier `data/processed/` doit être présent dans le dépôt "
+            "(il n'est plus ignoré par `.gitignore`). Générez-le avec "
+            "`notebooks/01_nettoyage_export.ipynb` puis validez-le, ou "
+            "vérifiez qu'il a bien été poussé sur le dépôt déployé."
+        )
+        st.stop()
+    return pd.read_csv(path)
 
 
 @st.cache_data(show_spinner=False)

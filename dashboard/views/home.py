@@ -41,14 +41,14 @@ st.write("")
 
 # --- 4 indicateurs de tête --------------------------------------------
 c1, c2, c3, c4 = st.columns(4)
-c1.metric("Accès à l'électricité", f"{elec.loc[2022, 'national']:.0f} %",
-          f"villes {elec.loc[2022, 'urbain']:.0f} %  ·  villages {elec.loc[2022, 'rural']:.0f} %")
-c2.metric("Sans électricité", f"{sans_elec_tot / 1e6:.1f} M",
-          f"{100 * sans_elec_rural / sans_elec_tot:.0f} % vivent dans les villages")
-c3.metric("Ménages au bois / charbon", f"{lig17:.0f} %",
-          f"cuisson propre rurale : {cuis.loc[2022, 'rural']:.1f} %")
+c1.metric("Accès à l'électricité", fnum(elec.loc[2022, 'national'], unit="%"),
+          f"villes {fnum(elec.loc[2022, 'urbain'], unit='%')}  ·  villages {fnum(elec.loc[2022, 'rural'], unit='%')}")
+c2.metric("Sans électricité", fnum(sans_elec_tot / 1e6, 1, "M"),
+          f"{fnum(100 * sans_elec_rural / sans_elec_tot)} % vivent dans les villages")
+c3.metric("Ménages au bois / charbon", fnum(lig17, unit="%"),
+          f"cuisson propre rurale : {fnum(cuis.loc[2022, 'rural'], 1)} %")
 c4.metric("Forêt perdue depuis 1990", f"−{fnum(foret.perte_cumulee_km2.iloc[-1])} km²",
-          f"≈ {perte_an:.0f} km²/an  ·  25 % → 22 % du territoire")
+          f"≈ {fnum(perte_an)} km²/an  ·  25 % → 22 % du territoire")
 source("Banque Mondiale (accès, population, forêt) · enquêtes ménages 2017")
 
 st.divider()
@@ -65,9 +65,9 @@ with left:
         fig.add_scatter(x=[r, u], y=[label, label], mode="lines",
                         line=dict(color="#D0D5DD", width=7), showlegend=False, hoverinfo="skip")
         fig.add_scatter(x=[r], y=[label], mode="markers+text", marker=dict(size=22, color=PALETTE["rural"]),
-                        text=[f"{r:.1f} %"], textposition="bottom center", name="Villages", showlegend=(i == 0))
+                        text=[f"{fnum(r, 1)} %"], textposition="bottom center", name="Villages", showlegend=(i == 0))
         fig.add_scatter(x=[u], y=[label], mode="markers+text", marker=dict(size=22, color=PALETTE["urbain"]),
-                        text=[f"{u:.0f} %"], textposition="top center", name="Villes", showlegend=(i == 0))
+                        text=[f"{fnum(u)} %"], textposition="top center", name="Villes", showlegend=(i == 0))
     fig.update_xaxes(range=[-6, 106], ticksuffix=" %", title="% de la population · 2022")
     apply_theme(fig)
     show(fig)

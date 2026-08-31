@@ -9,8 +9,8 @@ import plotly.express as px  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (PALETTE, REG_COLORS, apply_theme, foret_points, geojson,  # noqa: E402
-                     interpret, load, set_accent, show, source, togo_map)
+from _shared import (PALETTE, REG_COLORS, apply_theme, fnum, foret_points,  # noqa: E402
+                     geojson, interpret, load, set_accent, show, source, togo_map)
 from src.viz import SEQ_FORET, VILLES_COORDS, VILLES_REGION  # noqa: E402
 
 set_accent("forets")
@@ -26,7 +26,7 @@ clim = load("temp_climatologie.csv")
 
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Aires protégées", f"{len(forets)} sites")
-k2.metric("Superficie totale", f"{forets.superficie_km2.sum():.0f} km²", "≈ 7,5 % de la forêt nationale")
+k2.metric("Superficie totale", f"{fnum(forets.superficie_km2.sum())} km²", "≈ 7,5 % de la forêt nationale")
 k3.metric("Médiane de classement", "1953", "réseau figé depuis l'indépendance")
 k4.metric("Savanes (front sahélien)", "92 km²", "4 sites seulement")
 
@@ -155,7 +155,7 @@ with c3:
                   labels={"surface_km2": "Forêt nationale (km²)", "annee": ""})
     fig.update_traces(line_color=PALETTE["foret"], fillcolor="rgba(46,125,70,0.15)")
     fig.add_hline(y=forets.superficie_km2.sum(), line_dash="dot", line_color=PALETTE["emission"],
-                  annotation_text=f"Total des 53 aires : {forets.superficie_km2.sum():.0f} km²")
+                  annotation_text=f"Total des 53 aires : {fnum(forets.superficie_km2.sum())} km²")
     apply_theme(fig, "La forêt nationale recule sous le réseau protégé")
     show(fig)
     interpret(

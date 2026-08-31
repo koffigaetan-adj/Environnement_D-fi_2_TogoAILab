@@ -10,7 +10,8 @@ import plotly.express as px  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, apply_theme, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
+                     show, source)
 
 set_accent("electricite")
 
@@ -31,11 +32,12 @@ an = sc.select_slider("Année de référence", options=list(piv.index),
 prev = piv.loc[piv.index[0]]
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric(f"National ({an})", f"{piv.loc[an, 'national']:.0f} %", f"{prev['national']:.0f} % en {piv.index[0]}")
-k2.metric("Villages", f"{piv.loc[an, 'rural']:.0f} %", f"{prev['rural']:.0f} % en {piv.index[0]}")
-k3.metric("Villes", f"{piv.loc[an, 'urbain']:.0f} %", f"{prev['urbain']:.0f} % en {piv.index[0]}")
-k4.metric("Écart villes / villages", f"{piv.loc[an, 'urbain'] - piv.loc[an, 'rural']:.0f} pts",
-          f"{prev['urbain'] - prev['rural']:.0f} pts en {piv.index[0]}")
+k1.metric(f"National ({an})", fnum(piv.loc[an, 'national'], unit="%"),
+          f"{fnum(prev['national'])} % en {piv.index[0]}")
+k2.metric("Villages", fnum(piv.loc[an, 'rural'], unit="%"), f"{fnum(prev['rural'])} % en {piv.index[0]}")
+k3.metric("Villes", fnum(piv.loc[an, 'urbain'], unit="%"), f"{fnum(prev['urbain'])} % en {piv.index[0]}")
+k4.metric("Écart villes / villages", f"{fnum(piv.loc[an, 'urbain'] - piv.loc[an, 'rural'])} pts",
+          f"{fnum(prev['urbain'] - prev['rural'])} pts en {piv.index[0]}")
 
 st.markdown("<div class='takeaway'>Les villes sont quasi entièrement électrifiées ; les villages restent "
             "<b>au quart</b>. L'écart s'est <b>creusé</b> : 38 pts en 1998 → 72 pts en 2022.</div>",
@@ -91,8 +93,8 @@ with c3:
     interpret(
         "Ce que montre le graphique",
         f"le nombre de personnes (et non le pourcentage) privées d'électricité, en croisant le taux "
-        f"d'accès avec la population. En 2022, <b>{tot:.1f} millions de Togolais</b> n'ont pas "
-        f"l'électricité, dont <b>{100 * der.Villages / tot:.0f} % dans les villages</b>. La zone rurale "
+        f"d'accès avec la population. En 2022, <b>{fnum(tot, 1)} millions de Togolais</b> n'ont pas "
+        f"l'électricité, dont <b>{fnum(100 * der.Villages / tot)} % dans les villages</b>. La zone rurale "
         "(rouge) domine tout le graphique et ne se résorbe pas : la croissance démographique compense "
         "en partie les nouveaux raccordements.",
     )
@@ -129,7 +131,7 @@ with c5:
     fig = go.Figure()
     for k, lab in paires.items():
         fig.add_scatter(x=[2009, 2016], y=[kpi.loc[k, 2009], kpi.loc[k, 2016]], mode="lines+markers+text",
-                        name=lab, text=[f"{kpi.loc[k, 2009]:.0f}", f"{kpi.loc[k, 2016]:.0f}"], textposition="top center")
+                        name=lab, text=[fnum(kpi.loc[k, 2009]), fnum(kpi.loc[k, 2016])], textposition="top center")
     fig.update_xaxes(tickvals=[2009, 2016])
     apply_theme(fig, "Fiabilité du réseau : 2009 vs 2016")
     fig.update_layout(hovermode="closest")
@@ -156,7 +158,7 @@ with c6:
     interpret(
         "Ce que montre le graphique",
         f"la courbe observée du taux national (jusqu'à 57 % en 2022) et la droite qu'il faudrait "
-        f"suivre pour atteindre 100 % en 2030. La pente requise est de <b>+{(100 - y0) / (2030 - x0):.1f} "
+        f"suivre pour atteindre 100 % en 2030. La pente requise est de <b>+{fnum((100 - y0) / (2030 - x0), 1)} "
         f"points/an</b>, contre <b>+1,8 pt/an</b> réellement observé sur la dernière décennie : il "
         "faudrait <b>tripler le rythme</b>. Sans rupture de méthode, l'objectif d'accès universel "
         "en 2030 n'est pas atteignable. La page <i>Simulation 2030</i> permet de tester l'effort nécessaire.",

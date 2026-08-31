@@ -1,0 +1,1681 @@
+date,annee,mois,ville,region,ordre_sud_nord,mesure,valeur
+2013-01-01,2013,1,Lomé,Maritime,0,max,34
+2013-01-01,2013,1,Lomé,Maritime,0,min,24
+2013-02-01,2013,2,Lomé,Maritime,0,max,33
+2013-02-01,2013,2,Lomé,Maritime,0,min,26
+2013-03-01,2013,3,Lomé,Maritime,0,max,34
+2013-03-01,2013,3,Lomé,Maritime,0,min,26
+2013-04-01,2013,4,Lomé,Maritime,0,max,34
+2013-04-01,2013,4,Lomé,Maritime,0,min,25
+2013-05-01,2013,5,Lomé,Maritime,0,max,32
+2013-05-01,2013,5,Lomé,Maritime,0,min,25
+2013-06-01,2013,6,Lomé,Maritime,0,max,31
+2013-06-01,2013,6,Lomé,Maritime,0,min,24
+2013-07-01,2013,7,Lomé,Maritime,0,max,30
+2013-07-01,2013,7,Lomé,Maritime,0,min,24
+2013-08-01,2013,8,Lomé,Maritime,0,max,31
+2013-08-01,2013,8,Lomé,Maritime,0,min,23
+2013-09-01,2013,9,Lomé,Maritime,0,max,30
+2013-09-01,2013,9,Lomé,Maritime,0,min,24
+2013-10-01,2013,10,Lomé,Maritime,0,max,32
+2013-10-01,2013,10,Lomé,Maritime,0,min,24
+2013-11-01,2013,11,Lomé,Maritime,0,max,33
+2013-11-01,2013,11,Lomé,Maritime,0,min,25
+2013-12-01,2013,12,Lomé,Maritime,0,max,33
+2013-12-01,2013,12,Lomé,Maritime,0,min,25
+2014-01-01,2014,1,Lomé,Maritime,0,max,33
+2014-01-01,2014,1,Lomé,Maritime,0,min,25
+2014-02-01,2014,2,Lomé,Maritime,0,max,38
+2014-02-01,2014,2,Lomé,Maritime,0,min,24
+2014-03-01,2014,3,Lomé,Maritime,0,max,34
+2014-03-01,2014,3,Lomé,Maritime,0,min,25
+2014-04-01,2014,4,Lomé,Maritime,0,max,34
+2014-04-01,2014,4,Lomé,Maritime,0,min,25
+2014-05-01,2014,5,Lomé,Maritime,0,max,33
+2014-05-01,2014,5,Lomé,Maritime,0,min,25
+2014-06-01,2014,6,Lomé,Maritime,0,max,31
+2014-06-01,2014,6,Lomé,Maritime,0,min,24
+2014-07-01,2014,7,Lomé,Maritime,0,max,30
+2014-07-01,2014,7,Lomé,Maritime,0,min,24
+2014-08-01,2014,8,Lomé,Maritime,0,max,29
+2014-08-01,2014,8,Lomé,Maritime,0,min,23
+2014-09-01,2014,9,Lomé,Maritime,0,max,30
+2014-09-01,2014,9,Lomé,Maritime,0,min,24
+2014-10-01,2014,10,Lomé,Maritime,0,max,32
+2014-10-01,2014,10,Lomé,Maritime,0,min,24
+2014-11-01,2014,11,Lomé,Maritime,0,max,34
+2014-11-01,2014,11,Lomé,Maritime,0,min,25
+2014-12-01,2014,12,Lomé,Maritime,0,max,34
+2014-12-01,2014,12,Lomé,Maritime,0,min,25
+2015-01-01,2015,1,Lomé,Maritime,0,max,33
+2015-01-01,2015,1,Lomé,Maritime,0,min,23
+2015-02-01,2015,2,Lomé,Maritime,0,max,34
+2015-02-01,2015,2,Lomé,Maritime,0,min,26
+2015-03-01,2015,3,Lomé,Maritime,0,max,34
+2015-03-01,2015,3,Lomé,Maritime,0,min,26
+2015-04-01,2015,4,Lomé,Maritime,0,max,34
+2015-04-01,2015,4,Lomé,Maritime,0,min,26
+2015-05-01,2015,5,Lomé,Maritime,0,max,34
+2015-05-01,2015,5,Lomé,Maritime,0,min,26
+2015-06-01,2015,6,Lomé,Maritime,0,max,31
+2015-06-01,2015,6,Lomé,Maritime,0,min,24
+2015-07-01,2015,7,Lomé,Maritime,0,max,30
+2015-07-01,2015,7,Lomé,Maritime,0,min,24
+2015-08-01,2015,8,Lomé,Maritime,0,max,30
+2015-08-01,2015,8,Lomé,Maritime,0,min,24
+2015-09-01,2015,9,Lomé,Maritime,0,max,30
+2015-09-01,2015,9,Lomé,Maritime,0,min,24
+2015-10-01,2015,10,Lomé,Maritime,0,max,32
+2015-10-01,2015,10,Lomé,Maritime,0,min,25
+2015-11-01,2015,11,Lomé,Maritime,0,max,33
+2015-11-01,2015,11,Lomé,Maritime,0,min,25
+2015-12-01,2015,12,Lomé,Maritime,0,max,34
+2015-12-01,2015,12,Lomé,Maritime,0,min,23
+2016-01-01,2016,1,Lomé,Maritime,0,max,34
+2016-01-01,2016,1,Lomé,Maritime,0,min,24
+2016-02-01,2016,2,Lomé,Maritime,0,max,33
+2016-02-01,2016,2,Lomé,Maritime,0,min,27
+2016-03-01,2016,3,Lomé,Maritime,0,max,33
+2016-03-01,2016,3,Lomé,Maritime,0,min,26
+2016-04-01,2016,4,Lomé,Maritime,0,max,33
+2016-04-01,2016,4,Lomé,Maritime,0,min,26
+2016-05-01,2016,5,Lomé,Maritime,0,max,32
+2016-05-01,2016,5,Lomé,Maritime,0,min,26
+2016-06-01,2016,6,Lomé,Maritime,0,max,30
+2016-06-01,2016,6,Lomé,Maritime,0,min,24
+2016-07-01,2016,7,Lomé,Maritime,0,max,30
+2016-07-01,2016,7,Lomé,Maritime,0,min,24
+2016-08-01,2016,8,Lomé,Maritime,0,max,30
+2016-08-01,2016,8,Lomé,Maritime,0,min,24
+2016-09-01,2016,9,Lomé,Maritime,0,max,31
+2016-09-01,2016,9,Lomé,Maritime,0,min,24
+2016-10-01,2016,10,Lomé,Maritime,0,max,32
+2016-10-01,2016,10,Lomé,Maritime,0,min,25
+2016-11-01,2016,11,Lomé,Maritime,0,max,33
+2016-11-01,2016,11,Lomé,Maritime,0,min,26
+2016-12-01,2016,12,Lomé,Maritime,0,max,34
+2016-12-01,2016,12,Lomé,Maritime,0,min,27
+2017-01-01,2017,1,Lomé,Maritime,0,max,33
+2017-01-01,2017,1,Lomé,Maritime,0,min,25
+2017-02-01,2017,2,Lomé,Maritime,0,max,34
+2017-02-01,2017,2,Lomé,Maritime,0,min,26
+2017-03-01,2017,3,Lomé,Maritime,0,max,34
+2017-03-01,2017,3,Lomé,Maritime,0,min,27
+2017-04-01,2017,4,Lomé,Maritime,0,max,34
+2017-04-01,2017,4,Lomé,Maritime,0,min,26
+2017-05-01,2017,5,Lomé,Maritime,0,max,33
+2017-05-01,2017,5,Lomé,Maritime,0,min,25
+2017-06-01,2017,6,Lomé,Maritime,0,max,31
+2017-06-01,2017,6,Lomé,Maritime,0,min,24
+2017-07-01,2017,7,Lomé,Maritime,0,max,29
+2017-07-01,2017,7,Lomé,Maritime,0,min,24
+2017-08-01,2017,8,Lomé,Maritime,0,max,29
+2017-08-01,2017,8,Lomé,Maritime,0,min,23
+2017-09-01,2017,9,Lomé,Maritime,0,max,30
+2017-09-01,2017,9,Lomé,Maritime,0,min,24
+2017-10-01,2017,10,Lomé,Maritime,0,max,32
+2017-10-01,2017,10,Lomé,Maritime,0,min,25
+2017-11-01,2017,11,Lomé,Maritime,0,max,33
+2017-11-01,2017,11,Lomé,Maritime,0,min,25
+2017-12-01,2017,12,Lomé,Maritime,0,max,33
+2017-12-01,2017,12,Lomé,Maritime,0,min,25
+2018-01-01,2018,1,Lomé,Maritime,0,max,33
+2018-01-01,2018,1,Lomé,Maritime,0,min,24
+2018-02-01,2018,2,Lomé,Maritime,0,max,33
+2018-02-01,2018,2,Lomé,Maritime,0,min,26
+2018-03-01,2018,3,Lomé,Maritime,0,max,33
+2018-03-01,2018,3,Lomé,Maritime,0,min,24
+2018-04-01,2018,4,Lomé,Maritime,0,max,33
+2018-04-01,2018,4,Lomé,Maritime,0,min,26
+2018-05-01,2018,5,Lomé,Maritime,0,max,33
+2018-05-01,2018,5,Lomé,Maritime,0,min,25
+2018-06-01,2018,6,Lomé,Maritime,0,max,31
+2018-06-01,2018,6,Lomé,Maritime,0,min,24
+2018-07-01,2018,7,Lomé,Maritime,0,max,30
+2018-07-01,2018,7,Lomé,Maritime,0,min,24
+2018-08-01,2018,8,Lomé,Maritime,0,max,30
+2018-08-01,2018,8,Lomé,Maritime,0,min,24
+2018-09-01,2018,9,Lomé,Maritime,0,max,31
+2018-09-01,2018,9,Lomé,Maritime,0,min,24
+2018-10-01,2018,10,Lomé,Maritime,0,max,32
+2018-10-01,2018,10,Lomé,Maritime,0,min,24
+2018-11-01,2018,11,Lomé,Maritime,0,max,34
+2018-11-01,2018,11,Lomé,Maritime,0,min,25
+2018-12-01,2018,12,Lomé,Maritime,0,max,34
+2018-12-01,2018,12,Lomé,Maritime,0,min,25
+2019-01-01,2019,1,Lomé,Maritime,0,max,34
+2019-01-01,2019,1,Lomé,Maritime,0,min,25
+2019-02-01,2019,2,Lomé,Maritime,0,max,34
+2019-02-01,2019,2,Lomé,Maritime,0,min,27
+2019-03-01,2019,3,Lomé,Maritime,0,max,34
+2019-03-01,2019,3,Lomé,Maritime,0,min,26
+2019-04-01,2019,4,Lomé,Maritime,0,max,34
+2019-04-01,2019,4,Lomé,Maritime,0,min,27
+2019-05-01,2019,5,Lomé,Maritime,0,max,32
+2019-05-01,2019,5,Lomé,Maritime,0,min,25
+2019-06-01,2019,6,Lomé,Maritime,0,max,31
+2019-06-01,2019,6,Lomé,Maritime,0,min,25
+2019-07-01,2019,7,Lomé,Maritime,0,max,30
+2019-07-01,2019,7,Lomé,Maritime,0,min,24
+2019-08-01,2019,8,Lomé,Maritime,0,max,30
+2019-08-01,2019,8,Lomé,Maritime,0,min,24
+2019-09-01,2019,9,Lomé,Maritime,0,max,31
+2019-09-01,2019,9,Lomé,Maritime,0,min,24
+2019-10-01,2019,10,Lomé,Maritime,0,max,31
+2019-10-01,2019,10,Lomé,Maritime,0,min,24
+2019-11-01,2019,11,Lomé,Maritime,0,max,33
+2019-11-01,2019,11,Lomé,Maritime,0,min,25
+2019-12-01,2019,12,Lomé,Maritime,0,max,34
+2019-12-01,2019,12,Lomé,Maritime,0,min,25
+2013-01-01,2013,1,Tabligbo,Maritime,1,max,36
+2013-01-01,2013,1,Tabligbo,Maritime,1,min,22
+2013-02-01,2013,2,Tabligbo,Maritime,1,max,37
+2013-02-01,2013,2,Tabligbo,Maritime,1,min,24
+2013-03-01,2013,3,Tabligbo,Maritime,1,max,36
+2013-03-01,2013,3,Tabligbo,Maritime,1,min,25
+2013-04-01,2013,4,Tabligbo,Maritime,1,max,36
+2013-04-01,2013,4,Tabligbo,Maritime,1,min,24
+2013-05-01,2013,5,Tabligbo,Maritime,1,max,34
+2013-05-01,2013,5,Tabligbo,Maritime,1,min,23
+2013-06-01,2013,6,Tabligbo,Maritime,1,max,33
+2013-06-01,2013,6,Tabligbo,Maritime,1,min,23
+2013-07-01,2013,7,Tabligbo,Maritime,1,max,32
+2013-07-01,2013,7,Tabligbo,Maritime,1,min,21
+2013-08-01,2013,8,Tabligbo,Maritime,1,max,30
+2013-08-01,2013,8,Tabligbo,Maritime,1,min,22
+2013-09-01,2013,9,Tabligbo,Maritime,1,max,32
+2013-09-01,2013,9,Tabligbo,Maritime,1,min,23
+2013-10-01,2013,10,Tabligbo,Maritime,1,max,33
+2013-10-01,2013,10,Tabligbo,Maritime,1,min,23
+2013-11-01,2013,11,Tabligbo,Maritime,1,max,34
+2013-11-01,2013,11,Tabligbo,Maritime,1,min,23
+2013-12-01,2013,12,Tabligbo,Maritime,1,max,35
+2013-12-01,2013,12,Tabligbo,Maritime,1,min,23
+2014-01-01,2014,1,Tabligbo,Maritime,1,max,35
+2014-01-01,2014,1,Tabligbo,Maritime,1,min,24
+2014-02-01,2014,2,Tabligbo,Maritime,1,max,36
+2014-02-01,2014,2,Tabligbo,Maritime,1,min,22
+2014-03-01,2014,3,Tabligbo,Maritime,1,max,35
+2014-03-01,2014,3,Tabligbo,Maritime,1,min,24
+2014-04-01,2014,4,Tabligbo,Maritime,1,max,34
+2014-04-01,2014,4,Tabligbo,Maritime,1,min,24
+2014-05-01,2014,5,Tabligbo,Maritime,1,max,34
+2014-05-01,2014,5,Tabligbo,Maritime,1,min,24
+2014-06-01,2014,6,Tabligbo,Maritime,1,max,32
+2014-06-01,2014,6,Tabligbo,Maritime,1,min,23
+2014-07-01,2014,7,Tabligbo,Maritime,1,max,31
+2014-07-01,2014,7,Tabligbo,Maritime,1,min,23
+2014-08-01,2014,8,Tabligbo,Maritime,1,max,30
+2014-08-01,2014,8,Tabligbo,Maritime,1,min,22
+2014-09-01,2014,9,Tabligbo,Maritime,1,max,31
+2014-09-01,2014,9,Tabligbo,Maritime,1,min,23
+2014-10-01,2014,10,Tabligbo,Maritime,1,max,33
+2014-10-01,2014,10,Tabligbo,Maritime,1,min,23
+2014-11-01,2014,11,Tabligbo,Maritime,1,max,34
+2014-11-01,2014,11,Tabligbo,Maritime,1,min,23
+2014-12-01,2014,12,Tabligbo,Maritime,1,max,36
+2014-12-01,2014,12,Tabligbo,Maritime,1,min,22
+2015-01-01,2015,1,Tabligbo,Maritime,1,max,36
+2015-01-01,2015,1,Tabligbo,Maritime,1,min,20
+2015-02-01,2015,2,Tabligbo,Maritime,1,max,36
+2015-02-01,2015,2,Tabligbo,Maritime,1,min,25
+2015-03-01,2015,3,Tabligbo,Maritime,1,max,35
+2015-03-01,2015,3,Tabligbo,Maritime,1,min,24
+2015-04-01,2015,4,Tabligbo,Maritime,1,max,35
+2015-04-01,2015,4,Tabligbo,Maritime,1,min,25
+2015-05-01,2015,5,Tabligbo,Maritime,1,max,35
+2015-05-01,2015,5,Tabligbo,Maritime,1,min,24
+2015-06-01,2015,6,Tabligbo,Maritime,1,max,32
+2015-06-01,2015,6,Tabligbo,Maritime,1,min,23
+2015-07-01,2015,7,Tabligbo,Maritime,1,max,32
+2015-07-01,2015,7,Tabligbo,Maritime,1,min,23
+2015-08-01,2015,8,Tabligbo,Maritime,1,max,32
+2015-08-01,2015,8,Tabligbo,Maritime,1,min,23
+2015-09-01,2015,9,Tabligbo,Maritime,1,max,33
+2015-09-01,2015,9,Tabligbo,Maritime,1,min,23
+2015-10-01,2015,10,Tabligbo,Maritime,1,max,35
+2015-10-01,2015,10,Tabligbo,Maritime,1,min,24
+2015-11-01,2015,11,Tabligbo,Maritime,1,max,35
+2015-11-01,2015,11,Tabligbo,Maritime,1,min,23
+2015-12-01,2015,12,Tabligbo,Maritime,1,max,36
+2015-12-01,2015,12,Tabligbo,Maritime,1,min,20
+2016-01-01,2016,1,Tabligbo,Maritime,1,max,37
+2016-01-01,2016,1,Tabligbo,Maritime,1,min,22
+2016-02-01,2016,2,Tabligbo,Maritime,1,max,38
+2016-02-01,2016,2,Tabligbo,Maritime,1,min,25
+2016-03-01,2016,3,Tabligbo,Maritime,1,max,36
+2016-03-01,2016,3,Tabligbo,Maritime,1,min,26
+2016-04-01,2016,4,Tabligbo,Maritime,1,max,36
+2016-04-01,2016,4,Tabligbo,Maritime,1,min,25
+2016-05-01,2016,5,Tabligbo,Maritime,1,max,35
+2016-05-01,2016,5,Tabligbo,Maritime,1,min,24
+2016-06-01,2016,6,Tabligbo,Maritime,1,max,32
+2016-06-01,2016,6,Tabligbo,Maritime,1,min,23
+2016-07-01,2016,7,Tabligbo,Maritime,1,max,32
+2016-07-01,2016,7,Tabligbo,Maritime,1,min,23
+2016-08-01,2016,8,Tabligbo,Maritime,1,max,31
+2016-08-01,2016,8,Tabligbo,Maritime,1,min,23
+2016-09-01,2016,9,Tabligbo,Maritime,1,max,32
+2016-09-01,2016,9,Tabligbo,Maritime,1,min,23
+2016-10-01,2016,10,Tabligbo,Maritime,1,max,34
+2016-10-01,2016,10,Tabligbo,Maritime,1,min,23
+2016-11-01,2016,11,Tabligbo,Maritime,1,max,35
+2016-11-01,2016,11,Tabligbo,Maritime,1,min,24
+2016-12-01,2016,12,Tabligbo,Maritime,1,max,36
+2016-12-01,2016,12,Tabligbo,Maritime,1,min,23
+2017-01-01,2017,1,Tabligbo,Maritime,1,max,36
+2017-01-01,2017,1,Tabligbo,Maritime,1,min,23
+2017-02-01,2017,2,Tabligbo,Maritime,1,max,37
+2017-02-01,2017,2,Tabligbo,Maritime,1,min,24
+2017-03-01,2017,3,Tabligbo,Maritime,1,max,37
+2017-03-01,2017,3,Tabligbo,Maritime,1,min,25
+2017-04-01,2017,4,Tabligbo,Maritime,1,max,35
+2017-04-01,2017,4,Tabligbo,Maritime,1,min,24
+2017-05-01,2017,5,Tabligbo,Maritime,1,max,34
+2017-05-01,2017,5,Tabligbo,Maritime,1,min,24
+2017-06-01,2017,6,Tabligbo,Maritime,1,max,33
+2017-06-01,2017,6,Tabligbo,Maritime,1,min,24
+2017-07-01,2017,7,Tabligbo,Maritime,1,max,31
+2017-07-01,2017,7,Tabligbo,Maritime,1,min,23
+2017-08-01,2017,8,Tabligbo,Maritime,1,max,30
+2017-08-01,2017,8,Tabligbo,Maritime,1,min,22
+2017-09-01,2017,9,Tabligbo,Maritime,1,max,31
+2017-09-01,2017,9,Tabligbo,Maritime,1,min,23
+2017-10-01,2017,10,Tabligbo,Maritime,1,max,34
+2017-10-01,2017,10,Tabligbo,Maritime,1,min,24
+2017-11-01,2017,11,Tabligbo,Maritime,1,max,34
+2017-11-01,2017,11,Tabligbo,Maritime,1,min,23
+2017-12-01,2017,12,Tabligbo,Maritime,1,max,34
+2017-12-01,2017,12,Tabligbo,Maritime,1,min,23
+2018-01-01,2018,1,Tabligbo,Maritime,1,max,36
+2018-01-01,2018,1,Tabligbo,Maritime,1,min,22
+2018-02-01,2018,2,Tabligbo,Maritime,1,max,36
+2018-02-01,2018,2,Tabligbo,Maritime,1,min,25
+2018-03-01,2018,3,Tabligbo,Maritime,1,max,35
+2018-03-01,2018,3,Tabligbo,Maritime,1,min,25
+2018-04-01,2018,4,Tabligbo,Maritime,1,max,35
+2018-04-01,2018,4,Tabligbo,Maritime,1,min,24
+2018-05-01,2018,5,Tabligbo,Maritime,1,max,34
+2018-05-01,2018,5,Tabligbo,Maritime,1,min,25
+2018-06-01,2018,6,Tabligbo,Maritime,1,max,32
+2018-06-01,2018,6,Tabligbo,Maritime,1,min,23
+2018-07-01,2018,7,Tabligbo,Maritime,1,max,31
+2018-07-01,2018,7,Tabligbo,Maritime,1,min,23
+2018-08-01,2018,8,Tabligbo,Maritime,1,max,31
+2018-08-01,2018,8,Tabligbo,Maritime,1,min,23
+2018-09-01,2018,9,Tabligbo,Maritime,1,max,32
+2018-09-01,2018,9,Tabligbo,Maritime,1,min,23
+2018-10-01,2018,10,Tabligbo,Maritime,1,max,33
+2018-10-01,2018,10,Tabligbo,Maritime,1,min,23
+2018-11-01,2018,11,Tabligbo,Maritime,1,max,34
+2018-11-01,2018,11,Tabligbo,Maritime,1,min,24
+2018-12-01,2018,12,Tabligbo,Maritime,1,max,36
+2018-12-01,2018,12,Tabligbo,Maritime,1,min,22
+2019-01-01,2019,1,Tabligbo,Maritime,1,max,36
+2019-01-01,2019,1,Tabligbo,Maritime,1,min,24
+2019-02-01,2019,2,Tabligbo,Maritime,1,max,36
+2019-02-01,2019,2,Tabligbo,Maritime,1,min,25
+2019-03-01,2019,3,Tabligbo,Maritime,1,max,36
+2019-03-01,2019,3,Tabligbo,Maritime,1,min,25
+2019-04-01,2019,4,Tabligbo,Maritime,1,max,35
+2019-04-01,2019,4,Tabligbo,Maritime,1,min,25
+2019-05-01,2019,5,Tabligbo,Maritime,1,max,35
+2019-05-01,2019,5,Tabligbo,Maritime,1,min,25
+2019-06-01,2019,6,Tabligbo,Maritime,1,max,32
+2019-06-01,2019,6,Tabligbo,Maritime,1,min,23
+2019-07-01,2019,7,Tabligbo,Maritime,1,max,32
+2019-07-01,2019,7,Tabligbo,Maritime,1,min,23
+2019-08-01,2019,8,Tabligbo,Maritime,1,max,31
+2019-08-01,2019,8,Tabligbo,Maritime,1,min,23
+2019-09-01,2019,9,Tabligbo,Maritime,1,max,31
+2019-09-01,2019,9,Tabligbo,Maritime,1,min,23
+2019-10-01,2019,10,Tabligbo,Maritime,1,max,32
+2019-10-01,2019,10,Tabligbo,Maritime,1,min,24
+2019-11-01,2019,11,Tabligbo,Maritime,1,max,34
+2019-11-01,2019,11,Tabligbo,Maritime,1,min,23
+2019-12-01,2019,12,Tabligbo,Maritime,1,max,35
+2019-12-01,2019,12,Tabligbo,Maritime,1,min,23
+2013-01-01,2013,1,Kouma konda,Plateaux,2,max,32
+2013-01-01,2013,1,Kouma konda,Plateaux,2,min,21
+2013-02-01,2013,2,Kouma konda,Plateaux,2,max,33
+2013-02-01,2013,2,Kouma konda,Plateaux,2,min,21
+2013-03-01,2013,3,Kouma konda,Plateaux,2,max,31
+2013-03-01,2013,3,Kouma konda,Plateaux,2,min,22
+2013-04-01,2013,4,Kouma konda,Plateaux,2,max,30
+2013-04-01,2013,4,Kouma konda,Plateaux,2,min,21
+2013-05-01,2013,5,Kouma konda,Plateaux,2,max,29
+2013-05-01,2013,5,Kouma konda,Plateaux,2,min,21
+2013-06-01,2013,6,Kouma konda,Plateaux,2,max,28
+2013-06-01,2013,6,Kouma konda,Plateaux,2,min,20
+2013-07-01,2013,7,Kouma konda,Plateaux,2,max,26
+2013-07-01,2013,7,Kouma konda,Plateaux,2,min,20
+2013-08-01,2013,8,Kouma konda,Plateaux,2,max,26
+2013-08-01,2013,8,Kouma konda,Plateaux,2,min,19
+2013-09-01,2013,9,Kouma konda,Plateaux,2,max,28
+2013-09-01,2013,9,Kouma konda,Plateaux,2,min,20
+2013-10-01,2013,10,Kouma konda,Plateaux,2,max,29
+2013-10-01,2013,10,Kouma konda,Plateaux,2,min,20
+2013-11-01,2013,11,Kouma konda,Plateaux,2,max,30
+2013-11-01,2013,11,Kouma konda,Plateaux,2,min,20
+2013-12-01,2013,12,Kouma konda,Plateaux,2,max,31
+2013-12-01,2013,12,Kouma konda,Plateaux,2,min,20
+2014-01-01,2014,1,Kouma konda,Plateaux,2,max,31
+2014-01-01,2014,1,Kouma konda,Plateaux,2,min,21
+2014-02-01,2014,2,Kouma konda,Plateaux,2,max,32
+2014-02-01,2014,2,Kouma konda,Plateaux,2,min,21
+2014-03-01,2014,3,Kouma konda,Plateaux,2,max,32
+2014-03-01,2014,3,Kouma konda,Plateaux,2,min,21
+2014-04-01,2014,4,Kouma konda,Plateaux,2,max,31
+2014-04-01,2014,4,Kouma konda,Plateaux,2,min,21
+2014-05-01,2014,5,Kouma konda,Plateaux,2,max,29
+2014-05-01,2014,5,Kouma konda,Plateaux,2,min,21
+2014-06-01,2014,6,Kouma konda,Plateaux,2,max,28
+2014-06-01,2014,6,Kouma konda,Plateaux,2,min,20
+2014-07-01,2014,7,Kouma konda,Plateaux,2,max,26
+2014-07-01,2014,7,Kouma konda,Plateaux,2,min,20
+2014-08-01,2014,8,Kouma konda,Plateaux,2,max,25
+2014-08-01,2014,8,Kouma konda,Plateaux,2,min,19
+2014-09-01,2014,9,Kouma konda,Plateaux,2,max,26
+2014-09-01,2014,9,Kouma konda,Plateaux,2,min,20
+2014-10-01,2014,10,Kouma konda,Plateaux,2,max,28
+2014-10-01,2014,10,Kouma konda,Plateaux,2,min,20
+2014-11-01,2014,11,Kouma konda,Plateaux,2,max,29
+2014-11-01,2014,11,Kouma konda,Plateaux,2,min,20
+2014-12-01,2014,12,Kouma konda,Plateaux,2,max,30
+2014-12-01,2014,12,Kouma konda,Plateaux,2,min,20
+2015-01-01,2015,1,Kouma konda,Plateaux,2,max,31
+2015-01-01,2015,1,Kouma konda,Plateaux,2,min,20
+2015-02-01,2015,2,Kouma konda,Plateaux,2,max,31
+2015-02-01,2015,2,Kouma konda,Plateaux,2,min,21
+2015-03-01,2015,3,Kouma konda,Plateaux,2,max,31
+2015-03-01,2015,3,Kouma konda,Plateaux,2,min,21
+2015-04-01,2015,4,Kouma konda,Plateaux,2,max,30
+2015-04-01,2015,4,Kouma konda,Plateaux,2,min,21
+2015-05-01,2015,5,Kouma konda,Plateaux,2,max,30
+2015-05-01,2015,5,Kouma konda,Plateaux,2,min,21
+2015-06-01,2015,6,Kouma konda,Plateaux,2,max,28
+2015-06-01,2015,6,Kouma konda,Plateaux,2,min,20
+2015-07-01,2015,7,Kouma konda,Plateaux,2,max,27
+2015-07-01,2015,7,Kouma konda,Plateaux,2,min,19
+2015-08-01,2015,8,Kouma konda,Plateaux,2,max,27
+2015-08-01,2015,8,Kouma konda,Plateaux,2,min,20
+2015-09-01,2015,9,Kouma konda,Plateaux,2,max,27
+2015-09-01,2015,9,Kouma konda,Plateaux,2,min,20
+2015-10-01,2015,10,Kouma konda,Plateaux,2,max,29
+2015-10-01,2015,10,Kouma konda,Plateaux,2,min,20
+2015-11-01,2015,11,Kouma konda,Plateaux,2,max,30
+2015-11-01,2015,11,Kouma konda,Plateaux,2,min,21
+2015-12-01,2015,12,Kouma konda,Plateaux,2,max,31
+2015-12-01,2015,12,Kouma konda,Plateaux,2,min,21
+2016-01-01,2016,1,Kouma konda,Plateaux,2,max,32
+2016-01-01,2016,1,Kouma konda,Plateaux,2,min,21
+2016-02-01,2016,2,Kouma konda,Plateaux,2,max,34
+2016-02-01,2016,2,Kouma konda,Plateaux,2,min,22
+2016-03-01,2016,3,Kouma konda,Plateaux,2,max,32
+2016-03-01,2016,3,Kouma konda,Plateaux,2,min,22
+2016-04-01,2016,4,Kouma konda,Plateaux,2,max,31
+2016-04-01,2016,4,Kouma konda,Plateaux,2,min,22
+2016-05-01,2016,5,Kouma konda,Plateaux,2,max,29
+2016-05-01,2016,5,Kouma konda,Plateaux,2,min,22
+2016-06-01,2016,6,Kouma konda,Plateaux,2,max,27
+2016-06-01,2016,6,Kouma konda,Plateaux,2,min,20
+2016-07-01,2016,7,Kouma konda,Plateaux,2,max,26
+2016-07-01,2016,7,Kouma konda,Plateaux,2,min,20
+2016-08-01,2016,8,Kouma konda,Plateaux,2,max,26
+2016-08-01,2016,8,Kouma konda,Plateaux,2,min,20
+2016-09-01,2016,9,Kouma konda,Plateaux,2,max,27
+2016-09-01,2016,9,Kouma konda,Plateaux,2,min,20
+2016-10-01,2016,10,Kouma konda,Plateaux,2,max,29
+2016-10-01,2016,10,Kouma konda,Plateaux,2,min,20
+2016-11-01,2016,11,Kouma konda,Plateaux,2,max,30
+2016-11-01,2016,11,Kouma konda,Plateaux,2,min,21
+2016-12-01,2016,12,Kouma konda,Plateaux,2,max,31
+2016-12-01,2016,12,Kouma konda,Plateaux,2,min,21
+2017-01-01,2017,1,Kouma konda,Plateaux,2,max,32
+2017-01-01,2017,1,Kouma konda,Plateaux,2,min,21
+2017-02-01,2017,2,Kouma konda,Plateaux,2,max,32
+2017-02-01,2017,2,Kouma konda,Plateaux,2,min,22
+2017-03-01,2017,3,Kouma konda,Plateaux,2,max,32
+2017-03-01,2017,3,Kouma konda,Plateaux,2,min,22
+2017-04-01,2017,4,Kouma konda,Plateaux,2,max,30
+2017-04-01,2017,4,Kouma konda,Plateaux,2,min,22
+2017-05-01,2017,5,Kouma konda,Plateaux,2,max,30
+2017-05-01,2017,5,Kouma konda,Plateaux,2,min,21
+2017-06-01,2017,6,Kouma konda,Plateaux,2,max,28
+2017-06-01,2017,6,Kouma konda,Plateaux,2,min,21
+2017-07-01,2017,7,Kouma konda,Plateaux,2,max,26
+2017-07-01,2017,7,Kouma konda,Plateaux,2,min,20
+2017-08-01,2017,8,Kouma konda,Plateaux,2,max,26
+2017-08-01,2017,8,Kouma konda,Plateaux,2,min,20
+2017-09-01,2017,9,Kouma konda,Plateaux,2,max,27
+2017-09-01,2017,9,Kouma konda,Plateaux,2,min,20
+2017-10-01,2017,10,Kouma konda,Plateaux,2,max,29
+2017-10-01,2017,10,Kouma konda,Plateaux,2,min,21
+2017-11-01,2017,11,Kouma konda,Plateaux,2,max,29
+2017-11-01,2017,11,Kouma konda,Plateaux,2,min,21
+2017-12-01,2017,12,Kouma konda,Plateaux,2,max,30
+2017-12-01,2017,12,Kouma konda,Plateaux,2,min,21
+2018-01-01,2018,1,Kouma konda,Plateaux,2,max,31
+2018-01-01,2018,1,Kouma konda,Plateaux,2,min,21
+2018-02-01,2018,2,Kouma konda,Plateaux,2,max,33
+2018-02-01,2018,2,Kouma konda,Plateaux,2,min,21
+2018-03-01,2018,3,Kouma konda,Plateaux,2,max,31
+2018-03-01,2018,3,Kouma konda,Plateaux,2,min,21
+2018-04-01,2018,4,Kouma konda,Plateaux,2,max,30
+2018-04-01,2018,4,Kouma konda,Plateaux,2,min,21
+2018-05-01,2018,5,Kouma konda,Plateaux,2,max,29
+2018-05-01,2018,5,Kouma konda,Plateaux,2,min,21
+2018-06-01,2018,6,Kouma konda,Plateaux,2,max,27
+2018-06-01,2018,6,Kouma konda,Plateaux,2,min,21
+2018-07-01,2018,7,Kouma konda,Plateaux,2,max,26
+2018-07-01,2018,7,Kouma konda,Plateaux,2,min,21
+2018-08-01,2018,8,Kouma konda,Plateaux,2,max,25
+2018-08-01,2018,8,Kouma konda,Plateaux,2,min,20
+2018-09-01,2018,9,Kouma konda,Plateaux,2,max,26
+2018-09-01,2018,9,Kouma konda,Plateaux,2,min,20
+2018-10-01,2018,10,Kouma konda,Plateaux,2,max,27
+2018-10-01,2018,10,Kouma konda,Plateaux,2,min,20
+2018-11-01,2018,11,Kouma konda,Plateaux,2,max,29
+2018-11-01,2018,11,Kouma konda,Plateaux,2,min,21
+2018-12-01,2018,12,Kouma konda,Plateaux,2,max,30
+2018-12-01,2018,12,Kouma konda,Plateaux,2,min,21
+2019-01-01,2019,1,Kouma konda,Plateaux,2,max,31
+2019-01-01,2019,1,Kouma konda,Plateaux,2,min,21
+2019-02-01,2019,2,Kouma konda,Plateaux,2,max,31
+2019-02-01,2019,2,Kouma konda,Plateaux,2,min,22
+2019-03-01,2019,3,Kouma konda,Plateaux,2,max,31
+2019-03-01,2019,3,Kouma konda,Plateaux,2,min,22
+2019-04-01,2019,4,Kouma konda,Plateaux,2,max,30
+2019-04-01,2019,4,Kouma konda,Plateaux,2,min,22
+2019-05-01,2019,5,Kouma konda,Plateaux,2,max,29
+2019-05-01,2019,5,Kouma konda,Plateaux,2,min,21
+2019-06-01,2019,6,Kouma konda,Plateaux,2,max,27
+2019-06-01,2019,6,Kouma konda,Plateaux,2,min,22
+2019-07-01,2019,7,Kouma konda,Plateaux,2,max,26
+2019-07-01,2019,7,Kouma konda,Plateaux,2,min,20
+2019-08-01,2019,8,Kouma konda,Plateaux,2,max,26
+2019-08-01,2019,8,Kouma konda,Plateaux,2,min,20
+2019-09-01,2019,9,Kouma konda,Plateaux,2,max,26
+2019-09-01,2019,9,Kouma konda,Plateaux,2,min,20
+2019-10-01,2019,10,Kouma konda,Plateaux,2,max,26
+2019-10-01,2019,10,Kouma konda,Plateaux,2,min,21
+2019-11-01,2019,11,Kouma konda,Plateaux,2,max,29
+2019-11-01,2019,11,Kouma konda,Plateaux,2,min,21
+2019-12-01,2019,12,Kouma konda,Plateaux,2,max,31
+2019-12-01,2019,12,Kouma konda,Plateaux,2,min,21
+2013-01-01,2013,1,Atakpamé,Plateaux,3,max,34
+2013-01-01,2013,1,Atakpamé,Plateaux,3,min,23
+2013-02-01,2013,2,Atakpamé,Plateaux,3,max,36
+2013-02-01,2013,2,Atakpamé,Plateaux,3,min,23
+2013-03-01,2013,3,Atakpamé,Plateaux,3,max,34
+2013-03-01,2013,3,Atakpamé,Plateaux,3,min,23
+2013-04-01,2013,4,Atakpamé,Plateaux,3,max,32
+2013-04-01,2013,4,Atakpamé,Plateaux,3,min,22
+2013-05-01,2013,5,Atakpamé,Plateaux,3,max,31
+2013-05-01,2013,5,Atakpamé,Plateaux,3,min,22
+2013-06-01,2013,6,Atakpamé,Plateaux,3,max,30
+2013-06-01,2013,6,Atakpamé,Plateaux,3,min,21
+2013-07-01,2013,7,Atakpamé,Plateaux,3,max,29
+2013-07-01,2013,7,Atakpamé,Plateaux,3,min,20
+2013-08-01,2013,8,Atakpamé,Plateaux,3,max,30
+2013-08-01,2013,8,Atakpamé,Plateaux,3,min,21
+2013-09-01,2013,9,Atakpamé,Plateaux,3,max,30
+2013-09-01,2013,9,Atakpamé,Plateaux,3,min,21
+2013-10-01,2013,10,Atakpamé,Plateaux,3,max,32
+2013-10-01,2013,10,Atakpamé,Plateaux,3,min,21
+2013-11-01,2013,11,Atakpamé,Plateaux,3,max,34
+2013-11-01,2013,11,Atakpamé,Plateaux,3,min,22
+2013-12-01,2013,12,Atakpamé,Plateaux,3,max,34
+2013-12-01,2013,12,Atakpamé,Plateaux,3,min,22
+2014-01-01,2014,1,Atakpamé,Plateaux,3,max,35
+2014-01-01,2014,1,Atakpamé,Plateaux,3,min,22
+2014-02-01,2014,2,Atakpamé,Plateaux,3,max,35
+2014-02-01,2014,2,Atakpamé,Plateaux,3,min,23
+2014-03-01,2014,3,Atakpamé,Plateaux,3,max,34
+2014-03-01,2014,3,Atakpamé,Plateaux,3,min,22
+2014-04-01,2014,4,Atakpamé,Plateaux,3,max,34
+2014-04-01,2014,4,Atakpamé,Plateaux,3,min,23
+2014-05-01,2014,5,Atakpamé,Plateaux,3,max,32
+2014-05-01,2014,5,Atakpamé,Plateaux,3,min,23
+2014-06-01,2014,6,Atakpamé,Plateaux,3,max,31
+2014-06-01,2014,6,Atakpamé,Plateaux,3,min,22
+2014-07-01,2014,7,Atakpamé,Plateaux,3,max,30
+2014-07-01,2014,7,Atakpamé,Plateaux,3,min,21
+2014-08-01,2014,8,Atakpamé,Plateaux,3,max,28
+2014-08-01,2014,8,Atakpamé,Plateaux,3,min,21
+2014-09-01,2014,9,Atakpamé,Plateaux,3,max,30
+2014-09-01,2014,9,Atakpamé,Plateaux,3,min,21
+2014-10-01,2014,10,Atakpamé,Plateaux,3,max,32
+2014-10-01,2014,10,Atakpamé,Plateaux,3,min,21
+2014-11-01,2014,11,Atakpamé,Plateaux,3,max,33
+2014-11-01,2014,11,Atakpamé,Plateaux,3,min,22
+2014-12-01,2014,12,Atakpamé,Plateaux,3,max,34
+2014-12-01,2014,12,Atakpamé,Plateaux,3,min,22
+2015-01-01,2015,1,Atakpamé,Plateaux,3,max,33
+2015-01-01,2015,1,Atakpamé,Plateaux,3,min,22
+2015-02-01,2015,2,Atakpamé,Plateaux,3,max,36
+2015-02-01,2015,2,Atakpamé,Plateaux,3,min,23
+2015-03-01,2015,3,Atakpamé,Plateaux,3,max,34
+2015-03-01,2015,3,Atakpamé,Plateaux,3,min,23
+2015-04-01,2015,4,Atakpamé,Plateaux,3,max,33
+2015-04-01,2015,4,Atakpamé,Plateaux,3,min,23
+2015-05-01,2015,5,Atakpamé,Plateaux,3,max,33
+2015-05-01,2015,5,Atakpamé,Plateaux,3,min,23
+2015-06-01,2015,6,Atakpamé,Plateaux,3,max,31
+2015-06-01,2015,6,Atakpamé,Plateaux,3,min,21
+2015-07-01,2015,7,Atakpamé,Plateaux,3,max,30
+2015-07-01,2015,7,Atakpamé,Plateaux,3,min,21
+2015-08-01,2015,8,Atakpamé,Plateaux,3,max,29
+2015-08-01,2015,8,Atakpamé,Plateaux,3,min,21
+2015-09-01,2015,9,Atakpamé,Plateaux,3,max,30
+2015-09-01,2015,9,Atakpamé,Plateaux,3,min,21
+2015-10-01,2015,10,Atakpamé,Plateaux,3,max,31
+2015-10-01,2015,10,Atakpamé,Plateaux,3,min,22
+2015-11-01,2015,11,Atakpamé,Plateaux,3,max,33
+2015-11-01,2015,11,Atakpamé,Plateaux,3,min,22
+2015-12-01,2015,12,Atakpamé,Plateaux,3,max,33
+2015-12-01,2015,12,Atakpamé,Plateaux,3,min,22
+2016-01-01,2016,1,Atakpamé,Plateaux,3,max,34
+2016-01-01,2016,1,Atakpamé,Plateaux,3,min,23
+2016-02-01,2016,2,Atakpamé,Plateaux,3,max,36
+2016-02-01,2016,2,Atakpamé,Plateaux,3,min,24
+2016-03-01,2016,3,Atakpamé,Plateaux,3,max,36
+2016-03-01,2016,3,Atakpamé,Plateaux,3,min,23
+2016-04-01,2016,4,Atakpamé,Plateaux,3,max,34
+2016-04-01,2016,4,Atakpamé,Plateaux,3,min,23
+2016-05-01,2016,5,Atakpamé,Plateaux,3,max,33
+2016-05-01,2016,5,Atakpamé,Plateaux,3,min,24
+2016-06-01,2016,6,Atakpamé,Plateaux,3,max,30
+2016-06-01,2016,6,Atakpamé,Plateaux,3,min,22
+2016-07-01,2016,7,Atakpamé,Plateaux,3,max,29
+2016-07-01,2016,7,Atakpamé,Plateaux,3,min,22
+2016-08-01,2016,8,Atakpamé,Plateaux,3,max,29
+2016-08-01,2016,8,Atakpamé,Plateaux,3,min,22
+2016-09-01,2016,9,Atakpamé,Plateaux,3,max,30
+2016-09-01,2016,9,Atakpamé,Plateaux,3,min,22
+2016-10-01,2016,10,Atakpamé,Plateaux,3,max,31
+2016-10-01,2016,10,Atakpamé,Plateaux,3,min,22
+2016-11-01,2016,11,Atakpamé,Plateaux,3,max,34
+2016-11-01,2016,11,Atakpamé,Plateaux,3,min,23
+2016-12-01,2016,12,Atakpamé,Plateaux,3,max,34
+2016-12-01,2016,12,Atakpamé,Plateaux,3,min,27
+2017-01-01,2017,1,Atakpamé,Plateaux,3,max,34
+2017-01-01,2017,1,Atakpamé,Plateaux,3,min,23
+2017-02-01,2017,2,Atakpamé,Plateaux,3,max,36
+2017-02-01,2017,2,Atakpamé,Plateaux,3,min,24
+2017-03-01,2017,3,Atakpamé,Plateaux,3,max,36
+2017-03-01,2017,3,Atakpamé,Plateaux,3,min,24
+2017-04-01,2017,4,Atakpamé,Plateaux,3,max,34
+2017-04-01,2017,4,Atakpamé,Plateaux,3,min,23
+2017-05-01,2017,5,Atakpamé,Plateaux,3,max,33
+2017-05-01,2017,5,Atakpamé,Plateaux,3,min,23
+2017-06-01,2017,6,Atakpamé,Plateaux,3,max,31
+2017-06-01,2017,6,Atakpamé,Plateaux,3,min,22
+2017-07-01,2017,7,Atakpamé,Plateaux,3,max,29
+2017-07-01,2017,7,Atakpamé,Plateaux,3,min,22
+2017-08-01,2017,8,Atakpamé,Plateaux,3,max,28
+2017-08-01,2017,8,Atakpamé,Plateaux,3,min,21
+2017-09-01,2017,9,Atakpamé,Plateaux,3,max,29
+2017-09-01,2017,9,Atakpamé,Plateaux,3,min,21
+2017-10-01,2017,10,Atakpamé,Plateaux,3,max,32
+2017-10-01,2017,10,Atakpamé,Plateaux,3,min,22
+2017-11-01,2017,11,Atakpamé,Plateaux,3,max,34
+2017-11-01,2017,11,Atakpamé,Plateaux,3,min,22
+2017-12-01,2017,12,Atakpamé,Plateaux,3,max,34
+2017-12-01,2017,12,Atakpamé,Plateaux,3,min,23
+2018-01-01,2018,1,Atakpamé,Plateaux,3,max,33
+2018-01-01,2018,1,Atakpamé,Plateaux,3,min,23
+2018-02-01,2018,2,Atakpamé,Plateaux,3,max,35
+2018-02-01,2018,2,Atakpamé,Plateaux,3,min,24
+2018-03-01,2018,3,Atakpamé,Plateaux,3,max,34
+2018-03-01,2018,3,Atakpamé,Plateaux,3,min,23
+2018-04-01,2018,4,Atakpamé,Plateaux,3,max,33
+2018-04-01,2018,4,Atakpamé,Plateaux,3,min,23
+2018-05-01,2018,5,Atakpamé,Plateaux,3,max,32
+2018-05-01,2018,5,Atakpamé,Plateaux,3,min,22
+2018-06-01,2018,6,Atakpamé,Plateaux,3,max,30
+2018-06-01,2018,6,Atakpamé,Plateaux,3,min,22
+2018-07-01,2018,7,Atakpamé,Plateaux,3,max,29
+2018-07-01,2018,7,Atakpamé,Plateaux,3,min,22
+2018-08-01,2018,8,Atakpamé,Plateaux,3,max,29
+2018-08-01,2018,8,Atakpamé,Plateaux,3,min,21
+2018-09-01,2018,9,Atakpamé,Plateaux,3,max,30
+2018-09-01,2018,9,Atakpamé,Plateaux,3,min,22
+2018-10-01,2018,10,Atakpamé,Plateaux,3,max,31
+2018-10-01,2018,10,Atakpamé,Plateaux,3,min,22
+2018-11-01,2018,11,Atakpamé,Plateaux,3,max,33
+2018-11-01,2018,11,Atakpamé,Plateaux,3,min,23
+2018-12-01,2018,12,Atakpamé,Plateaux,3,max,33
+2018-12-01,2018,12,Atakpamé,Plateaux,3,min,23
+2019-01-01,2019,1,Atakpamé,Plateaux,3,max,35
+2019-01-01,2019,1,Atakpamé,Plateaux,3,min,23
+2019-02-01,2019,2,Atakpamé,Plateaux,3,max,36
+2019-02-01,2019,2,Atakpamé,Plateaux,3,min,24
+2019-03-01,2019,3,Atakpamé,Plateaux,3,max,35
+2019-03-01,2019,3,Atakpamé,Plateaux,3,min,24
+2019-04-01,2019,4,Atakpamé,Plateaux,3,max,34
+2019-04-01,2019,4,Atakpamé,Plateaux,3,min,23
+2019-05-01,2019,5,Atakpamé,Plateaux,3,max,32
+2019-05-01,2019,5,Atakpamé,Plateaux,3,min,23
+2019-06-01,2019,6,Atakpamé,Plateaux,3,max,31
+2019-06-01,2019,6,Atakpamé,Plateaux,3,min,22
+2019-07-01,2019,7,Atakpamé,Plateaux,3,max,30
+2019-07-01,2019,7,Atakpamé,Plateaux,3,min,23
+2019-08-01,2019,8,Atakpamé,Plateaux,3,max,29
+2019-08-01,2019,8,Atakpamé,Plateaux,3,min,21
+2019-09-01,2019,9,Atakpamé,Plateaux,3,max,30
+2019-09-01,2019,9,Atakpamé,Plateaux,3,min,22
+2019-10-01,2019,10,Atakpamé,Plateaux,3,max,30
+2019-10-01,2019,10,Atakpamé,Plateaux,3,min,22
+2019-11-01,2019,11,Atakpamé,Plateaux,3,max,33
+2019-11-01,2019,11,Atakpamé,Plateaux,3,min,23
+2019-12-01,2019,12,Atakpamé,Plateaux,3,max,34
+2019-12-01,2019,12,Atakpamé,Plateaux,3,min,23
+2013-01-01,2013,1,Sokodé,Centrale,4,max,35
+2013-01-01,2013,1,Sokodé,Centrale,4,min,19
+2013-02-01,2013,2,Sokodé,Centrale,4,max,38
+2013-02-01,2013,2,Sokodé,Centrale,4,min,21
+2013-03-01,2013,3,Sokodé,Centrale,4,max,36
+2013-03-01,2013,3,Sokodé,Centrale,4,min,23
+2013-04-01,2013,4,Sokodé,Centrale,4,max,34
+2013-04-01,2013,4,Sokodé,Centrale,4,min,22
+2013-05-01,2013,5,Sokodé,Centrale,4,max,33
+2013-05-01,2013,5,Sokodé,Centrale,4,min,22
+2013-06-01,2013,6,Sokodé,Centrale,4,max,32
+2013-06-01,2013,6,Sokodé,Centrale,4,min,21
+2013-07-01,2013,7,Sokodé,Centrale,4,max,30
+2013-07-01,2013,7,Sokodé,Centrale,4,min,21
+2013-08-01,2013,8,Sokodé,Centrale,4,max,29
+2013-08-01,2013,8,Sokodé,Centrale,4,min,21
+2013-09-01,2013,9,Sokodé,Centrale,4,max,30
+2013-09-01,2013,9,Sokodé,Centrale,4,min,22
+2013-10-01,2013,10,Sokodé,Centrale,4,max,33
+2013-10-01,2013,10,Sokodé,Centrale,4,min,21
+2013-11-01,2013,11,Sokodé,Centrale,4,max,35
+2013-11-01,2013,11,Sokodé,Centrale,4,min,20
+2013-12-01,2013,12,Sokodé,Centrale,4,max,35
+2013-12-01,2013,12,Sokodé,Centrale,4,min,19
+2014-01-01,2014,1,Sokodé,Centrale,4,max,35
+2014-01-01,2014,1,Sokodé,Centrale,4,min,20
+2014-02-01,2014,2,Sokodé,Centrale,4,max,36
+2014-02-01,2014,2,Sokodé,Centrale,4,min,21
+2014-03-01,2014,3,Sokodé,Centrale,4,max,36
+2014-03-01,2014,3,Sokodé,Centrale,4,min,23
+2014-04-01,2014,4,Sokodé,Centrale,4,max,35
+2014-04-01,2014,4,Sokodé,Centrale,4,min,23
+2014-05-01,2014,5,Sokodé,Centrale,4,max,33
+2014-05-01,2014,5,Sokodé,Centrale,4,min,23
+2014-06-01,2014,6,Sokodé,Centrale,4,max,33
+2014-06-01,2014,6,Sokodé,Centrale,4,min,23
+2014-07-01,2014,7,Sokodé,Centrale,4,max,31
+2014-07-01,2014,7,Sokodé,Centrale,4,min,22
+2014-08-01,2014,8,Sokodé,Centrale,4,max,29
+2014-08-01,2014,8,Sokodé,Centrale,4,min,21
+2014-09-01,2014,9,Sokodé,Centrale,4,max,31
+2014-09-01,2014,9,Sokodé,Centrale,4,min,21
+2014-10-01,2014,10,Sokodé,Centrale,4,max,33
+2014-10-01,2014,10,Sokodé,Centrale,4,min,22
+2014-11-01,2014,11,Sokodé,Centrale,4,max,34
+2014-11-01,2014,11,Sokodé,Centrale,4,min,21
+2014-12-01,2014,12,Sokodé,Centrale,4,max,35
+2014-12-01,2014,12,Sokodé,Centrale,4,min,19
+2015-01-01,2015,1,Sokodé,Centrale,4,max,35
+2015-01-01,2015,1,Sokodé,Centrale,4,min,19
+2015-02-01,2015,2,Sokodé,Centrale,4,max,37
+2015-02-01,2015,2,Sokodé,Centrale,4,min,22
+2015-03-01,2015,3,Sokodé,Centrale,4,max,36
+2015-03-01,2015,3,Sokodé,Centrale,4,min,23
+2015-04-01,2015,4,Sokodé,Centrale,4,max,37
+2015-04-01,2015,4,Sokodé,Centrale,4,min,23
+2015-05-01,2015,5,Sokodé,Centrale,4,max,35
+2015-05-01,2015,5,Sokodé,Centrale,4,min,23
+2015-06-01,2015,6,Sokodé,Centrale,4,max,31
+2015-06-01,2015,6,Sokodé,Centrale,4,min,22
+2015-07-01,2015,7,Sokodé,Centrale,4,max,31
+2015-07-01,2015,7,Sokodé,Centrale,4,min,22
+2015-08-01,2015,8,Sokodé,Centrale,4,max,29
+2015-08-01,2015,8,Sokodé,Centrale,4,min,22
+2015-09-01,2015,9,Sokodé,Centrale,4,max,30
+2015-09-01,2015,9,Sokodé,Centrale,4,min,22
+2015-10-01,2015,10,Sokodé,Centrale,4,max,32
+2015-10-01,2015,10,Sokodé,Centrale,4,min,22
+2015-11-01,2015,11,Sokodé,Centrale,4,max,35
+2015-11-01,2015,11,Sokodé,Centrale,4,min,20
+2015-12-01,2015,12,Sokodé,Centrale,4,max,33
+2015-12-01,2015,12,Sokodé,Centrale,4,min,20
+2016-01-01,2016,1,Sokodé,Centrale,4,max,35
+2016-01-01,2016,1,Sokodé,Centrale,4,min,20
+2016-02-01,2016,2,Sokodé,Centrale,4,max,37
+2016-02-01,2016,2,Sokodé,Centrale,4,min,22
+2016-03-01,2016,3,Sokodé,Centrale,4,max,36
+2016-03-01,2016,3,Sokodé,Centrale,4,min,24
+2016-04-01,2016,4,Sokodé,Centrale,4,max,34
+2016-04-01,2016,4,Sokodé,Centrale,4,min,24
+2016-05-01,2016,5,Sokodé,Centrale,4,max,33
+2016-05-01,2016,5,Sokodé,Centrale,4,min,23
+2016-06-01,2016,6,Sokodé,Centrale,4,max,31
+2016-06-01,2016,6,Sokodé,Centrale,4,min,22
+2016-07-01,2016,7,Sokodé,Centrale,4,max,30
+2016-07-01,2016,7,Sokodé,Centrale,4,min,22
+2016-08-01,2016,8,Sokodé,Centrale,4,max,29
+2016-08-01,2016,8,Sokodé,Centrale,4,min,22
+2016-09-01,2016,9,Sokodé,Centrale,4,max,30
+2016-09-01,2016,9,Sokodé,Centrale,4,min,22
+2016-10-01,2016,10,Sokodé,Centrale,4,max,33
+2016-10-01,2016,10,Sokodé,Centrale,4,min,22
+2016-11-01,2016,11,Sokodé,Centrale,4,max,36
+2016-11-01,2016,11,Sokodé,Centrale,4,min,20
+2016-12-01,2016,12,Sokodé,Centrale,4,max,35
+2016-12-01,2016,12,Sokodé,Centrale,4,min,20
+2017-01-01,2017,1,Sokodé,Centrale,4,max,36
+2017-01-01,2017,1,Sokodé,Centrale,4,min,20
+2017-02-01,2017,2,Sokodé,Centrale,4,max,34
+2017-02-01,2017,2,Sokodé,Centrale,4,min,20
+2017-03-01,2017,3,Sokodé,Centrale,4,max,38
+2017-03-01,2017,3,Sokodé,Centrale,4,min,23
+2017-04-01,2017,4,Sokodé,Centrale,4,max,35
+2017-04-01,2017,4,Sokodé,Centrale,4,min,24
+2017-05-01,2017,5,Sokodé,Centrale,4,max,33
+2017-05-01,2017,5,Sokodé,Centrale,4,min,23
+2017-06-01,2017,6,Sokodé,Centrale,4,max,31
+2017-06-01,2017,6,Sokodé,Centrale,4,min,22
+2017-07-01,2017,7,Sokodé,Centrale,4,max,29
+2017-07-01,2017,7,Sokodé,Centrale,4,min,22
+2017-08-01,2017,8,Sokodé,Centrale,4,max,29
+2017-08-01,2017,8,Sokodé,Centrale,4,min,21
+2017-09-01,2017,9,Sokodé,Centrale,4,max,30
+2017-09-01,2017,9,Sokodé,Centrale,4,min,22
+2017-10-01,2017,10,Sokodé,Centrale,4,max,34
+2017-10-01,2017,10,Sokodé,Centrale,4,min,21
+2017-11-01,2017,11,Sokodé,Centrale,4,max,35
+2017-11-01,2017,11,Sokodé,Centrale,4,min,20
+2017-12-01,2017,12,Sokodé,Centrale,4,max,35
+2017-12-01,2017,12,Sokodé,Centrale,4,min,19
+2018-01-01,2018,1,Sokodé,Centrale,4,max,34
+2018-01-01,2018,1,Sokodé,Centrale,4,min,19
+2018-02-01,2018,2,Sokodé,Centrale,4,max,37
+2018-02-01,2018,2,Sokodé,Centrale,4,min,22
+2018-03-01,2018,3,Sokodé,Centrale,4,max,35
+2018-03-01,2018,3,Sokodé,Centrale,4,min,23
+2018-04-01,2018,4,Sokodé,Centrale,4,max,35
+2018-04-01,2018,4,Sokodé,Centrale,4,min,23
+2018-05-01,2018,5,Sokodé,Centrale,4,max,33
+2018-05-01,2018,5,Sokodé,Centrale,4,min,23
+2018-06-01,2018,6,Sokodé,Centrale,4,max,31
+2018-06-01,2018,6,Sokodé,Centrale,4,min,22
+2018-07-01,2018,7,Sokodé,Centrale,4,max,30
+2018-07-01,2018,7,Sokodé,Centrale,4,min,22
+2018-08-01,2018,8,Sokodé,Centrale,4,max,29
+2018-08-01,2018,8,Sokodé,Centrale,4,min,22
+2018-09-01,2018,9,Sokodé,Centrale,4,max,30
+2018-09-01,2018,9,Sokodé,Centrale,4,min,22
+2018-10-01,2018,10,Sokodé,Centrale,4,max,32
+2018-10-01,2018,10,Sokodé,Centrale,4,min,22
+2018-11-01,2018,11,Sokodé,Centrale,4,max,35
+2018-11-01,2018,11,Sokodé,Centrale,4,min,20
+2018-12-01,2018,12,Sokodé,Centrale,4,max,35
+2018-12-01,2018,12,Sokodé,Centrale,4,min,19
+2019-01-01,2019,1,Sokodé,Centrale,4,max,36
+2019-01-01,2019,1,Sokodé,Centrale,4,min,20
+2019-02-01,2019,2,Sokodé,Centrale,4,max,37
+2019-02-01,2019,2,Sokodé,Centrale,4,min,23
+2019-03-01,2019,3,Sokodé,Centrale,4,max,37
+2019-03-01,2019,3,Sokodé,Centrale,4,min,24
+2019-04-01,2019,4,Sokodé,Centrale,4,max,35
+2019-04-01,2019,4,Sokodé,Centrale,4,min,24
+2019-05-01,2019,5,Sokodé,Centrale,4,max,34
+2019-05-01,2019,5,Sokodé,Centrale,4,min,23
+2019-06-01,2019,6,Sokodé,Centrale,4,max,31
+2019-06-01,2019,6,Sokodé,Centrale,4,min,22
+2019-07-01,2019,7,Sokodé,Centrale,4,max,30
+2019-07-01,2019,7,Sokodé,Centrale,4,min,22
+2019-08-01,2019,8,Sokodé,Centrale,4,max,29
+2019-08-01,2019,8,Sokodé,Centrale,4,min,22
+2019-09-01,2019,9,Sokodé,Centrale,4,max,30
+2019-09-01,2019,9,Sokodé,Centrale,4,min,22
+2019-10-01,2019,10,Sokodé,Centrale,4,max,31
+2019-10-01,2019,10,Sokodé,Centrale,4,min,22
+2019-11-01,2019,11,Sokodé,Centrale,4,max,34
+2019-11-01,2019,11,Sokodé,Centrale,4,min,21
+2019-12-01,2019,12,Sokodé,Centrale,4,max,35
+2019-12-01,2019,12,Sokodé,Centrale,4,min,18
+2013-01-01,2013,1,Sotouboua,Centrale,5,max,35
+2013-01-01,2013,1,Sotouboua,Centrale,5,min,18
+2013-02-01,2013,2,Sotouboua,Centrale,5,max,36
+2013-02-01,2013,2,Sotouboua,Centrale,5,min,21
+2013-03-01,2013,3,Sotouboua,Centrale,5,max,36
+2013-03-01,2013,3,Sotouboua,Centrale,5,min,23
+2013-04-01,2013,4,Sotouboua,Centrale,5,max,34
+2013-04-01,2013,4,Sotouboua,Centrale,5,min,23
+2013-05-01,2013,5,Sotouboua,Centrale,5,max,34
+2013-05-01,2013,5,Sotouboua,Centrale,5,min,23
+2013-06-01,2013,6,Sotouboua,Centrale,5,max,32
+2013-06-01,2013,6,Sotouboua,Centrale,5,min,22
+2013-07-01,2013,7,Sotouboua,Centrale,5,max,30
+2013-07-01,2013,7,Sotouboua,Centrale,5,min,22
+2013-08-01,2013,8,Sotouboua,Centrale,5,max,29
+2013-08-01,2013,8,Sotouboua,Centrale,5,min,22
+2013-09-01,2013,9,Sotouboua,Centrale,5,max,29
+2013-09-01,2013,9,Sotouboua,Centrale,5,min,22
+2013-10-01,2013,10,Sotouboua,Centrale,5,max,32
+2013-10-01,2013,10,Sotouboua,Centrale,5,min,22
+2013-11-01,2013,11,Sotouboua,Centrale,5,max,34
+2013-11-01,2013,11,Sotouboua,Centrale,5,min,22
+2013-12-01,2013,12,Sotouboua,Centrale,5,max,35
+2013-12-01,2013,12,Sotouboua,Centrale,5,min,18
+2014-01-01,2014,1,Sotouboua,Centrale,5,max,35
+2014-01-01,2014,1,Sotouboua,Centrale,5,min,20
+2014-02-01,2014,2,Sotouboua,Centrale,5,max,36
+2014-02-01,2014,2,Sotouboua,Centrale,5,min,20
+2014-03-01,2014,3,Sotouboua,Centrale,5,max,36
+2014-03-01,2014,3,Sotouboua,Centrale,5,min,22
+2014-04-01,2014,4,Sotouboua,Centrale,5,max,35
+2014-04-01,2014,4,Sotouboua,Centrale,5,min,23
+2014-05-01,2014,5,Sotouboua,Centrale,5,max,33
+2014-05-01,2014,5,Sotouboua,Centrale,5,min,23
+2014-06-01,2014,6,Sotouboua,Centrale,5,max,33
+2014-06-01,2014,6,Sotouboua,Centrale,5,min,23
+2014-07-01,2014,7,Sotouboua,Centrale,5,max,31
+2014-07-01,2014,7,Sotouboua,Centrale,5,min,22
+2014-08-01,2014,8,Sotouboua,Centrale,5,max,29
+2014-08-01,2014,8,Sotouboua,Centrale,5,min,21
+2014-09-01,2014,9,Sotouboua,Centrale,5,max,30
+2014-09-01,2014,9,Sotouboua,Centrale,5,min,22
+2014-10-01,2014,10,Sotouboua,Centrale,5,max,32
+2014-10-01,2014,10,Sotouboua,Centrale,5,min,22
+2014-11-01,2014,11,Sotouboua,Centrale,5,max,34
+2014-11-01,2014,11,Sotouboua,Centrale,5,min,21
+2014-12-01,2014,12,Sotouboua,Centrale,5,max,35
+2014-12-01,2014,12,Sotouboua,Centrale,5,min,18
+2015-01-01,2015,1,Sotouboua,Centrale,5,max,34
+2015-01-01,2015,1,Sotouboua,Centrale,5,min,16
+2015-02-01,2015,2,Sotouboua,Centrale,5,max,36
+2015-02-01,2015,2,Sotouboua,Centrale,5,min,21
+2015-03-01,2015,3,Sotouboua,Centrale,5,max,37
+2015-03-01,2015,3,Sotouboua,Centrale,5,min,22
+2015-04-01,2015,4,Sotouboua,Centrale,5,max,35
+2015-04-01,2015,4,Sotouboua,Centrale,5,min,23
+2015-05-01,2015,5,Sotouboua,Centrale,5,max,34
+2015-05-01,2015,5,Sotouboua,Centrale,5,min,22
+2015-06-01,2015,6,Sotouboua,Centrale,5,max,30
+2015-06-01,2015,6,Sotouboua,Centrale,5,min,22
+2015-07-01,2015,7,Sotouboua,Centrale,5,max,31
+2015-07-01,2015,7,Sotouboua,Centrale,5,min,22
+2015-08-01,2015,8,Sotouboua,Centrale,5,max,30
+2015-08-01,2015,8,Sotouboua,Centrale,5,min,22
+2015-09-01,2015,9,Sotouboua,Centrale,5,max,31
+2015-09-01,2015,9,Sotouboua,Centrale,5,min,22
+2015-10-01,2015,10,Sotouboua,Centrale,5,max,32
+2015-10-01,2015,10,Sotouboua,Centrale,5,min,22
+2015-11-01,2015,11,Sotouboua,Centrale,5,max,35
+2015-11-01,2015,11,Sotouboua,Centrale,5,min,20
+2015-12-01,2015,12,Sotouboua,Centrale,5,max,33
+2015-12-01,2015,12,Sotouboua,Centrale,5,min,17
+2016-01-01,2016,1,Sotouboua,Centrale,5,max,36
+2016-01-01,2016,1,Sotouboua,Centrale,5,min,19
+2016-02-01,2016,2,Sotouboua,Centrale,5,max,36
+2016-02-01,2016,2,Sotouboua,Centrale,5,min,19
+2016-03-01,2016,3,Sotouboua,Centrale,5,max,36
+2016-03-01,2016,3,Sotouboua,Centrale,5,min,22
+2016-04-01,2016,4,Sotouboua,Centrale,5,max,38
+2016-04-01,2016,4,Sotouboua,Centrale,5,min,23
+2016-05-01,2016,5,Sotouboua,Centrale,5,max,37
+2016-05-01,2016,5,Sotouboua,Centrale,5,min,23
+2016-06-01,2016,6,Sotouboua,Centrale,5,max,33
+2016-06-01,2016,6,Sotouboua,Centrale,5,min,23
+2016-07-01,2016,7,Sotouboua,Centrale,5,max,31
+2016-07-01,2016,7,Sotouboua,Centrale,5,min,22
+2016-08-01,2016,8,Sotouboua,Centrale,5,max,30
+2016-08-01,2016,8,Sotouboua,Centrale,5,min,22
+2016-09-01,2016,9,Sotouboua,Centrale,5,max,31
+2016-09-01,2016,9,Sotouboua,Centrale,5,min,22
+2016-10-01,2016,10,Sotouboua,Centrale,5,max,33
+2016-10-01,2016,10,Sotouboua,Centrale,5,min,23
+2016-11-01,2016,11,Sotouboua,Centrale,5,max,36
+2016-11-01,2016,11,Sotouboua,Centrale,5,min,21
+2016-12-01,2016,12,Sotouboua,Centrale,5,max,35
+2016-12-01,2016,12,Sotouboua,Centrale,5,min,19
+2017-01-01,2017,1,Sotouboua,Centrale,5,max,35
+2017-01-01,2017,1,Sotouboua,Centrale,5,min,18
+2017-02-01,2017,2,Sotouboua,Centrale,5,max,33
+2017-02-01,2017,2,Sotouboua,Centrale,5,min,18
+2017-03-01,2017,3,Sotouboua,Centrale,5,max,37
+2017-03-01,2017,3,Sotouboua,Centrale,5,min,24
+2017-04-01,2017,4,Sotouboua,Centrale,5,max,35
+2017-04-01,2017,4,Sotouboua,Centrale,5,min,24
+2017-05-01,2017,5,Sotouboua,Centrale,5,max,33
+2017-05-01,2017,5,Sotouboua,Centrale,5,min,24
+2017-06-01,2017,6,Sotouboua,Centrale,5,max,31
+2017-06-01,2017,6,Sotouboua,Centrale,5,min,23
+2017-07-01,2017,7,Sotouboua,Centrale,5,max,30
+2017-07-01,2017,7,Sotouboua,Centrale,5,min,22
+2017-08-01,2017,8,Sotouboua,Centrale,5,max,29
+2017-08-01,2017,8,Sotouboua,Centrale,5,min,22
+2017-09-01,2017,9,Sotouboua,Centrale,5,max,30
+2017-09-01,2017,9,Sotouboua,Centrale,5,min,22
+2017-10-01,2017,10,Sotouboua,Centrale,5,max,33
+2017-10-01,2017,10,Sotouboua,Centrale,5,min,22
+2017-11-01,2017,11,Sotouboua,Centrale,5,max,35
+2017-11-01,2017,11,Sotouboua,Centrale,5,min,21
+2017-12-01,2017,12,Sotouboua,Centrale,5,max,34
+2017-12-01,2017,12,Sotouboua,Centrale,5,min,19
+2018-01-01,2018,1,Sotouboua,Centrale,5,max,34
+2018-01-01,2018,1,Sotouboua,Centrale,5,min,17
+2018-02-01,2018,2,Sotouboua,Centrale,5,max,34
+2018-02-01,2018,2,Sotouboua,Centrale,5,min,20
+2018-03-01,2018,3,Sotouboua,Centrale,5,max,35
+2018-03-01,2018,3,Sotouboua,Centrale,5,min,24
+2018-04-01,2018,4,Sotouboua,Centrale,5,max,35
+2018-04-01,2018,4,Sotouboua,Centrale,5,min,24
+2018-05-01,2018,5,Sotouboua,Centrale,5,max,32
+2018-05-01,2018,5,Sotouboua,Centrale,5,min,23
+2018-06-01,2018,6,Sotouboua,Centrale,5,max,31
+2018-06-01,2018,6,Sotouboua,Centrale,5,min,23
+2018-07-01,2018,7,Sotouboua,Centrale,5,max,29
+2018-07-01,2018,7,Sotouboua,Centrale,5,min,22
+2018-08-01,2018,8,Sotouboua,Centrale,5,max,29
+2018-08-01,2018,8,Sotouboua,Centrale,5,min,22
+2018-09-01,2018,9,Sotouboua,Centrale,5,max,31
+2018-09-01,2018,9,Sotouboua,Centrale,5,min,22
+2018-10-01,2018,10,Sotouboua,Centrale,5,max,32
+2018-10-01,2018,10,Sotouboua,Centrale,5,min,22
+2018-11-01,2018,11,Sotouboua,Centrale,5,max,35
+2018-11-01,2018,11,Sotouboua,Centrale,5,min,20
+2018-12-01,2018,12,Sotouboua,Centrale,5,max,34
+2018-12-01,2018,12,Sotouboua,Centrale,5,min,17
+2019-01-01,2019,1,Sotouboua,Centrale,5,max,35
+2019-01-01,2019,1,Sotouboua,Centrale,5,min,18
+2019-02-01,2019,2,Sotouboua,Centrale,5,max,34
+2019-02-01,2019,2,Sotouboua,Centrale,5,min,19
+2019-03-01,2019,3,Sotouboua,Centrale,5,max,37
+2019-03-01,2019,3,Sotouboua,Centrale,5,min,23
+2019-04-01,2019,4,Sotouboua,Centrale,5,max,35
+2019-04-01,2019,4,Sotouboua,Centrale,5,min,24
+2019-05-01,2019,5,Sotouboua,Centrale,5,max,34
+2019-05-01,2019,5,Sotouboua,Centrale,5,min,24
+2019-06-01,2019,6,Sotouboua,Centrale,5,max,31
+2019-06-01,2019,6,Sotouboua,Centrale,5,min,23
+2019-07-01,2019,7,Sotouboua,Centrale,5,max,30
+2019-07-01,2019,7,Sotouboua,Centrale,5,min,22
+2019-08-01,2019,8,Sotouboua,Centrale,5,max,30
+2019-08-01,2019,8,Sotouboua,Centrale,5,min,22
+2019-09-01,2019,9,Sotouboua,Centrale,5,max,30
+2019-09-01,2019,9,Sotouboua,Centrale,5,min,22
+2019-10-01,2019,10,Sotouboua,Centrale,5,max,31
+2019-10-01,2019,10,Sotouboua,Centrale,5,min,22
+2019-11-01,2019,11,Sotouboua,Centrale,5,max,34
+2019-11-01,2019,11,Sotouboua,Centrale,5,min,22
+2019-12-01,2019,12,Sotouboua,Centrale,5,max,34
+2019-12-01,2019,12,Sotouboua,Centrale,5,min,17
+2013-01-01,2013,1,Kara,Kara,6,max,36
+2013-01-01,2013,1,Kara,Kara,6,min,19
+2013-02-01,2013,2,Kara,Kara,6,max,38
+2013-02-01,2013,2,Kara,Kara,6,min,21
+2013-03-01,2013,3,Kara,Kara,6,max,37
+2013-03-01,2013,3,Kara,Kara,6,min,25
+2013-04-01,2013,4,Kara,Kara,6,max,36
+2013-04-01,2013,4,Kara,Kara,6,min,24
+2013-05-01,2013,5,Kara,Kara,6,max,34
+2013-05-01,2013,5,Kara,Kara,6,min,24
+2013-06-01,2013,6,Kara,Kara,6,max,32
+2013-06-01,2013,6,Kara,Kara,6,min,22
+2013-07-01,2013,7,Kara,Kara,6,max,31
+2013-07-01,2013,7,Kara,Kara,6,min,22
+2013-08-01,2013,8,Kara,Kara,6,max,30
+2013-08-01,2013,8,Kara,Kara,6,min,22
+2013-09-01,2013,9,Kara,Kara,6,max,30
+2013-09-01,2013,9,Kara,Kara,6,min,21
+2013-10-01,2013,10,Kara,Kara,6,max,33
+2013-10-01,2013,10,Kara,Kara,6,min,21
+2013-11-01,2013,11,Kara,Kara,6,max,35
+2013-11-01,2013,11,Kara,Kara,6,min,20
+2013-12-01,2013,12,Kara,Kara,6,max,35
+2013-12-01,2013,12,Kara,Kara,6,min,18
+2014-01-01,2014,1,Kara,Kara,6,max,39
+2014-01-01,2014,1,Kara,Kara,6,min,22
+2014-02-01,2014,2,Kara,Kara,6,max,37
+2014-02-01,2014,2,Kara,Kara,6,min,22
+2014-03-01,2014,3,Kara,Kara,6,max,36
+2014-03-01,2014,3,Kara,Kara,6,min,24
+2014-04-01,2014,4,Kara,Kara,6,max,35
+2014-04-01,2014,4,Kara,Kara,6,min,24
+2014-05-01,2014,5,Kara,Kara,6,max,34
+2014-05-01,2014,5,Kara,Kara,6,min,23
+2014-06-01,2014,6,Kara,Kara,6,max,33
+2014-06-01,2014,6,Kara,Kara,6,min,23
+2014-07-01,2014,7,Kara,Kara,6,max,31
+2014-07-01,2014,7,Kara,Kara,6,min,23
+2014-08-01,2014,8,Kara,Kara,6,max,29
+2014-08-01,2014,8,Kara,Kara,6,min,22
+2014-09-01,2014,9,Kara,Kara,6,max,31
+2014-09-01,2014,9,Kara,Kara,6,min,22
+2014-10-01,2014,10,Kara,Kara,6,max,33
+2014-10-01,2014,10,Kara,Kara,6,min,22
+2014-11-01,2014,11,Kara,Kara,6,max,35
+2014-11-01,2014,11,Kara,Kara,6,min,20
+2014-12-01,2014,12,Kara,Kara,6,max,39
+2014-12-01,2014,12,Kara,Kara,6,min,19
+2015-01-01,2015,1,Kara,Kara,6,max,35
+2015-01-01,2015,1,Kara,Kara,6,min,18
+2015-02-01,2015,2,Kara,Kara,6,max,38
+2015-02-01,2015,2,Kara,Kara,6,min,24
+2015-03-01,2015,3,Kara,Kara,6,max,37
+2015-03-01,2015,3,Kara,Kara,6,min,24
+2015-04-01,2015,4,Kara,Kara,6,max,38
+2015-04-01,2015,4,Kara,Kara,6,min,25
+2015-05-01,2015,5,Kara,Kara,6,max,36
+2015-05-01,2015,5,Kara,Kara,6,min,22
+2015-06-01,2015,6,Kara,Kara,6,max,34
+2015-06-01,2015,6,Kara,Kara,6,min,23
+2015-07-01,2015,7,Kara,Kara,6,max,32
+2015-07-01,2015,7,Kara,Kara,6,min,23
+2015-08-01,2015,8,Kara,Kara,6,max,30
+2015-08-01,2015,8,Kara,Kara,6,min,22
+2015-09-01,2015,9,Kara,Kara,6,max,32
+2015-09-01,2015,9,Kara,Kara,6,min,22
+2015-10-01,2015,10,Kara,Kara,6,max,33
+2015-10-01,2015,10,Kara,Kara,6,min,22
+2015-11-01,2015,11,Kara,Kara,6,max,36
+2015-11-01,2015,11,Kara,Kara,6,min,19
+2015-12-01,2015,12,Kara,Kara,6,max,34
+2015-12-01,2015,12,Kara,Kara,6,min,18
+2016-01-01,2016,1,Kara,Kara,6,max,36
+2016-01-01,2016,1,Kara,Kara,6,min,19
+2016-02-01,2016,2,Kara,Kara,6,max,38
+2016-02-01,2016,2,Kara,Kara,6,min,21
+2016-03-01,2016,3,Kara,Kara,6,max,38
+2016-03-01,2016,3,Kara,Kara,6,min,25
+2016-04-01,2016,4,Kara,Kara,6,max,36
+2016-04-01,2016,4,Kara,Kara,6,min,24
+2016-05-01,2016,5,Kara,Kara,6,max,34
+2016-05-01,2016,5,Kara,Kara,6,min,24
+2016-06-01,2016,6,Kara,Kara,6,max,32
+2016-06-01,2016,6,Kara,Kara,6,min,23
+2016-07-01,2016,7,Kara,Kara,6,max,30
+2016-07-01,2016,7,Kara,Kara,6,min,22
+2016-08-01,2016,8,Kara,Kara,6,max,30
+2016-08-01,2016,8,Kara,Kara,6,min,23
+2016-09-01,2016,9,Kara,Kara,6,max,31
+2016-09-01,2016,9,Kara,Kara,6,min,22
+2016-10-01,2016,10,Kara,Kara,6,max,34
+2016-10-01,2016,10,Kara,Kara,6,min,22
+2016-11-01,2016,11,Kara,Kara,6,max,36
+2016-11-01,2016,11,Kara,Kara,6,min,20
+2016-12-01,2016,12,Kara,Kara,6,max,36
+2016-12-01,2016,12,Kara,Kara,6,min,20
+2017-01-01,2017,1,Kara,Kara,6,max,36
+2017-01-01,2017,1,Kara,Kara,6,min,19
+2017-02-01,2017,2,Kara,Kara,6,max,38
+2017-02-01,2017,2,Kara,Kara,6,min,22
+2017-03-01,2017,3,Kara,Kara,6,max,39
+2017-03-01,2017,3,Kara,Kara,6,min,24
+2017-04-01,2017,4,Kara,Kara,6,max,37
+2017-04-01,2017,4,Kara,Kara,6,min,25
+2017-05-01,2017,5,Kara,Kara,6,max,34
+2017-05-01,2017,5,Kara,Kara,6,min,23
+2017-06-01,2017,6,Kara,Kara,6,max,32
+2017-06-01,2017,6,Kara,Kara,6,min,22
+2017-07-01,2017,7,Kara,Kara,6,max,30
+2017-07-01,2017,7,Kara,Kara,6,min,22
+2017-08-01,2017,8,Kara,Kara,6,max,27
+2017-08-01,2017,8,Kara,Kara,6,min,22
+2017-09-01,2017,9,Kara,Kara,6,max,31
+2017-09-01,2017,9,Kara,Kara,6,min,22
+2017-10-01,2017,10,Kara,Kara,6,max,34
+2017-10-01,2017,10,Kara,Kara,6,min,21
+2017-11-01,2017,11,Kara,Kara,6,max,37
+2017-11-01,2017,11,Kara,Kara,6,min,19
+2017-12-01,2017,12,Kara,Kara,6,max,36
+2017-12-01,2017,12,Kara,Kara,6,min,19
+2018-01-01,2018,1,Kara,Kara,6,max,35
+2018-01-01,2018,1,Kara,Kara,6,min,18
+2018-02-01,2018,2,Kara,Kara,6,max,38
+2018-02-01,2018,2,Kara,Kara,6,min,22
+2018-03-01,2018,3,Kara,Kara,6,max,37
+2018-03-01,2018,3,Kara,Kara,6,min,23
+2018-04-01,2018,4,Kara,Kara,6,max,36
+2018-04-01,2018,4,Kara,Kara,6,min,24
+2018-05-01,2018,5,Kara,Kara,6,max,34
+2018-05-01,2018,5,Kara,Kara,6,min,23
+2018-06-01,2018,6,Kara,Kara,6,max,32
+2018-06-01,2018,6,Kara,Kara,6,min,22
+2018-07-01,2018,7,Kara,Kara,6,max,31
+2018-07-01,2018,7,Kara,Kara,6,min,23
+2018-08-01,2018,8,Kara,Kara,6,max,30
+2018-08-01,2018,8,Kara,Kara,6,min,21
+2018-09-01,2018,9,Kara,Kara,6,max,32
+2018-09-01,2018,9,Kara,Kara,6,min,22
+2018-10-01,2018,10,Kara,Kara,6,max,34
+2018-10-01,2018,10,Kara,Kara,6,min,22
+2018-11-01,2018,11,Kara,Kara,6,max,36
+2018-11-01,2018,11,Kara,Kara,6,min,19
+2018-12-01,2018,12,Kara,Kara,6,max,35
+2018-12-01,2018,12,Kara,Kara,6,min,19
+2019-01-01,2019,1,Kara,Kara,6,max,37
+2019-01-01,2019,1,Kara,Kara,6,min,18
+2019-02-01,2019,2,Kara,Kara,6,max,38
+2019-02-01,2019,2,Kara,Kara,6,min,21
+2019-03-01,2019,3,Kara,Kara,6,max,39
+2019-03-01,2019,3,Kara,Kara,6,min,24
+2019-04-01,2019,4,Kara,Kara,6,max,38
+2019-04-01,2019,4,Kara,Kara,6,min,25
+2019-05-01,2019,5,Kara,Kara,6,max,33
+2019-05-01,2019,5,Kara,Kara,6,min,23
+2019-06-01,2019,6,Kara,Kara,6,max,32
+2019-06-01,2019,6,Kara,Kara,6,min,22
+2019-07-01,2019,7,Kara,Kara,6,max,30
+2019-07-01,2019,7,Kara,Kara,6,min,22
+2019-08-01,2019,8,Kara,Kara,6,max,30
+2019-08-01,2019,8,Kara,Kara,6,min,20
+2019-09-01,2019,9,Kara,Kara,6,max,31
+2019-09-01,2019,9,Kara,Kara,6,min,22
+2019-10-01,2019,10,Kara,Kara,6,max,32
+2019-10-01,2019,10,Kara,Kara,6,min,22
+2019-11-01,2019,11,Kara,Kara,6,max,36
+2019-11-01,2019,11,Kara,Kara,6,min,19
+2019-12-01,2019,12,Kara,Kara,6,max,36
+2019-12-01,2019,12,Kara,Kara,6,min,18
+2013-01-01,2013,1,Niamtougou,Kara,7,max,34
+2013-01-01,2013,1,Niamtougou,Kara,7,min,19
+2013-02-01,2013,2,Niamtougou,Kara,7,max,36
+2013-02-01,2013,2,Niamtougou,Kara,7,min,21
+2013-03-01,2013,3,Niamtougou,Kara,7,max,36
+2013-03-01,2013,3,Niamtougou,Kara,7,min,23
+2013-04-01,2013,4,Niamtougou,Kara,7,max,34
+2013-04-01,2013,4,Niamtougou,Kara,7,min,22
+2013-05-01,2013,5,Niamtougou,Kara,7,max,32
+2013-05-01,2013,5,Niamtougou,Kara,7,min,21
+2013-06-01,2013,6,Niamtougou,Kara,7,max,30
+2013-06-01,2013,6,Niamtougou,Kara,7,min,21
+2013-07-01,2013,7,Niamtougou,Kara,7,max,29
+2013-07-01,2013,7,Niamtougou,Kara,7,min,21
+2013-08-01,2013,8,Niamtougou,Kara,7,max,28
+2013-08-01,2013,8,Niamtougou,Kara,7,min,20
+2013-09-01,2013,9,Niamtougou,Kara,7,max,29
+2013-09-01,2013,9,Niamtougou,Kara,7,min,20
+2013-10-01,2013,10,Niamtougou,Kara,7,max,32
+2013-10-01,2013,10,Niamtougou,Kara,7,min,20
+2013-11-01,2013,11,Niamtougou,Kara,7,max,34
+2013-11-01,2013,11,Niamtougou,Kara,7,min,19
+2013-12-01,2013,12,Niamtougou,Kara,7,max,34
+2013-12-01,2013,12,Niamtougou,Kara,7,min,17
+2014-01-01,2014,1,Niamtougou,Kara,7,max,34
+2014-01-01,2014,1,Niamtougou,Kara,7,min,19
+2014-02-01,2014,2,Niamtougou,Kara,7,max,36
+2014-02-01,2014,2,Niamtougou,Kara,7,min,21
+2014-03-01,2014,3,Niamtougou,Kara,7,max,36
+2014-03-01,2014,3,Niamtougou,Kara,7,min,23
+2014-04-01,2014,4,Niamtougou,Kara,7,max,34
+2014-04-01,2014,4,Niamtougou,Kara,7,min,22
+2014-05-01,2014,5,Niamtougou,Kara,7,max,33
+2014-05-01,2014,5,Niamtougou,Kara,7,min,22
+2014-06-01,2014,6,Niamtougou,Kara,7,max,31
+2014-06-01,2014,6,Niamtougou,Kara,7,min,21
+2014-07-01,2014,7,Niamtougou,Kara,7,max,29
+2014-07-01,2014,7,Niamtougou,Kara,7,min,21
+2014-08-01,2014,8,Niamtougou,Kara,7,max,28
+2014-08-01,2014,8,Niamtougou,Kara,7,min,20
+2014-09-01,2014,9,Niamtougou,Kara,7,max,30
+2014-09-01,2014,9,Niamtougou,Kara,7,min,20
+2014-10-01,2014,10,Niamtougou,Kara,7,max,32
+2014-10-01,2014,10,Niamtougou,Kara,7,min,21
+2014-11-01,2014,11,Niamtougou,Kara,7,max,33
+2014-11-01,2014,11,Niamtougou,Kara,7,min,20
+2014-12-01,2014,12,Niamtougou,Kara,7,max,35
+2014-12-01,2014,12,Niamtougou,Kara,7,min,18
+2015-01-01,2015,1,Niamtougou,Kara,7,max,33
+2015-01-01,2015,1,Niamtougou,Kara,7,min,18
+2015-02-01,2015,2,Niamtougou,Kara,7,max,36
+2015-02-01,2015,2,Niamtougou,Kara,7,min,21
+2015-03-01,2015,3,Niamtougou,Kara,7,max,35
+2015-03-01,2015,3,Niamtougou,Kara,7,min,23
+2015-04-01,2015,4,Niamtougou,Kara,7,max,36
+2015-04-01,2015,4,Niamtougou,Kara,7,min,23
+2015-05-01,2015,5,Niamtougou,Kara,7,max,34
+2015-05-01,2015,5,Niamtougou,Kara,7,min,23
+2015-06-01,2015,6,Niamtougou,Kara,7,max,32
+2015-06-01,2015,6,Niamtougou,Kara,7,min,22
+2015-07-01,2015,7,Niamtougou,Kara,7,max,30
+2015-07-01,2015,7,Niamtougou,Kara,7,min,21
+2015-08-01,2015,8,Niamtougou,Kara,7,max,29
+2015-08-01,2015,8,Niamtougou,Kara,7,min,21
+2015-09-01,2015,9,Niamtougou,Kara,7,max,30
+2015-09-01,2015,9,Niamtougou,Kara,7,min,21
+2015-10-01,2015,10,Niamtougou,Kara,7,max,33
+2015-10-01,2015,10,Niamtougou,Kara,7,min,21
+2015-11-01,2015,11,Niamtougou,Kara,7,max,34
+2015-11-01,2015,11,Niamtougou,Kara,7,min,19
+2015-12-01,2015,12,Niamtougou,Kara,7,max,32
+2015-12-01,2015,12,Niamtougou,Kara,7,min,18
+2016-01-01,2016,1,Niamtougou,Kara,7,max,33
+2016-01-01,2016,1,Niamtougou,Kara,7,min,19
+2016-02-01,2016,2,Niamtougou,Kara,7,max,36
+2016-02-01,2016,2,Niamtougou,Kara,7,min,21
+2016-03-01,2016,3,Niamtougou,Kara,7,max,38
+2016-03-01,2016,3,Niamtougou,Kara,7,min,23
+2016-04-01,2016,4,Niamtougou,Kara,7,max,34
+2016-04-01,2016,4,Niamtougou,Kara,7,min,23
+2016-05-01,2016,5,Niamtougou,Kara,7,max,33
+2016-05-01,2016,5,Niamtougou,Kara,7,min,23
+2016-06-01,2016,6,Niamtougou,Kara,7,max,31
+2016-06-01,2016,6,Niamtougou,Kara,7,min,21
+2016-07-01,2016,7,Niamtougou,Kara,7,max,29
+2016-07-01,2016,7,Niamtougou,Kara,7,min,21
+2016-08-01,2016,8,Niamtougou,Kara,7,max,29
+2016-08-01,2016,8,Niamtougou,Kara,7,min,21
+2016-09-01,2016,9,Niamtougou,Kara,7,max,30
+2016-09-01,2016,9,Niamtougou,Kara,7,min,20
+2016-10-01,2016,10,Niamtougou,Kara,7,max,33
+2016-10-01,2016,10,Niamtougou,Kara,7,min,21
+2016-11-01,2016,11,Niamtougou,Kara,7,max,35
+2016-11-01,2016,11,Niamtougou,Kara,7,min,19
+2016-12-01,2016,12,Niamtougou,Kara,7,max,35
+2016-12-01,2016,12,Niamtougou,Kara,7,min,19
+2017-01-01,2017,1,Niamtougou,Kara,7,max,35
+2017-01-01,2017,1,Niamtougou,Kara,7,min,19
+2017-02-01,2017,2,Niamtougou,Kara,7,max,36
+2017-02-01,2017,2,Niamtougou,Kara,7,min,21
+2017-03-01,2017,3,Niamtougou,Kara,7,max,38
+2017-03-01,2017,3,Niamtougou,Kara,7,min,22
+2017-04-01,2017,4,Niamtougou,Kara,7,max,35
+2017-04-01,2017,4,Niamtougou,Kara,7,min,23
+2017-05-01,2017,5,Niamtougou,Kara,7,max,32
+2017-05-01,2017,5,Niamtougou,Kara,7,min,21
+2017-06-01,2017,6,Niamtougou,Kara,7,max,30
+2017-06-01,2017,6,Niamtougou,Kara,7,min,21
+2017-07-01,2017,7,Niamtougou,Kara,7,max,29
+2017-07-01,2017,7,Niamtougou,Kara,7,min,20
+2017-08-01,2017,8,Niamtougou,Kara,7,max,28
+2017-08-01,2017,8,Niamtougou,Kara,7,min,20
+2017-09-01,2017,9,Niamtougou,Kara,7,max,30
+2017-09-01,2017,9,Niamtougou,Kara,7,min,20
+2017-10-01,2017,10,Niamtougou,Kara,7,max,33
+2017-10-01,2017,10,Niamtougou,Kara,7,min,21
+2017-11-01,2017,11,Niamtougou,Kara,7,max,35
+2017-11-01,2017,11,Niamtougou,Kara,7,min,19
+2017-12-01,2017,12,Niamtougou,Kara,7,max,33
+2017-12-01,2017,12,Niamtougou,Kara,7,min,19
+2018-01-01,2018,1,Niamtougou,Kara,7,max,33
+2018-01-01,2018,1,Niamtougou,Kara,7,min,19
+2018-02-01,2018,2,Niamtougou,Kara,7,max,36
+2018-02-01,2018,2,Niamtougou,Kara,7,min,22
+2018-03-01,2018,3,Niamtougou,Kara,7,max,36
+2018-03-01,2018,3,Niamtougou,Kara,7,min,23
+2018-04-01,2018,4,Niamtougou,Kara,7,max,35
+2018-04-01,2018,4,Niamtougou,Kara,7,min,23
+2018-05-01,2018,5,Niamtougou,Kara,7,max,33
+2018-05-01,2018,5,Niamtougou,Kara,7,min,23
+2018-06-01,2018,6,Niamtougou,Kara,7,max,30
+2018-06-01,2018,6,Niamtougou,Kara,7,min,22
+2018-07-01,2018,7,Niamtougou,Kara,7,max,29
+2018-07-01,2018,7,Niamtougou,Kara,7,min,21
+2018-08-01,2018,8,Niamtougou,Kara,7,max,29
+2018-08-01,2018,8,Niamtougou,Kara,7,min,21
+2018-09-01,2018,9,Niamtougou,Kara,7,max,30
+2018-09-01,2018,9,Niamtougou,Kara,7,min,21
+2018-10-01,2018,10,Niamtougou,Kara,7,max,32
+2018-10-01,2018,10,Niamtougou,Kara,7,min,22
+2018-11-01,2018,11,Niamtougou,Kara,7,max,34
+2018-11-01,2018,11,Niamtougou,Kara,7,min,20
+2018-12-01,2018,12,Niamtougou,Kara,7,max,34
+2018-12-01,2018,12,Niamtougou,Kara,7,min,18
+2019-01-01,2019,1,Niamtougou,Kara,7,max,35
+2019-01-01,2019,1,Niamtougou,Kara,7,min,20
+2019-02-01,2019,2,Niamtougou,Kara,7,max,36
+2019-02-01,2019,2,Niamtougou,Kara,7,min,22
+2019-03-01,2019,3,Niamtougou,Kara,7,max,38
+2019-03-01,2019,3,Niamtougou,Kara,7,min,24
+2019-04-01,2019,4,Niamtougou,Kara,7,max,36
+2019-04-01,2019,4,Niamtougou,Kara,7,min,25
+2019-05-01,2019,5,Niamtougou,Kara,7,max,33
+2019-05-01,2019,5,Niamtougou,Kara,7,min,23
+2019-06-01,2019,6,Niamtougou,Kara,7,max,31
+2019-06-01,2019,6,Niamtougou,Kara,7,min,23
+2019-07-01,2019,7,Niamtougou,Kara,7,max,29
+2019-07-01,2019,7,Niamtougou,Kara,7,min,22
+2019-08-01,2019,8,Niamtougou,Kara,7,max,28
+2019-08-01,2019,8,Niamtougou,Kara,7,min,22
+2019-09-01,2019,9,Niamtougou,Kara,7,max,30
+2019-09-01,2019,9,Niamtougou,Kara,7,min,21
+2019-10-01,2019,10,Niamtougou,Kara,7,max,30
+2019-10-01,2019,10,Niamtougou,Kara,7,min,21
+2019-11-01,2019,11,Niamtougou,Kara,7,max,34
+2019-11-01,2019,11,Niamtougou,Kara,7,min,20
+2019-12-01,2019,12,Niamtougou,Kara,7,max,35
+2019-12-01,2019,12,Niamtougou,Kara,7,min,20
+2013-01-01,2013,1,Mango,Savanes,8,max,36
+2013-01-01,2013,1,Mango,Savanes,8,min,20
+2013-02-01,2013,2,Mango,Savanes,8,max,39
+2013-02-01,2013,2,Mango,Savanes,8,min,22
+2013-03-01,2013,3,Mango,Savanes,8,max,40
+2013-03-01,2013,3,Mango,Savanes,8,min,27
+2013-04-01,2013,4,Mango,Savanes,8,max,37
+2013-04-01,2013,4,Mango,Savanes,8,min,25
+2013-05-01,2013,5,Mango,Savanes,8,max,35
+2013-05-01,2013,5,Mango,Savanes,8,min,24
+2013-06-01,2013,6,Mango,Savanes,8,max,33
+2013-06-01,2013,6,Mango,Savanes,8,min,23
+2013-07-01,2013,7,Mango,Savanes,8,max,32
+2013-07-01,2013,7,Mango,Savanes,8,min,23
+2013-08-01,2013,8,Mango,Savanes,8,max,31
+2013-08-01,2013,8,Mango,Savanes,8,min,23
+2013-09-01,2013,9,Mango,Savanes,8,max,32
+2013-09-01,2013,9,Mango,Savanes,8,min,23
+2013-10-01,2013,10,Mango,Savanes,8,max,35
+2013-10-01,2013,10,Mango,Savanes,8,min,23
+2013-11-01,2013,11,Mango,Savanes,8,max,38
+2013-11-01,2013,11,Mango,Savanes,8,min,22
+2013-12-01,2013,12,Mango,Savanes,8,max,36
+2013-12-01,2013,12,Mango,Savanes,8,min,19
+2014-01-01,2014,1,Mango,Savanes,8,max,36
+2014-01-01,2014,1,Mango,Savanes,8,min,21
+2014-02-01,2014,2,Mango,Savanes,8,max,38
+2014-02-01,2014,2,Mango,Savanes,8,min,23
+2014-03-01,2014,3,Mango,Savanes,8,max,39
+2014-03-01,2014,3,Mango,Savanes,8,min,26
+2014-04-01,2014,4,Mango,Savanes,8,max,37
+2014-04-01,2014,4,Mango,Savanes,8,min,26
+2014-05-01,2014,5,Mango,Savanes,8,max,36
+2014-05-01,2014,5,Mango,Savanes,8,min,26
+2014-06-01,2014,6,Mango,Savanes,8,max,35
+2014-06-01,2014,6,Mango,Savanes,8,min,24
+2014-07-01,2014,7,Mango,Savanes,8,max,33
+2014-07-01,2014,7,Mango,Savanes,8,min,24
+2014-08-01,2014,8,Mango,Savanes,8,max,31
+2014-08-01,2014,8,Mango,Savanes,8,min,23
+2014-09-01,2014,9,Mango,Savanes,8,max,31
+2014-09-01,2014,9,Mango,Savanes,8,min,22
+2014-10-01,2014,10,Mango,Savanes,8,max,35
+2014-10-01,2014,10,Mango,Savanes,8,min,23
+2014-11-01,2014,11,Mango,Savanes,8,max,37
+2014-11-01,2014,11,Mango,Savanes,8,min,23
+2014-12-01,2014,12,Mango,Savanes,8,max,36
+2014-12-01,2014,12,Mango,Savanes,8,min,20
+2015-01-01,2015,1,Mango,Savanes,8,max,35
+2015-01-01,2015,1,Mango,Savanes,8,min,19
+2015-02-01,2015,2,Mango,Savanes,8,max,38
+2015-02-01,2015,2,Mango,Savanes,8,min,23
+2015-03-01,2015,3,Mango,Savanes,8,max,39
+2015-03-01,2015,3,Mango,Savanes,8,min,26
+2015-04-01,2015,4,Mango,Savanes,8,max,39
+2015-04-01,2015,4,Mango,Savanes,8,min,26
+2015-05-01,2015,5,Mango,Savanes,8,max,38
+2015-05-01,2015,5,Mango,Savanes,8,min,26
+2015-06-01,2015,6,Mango,Savanes,8,max,35
+2015-06-01,2015,6,Mango,Savanes,8,min,25
+2015-07-01,2015,7,Mango,Savanes,8,max,32
+2015-07-01,2015,7,Mango,Savanes,8,min,24
+2015-08-01,2015,8,Mango,Savanes,8,max,31
+2015-08-01,2015,8,Mango,Savanes,8,min,23
+2015-09-01,2015,9,Mango,Savanes,8,max,32
+2015-09-01,2015,9,Mango,Savanes,8,min,25
+2015-10-01,2015,10,Mango,Savanes,8,max,34
+2015-10-01,2015,10,Mango,Savanes,8,min,23
+2015-11-01,2015,11,Mango,Savanes,8,max,37
+2015-11-01,2015,11,Mango,Savanes,8,min,21
+2015-12-01,2015,12,Mango,Savanes,8,max,34
+2015-12-01,2015,12,Mango,Savanes,8,min,19
+2016-01-01,2016,1,Mango,Savanes,8,max,37
+2016-01-01,2016,1,Mango,Savanes,8,min,20
+2016-02-01,2016,2,Mango,Savanes,8,max,38
+2016-02-01,2016,2,Mango,Savanes,8,min,23
+2016-03-01,2016,3,Mango,Savanes,8,max,39
+2016-03-01,2016,3,Mango,Savanes,8,min,27
+2016-04-01,2016,4,Mango,Savanes,8,max,39
+2016-04-01,2016,4,Mango,Savanes,8,min,27
+2016-05-01,2016,5,Mango,Savanes,8,max,37
+2016-05-01,2016,5,Mango,Savanes,8,min,26
+2016-06-01,2016,6,Mango,Savanes,8,max,34
+2016-06-01,2016,6,Mango,Savanes,8,min,25
+2016-07-01,2016,7,Mango,Savanes,8,max,31
+2016-07-01,2016,7,Mango,Savanes,8,min,23
+2016-08-01,2016,8,Mango,Savanes,8,max,31
+2016-08-01,2016,8,Mango,Savanes,8,min,24
+2016-09-01,2016,9,Mango,Savanes,8,max,32
+2016-09-01,2016,9,Mango,Savanes,8,min,23
+2016-10-01,2016,10,Mango,Savanes,8,max,36
+2016-10-01,2016,10,Mango,Savanes,8,min,24
+2016-11-01,2016,11,Mango,Savanes,8,max,38
+2016-11-01,2016,11,Mango,Savanes,8,min,22
+2016-12-01,2016,12,Mango,Savanes,8,max,37
+2016-12-01,2016,12,Mango,Savanes,8,min,21
+2017-01-01,2017,1,Mango,Savanes,8,max,36
+2017-01-01,2017,1,Mango,Savanes,8,min,20
+2017-02-01,2017,2,Mango,Savanes,8,max,38
+2017-02-01,2017,2,Mango,Savanes,8,min,23
+2017-03-01,2017,3,Mango,Savanes,8,max,40
+2017-03-01,2017,3,Mango,Savanes,8,min,26
+2017-04-01,2017,4,Mango,Savanes,8,max,39
+2017-04-01,2017,4,Mango,Savanes,8,min,27
+2017-05-01,2017,5,Mango,Savanes,8,max,35
+2017-05-01,2017,5,Mango,Savanes,8,min,25
+2017-06-01,2017,6,Mango,Savanes,8,max,33
+2017-06-01,2017,6,Mango,Savanes,8,min,24
+2017-07-01,2017,7,Mango,Savanes,8,max,31
+2017-07-01,2017,7,Mango,Savanes,8,min,23
+2017-08-01,2017,8,Mango,Savanes,8,max,31
+2017-08-01,2017,8,Mango,Savanes,8,min,23
+2017-09-01,2017,9,Mango,Savanes,8,max,32
+2017-09-01,2017,9,Mango,Savanes,8,min,23
+2017-10-01,2017,10,Mango,Savanes,8,max,36
+2017-10-01,2017,10,Mango,Savanes,8,min,22
+2017-11-01,2017,11,Mango,Savanes,8,max,38
+2017-11-01,2017,11,Mango,Savanes,8,min,21
+2017-12-01,2017,12,Mango,Savanes,8,max,36
+2017-12-01,2017,12,Mango,Savanes,8,min,21
+2018-01-01,2018,1,Mango,Savanes,8,max,36
+2018-01-01,2018,1,Mango,Savanes,8,min,20
+2018-02-01,2018,2,Mango,Savanes,8,max,39
+2018-02-01,2018,2,Mango,Savanes,8,min,25
+2018-03-01,2018,3,Mango,Savanes,8,max,40
+2018-03-01,2018,3,Mango,Savanes,8,min,27
+2018-04-01,2018,4,Mango,Savanes,8,max,40
+2018-04-01,2018,4,Mango,Savanes,8,min,28
+2018-05-01,2018,5,Mango,Savanes,8,max,37
+2018-05-01,2018,5,Mango,Savanes,8,min,25
+2018-06-01,2018,6,Mango,Savanes,8,max,32
+2018-06-01,2018,6,Mango,Savanes,8,min,24
+2018-07-01,2018,7,Mango,Savanes,8,max,32
+2018-07-01,2018,7,Mango,Savanes,8,min,23
+2018-08-01,2018,8,Mango,Savanes,8,max,31
+2018-08-01,2018,8,Mango,Savanes,8,min,23
+2018-09-01,2018,9,Mango,Savanes,8,max,32
+2018-09-01,2018,9,Mango,Savanes,8,min,24
+2018-10-01,2018,10,Mango,Savanes,8,max,35
+2018-10-01,2018,10,Mango,Savanes,8,min,23
+2018-11-01,2018,11,Mango,Savanes,8,max,38
+2018-11-01,2018,11,Mango,Savanes,8,min,21
+2018-12-01,2018,12,Mango,Savanes,8,max,37
+2018-12-01,2018,12,Mango,Savanes,8,min,20
+2019-01-01,2019,1,Mango,Savanes,8,max,37
+2019-01-01,2019,1,Mango,Savanes,8,min,21
+2019-02-01,2019,2,Mango,Savanes,8,max,36
+2019-02-01,2019,2,Mango,Savanes,8,min,21
+2019-03-01,2019,3,Mango,Savanes,8,max,41
+2019-03-01,2019,3,Mango,Savanes,8,min,27
+2019-04-01,2019,4,Mango,Savanes,8,max,40
+2019-04-01,2019,4,Mango,Savanes,8,min,28
+2019-05-01,2019,5,Mango,Savanes,8,max,37
+2019-05-01,2019,5,Mango,Savanes,8,min,27
+2019-06-01,2019,6,Mango,Savanes,8,max,34
+2019-06-01,2019,6,Mango,Savanes,8,min,25
+2019-07-01,2019,7,Mango,Savanes,8,max,33
+2019-07-01,2019,7,Mango,Savanes,8,min,24
+2019-08-01,2019,8,Mango,Savanes,8,max,32
+2019-08-01,2019,8,Mango,Savanes,8,min,24
+2019-09-01,2019,9,Mango,Savanes,8,max,31
+2019-09-01,2019,9,Mango,Savanes,8,min,24
+2019-10-01,2019,10,Mango,Savanes,8,max,34
+2019-10-01,2019,10,Mango,Savanes,8,min,23
+2019-11-01,2019,11,Mango,Savanes,8,max,38
+2019-11-01,2019,11,Mango,Savanes,8,min,22
+2019-12-01,2019,12,Mango,Savanes,8,max,37
+2019-12-01,2019,12,Mango,Savanes,8,min,19
+2013-01-01,2013,1,Dapaong,Savanes,9,max,34
+2013-01-01,2013,1,Dapaong,Savanes,9,min,21
+2013-02-01,2013,2,Dapaong,Savanes,9,max,34
+2013-02-01,2013,2,Dapaong,Savanes,9,min,24
+2013-03-01,2013,3,Dapaong,Savanes,9,max,39
+2013-03-01,2013,3,Dapaong,Savanes,9,min,26
+2013-04-01,2013,4,Dapaong,Savanes,9,max,36
+2013-04-01,2013,4,Dapaong,Savanes,9,min,25
+2013-05-01,2013,5,Dapaong,Savanes,9,max,35
+2013-05-01,2013,5,Dapaong,Savanes,9,min,24
+2013-06-01,2013,6,Dapaong,Savanes,9,max,32
+2013-06-01,2013,6,Dapaong,Savanes,9,min,23
+2013-07-01,2013,7,Dapaong,Savanes,9,max,30
+2013-07-01,2013,7,Dapaong,Savanes,9,min,22
+2013-08-01,2013,8,Dapaong,Savanes,9,max,29
+2013-08-01,2013,8,Dapaong,Savanes,9,min,21
+2013-09-01,2013,9,Dapaong,Savanes,9,max,30
+2013-09-01,2013,9,Dapaong,Savanes,9,min,21
+2013-10-01,2013,10,Dapaong,Savanes,9,max,34
+2013-10-01,2013,10,Dapaong,Savanes,9,min,22
+2013-11-01,2013,11,Dapaong,Savanes,9,max,37
+2013-11-01,2013,11,Dapaong,Savanes,9,min,23
+2013-12-01,2013,12,Dapaong,Savanes,9,max,34
+2013-12-01,2013,12,Dapaong,Savanes,9,min,21
+2014-01-01,2014,1,Dapaong,Savanes,9,max,35
+2014-01-01,2014,1,Dapaong,Savanes,9,min,22
+2014-02-01,2014,2,Dapaong,Savanes,9,max,37
+2014-02-01,2014,2,Dapaong,Savanes,9,min,24
+2014-03-01,2014,3,Dapaong,Savanes,9,max,38
+2014-03-01,2014,3,Dapaong,Savanes,9,min,25
+2014-04-01,2014,4,Dapaong,Savanes,9,max,37
+2014-04-01,2014,4,Dapaong,Savanes,9,min,25
+2014-05-01,2014,5,Dapaong,Savanes,9,max,35
+2014-05-01,2014,5,Dapaong,Savanes,9,min,25
+2014-06-01,2014,6,Dapaong,Savanes,9,max,33
+2014-06-01,2014,6,Dapaong,Savanes,9,min,23
+2014-07-01,2014,7,Dapaong,Savanes,9,max,31
+2014-07-01,2014,7,Dapaong,Savanes,9,min,23
+2014-08-01,2014,8,Dapaong,Savanes,9,max,30
+2014-08-01,2014,8,Dapaong,Savanes,9,min,22
+2014-09-01,2014,9,Dapaong,Savanes,9,max,30
+2014-09-01,2014,9,Dapaong,Savanes,9,min,21
+2014-10-01,2014,10,Dapaong,Savanes,9,max,33
+2014-10-01,2014,10,Dapaong,Savanes,9,min,22
+2014-11-01,2014,11,Dapaong,Savanes,9,max,36
+2014-11-01,2014,11,Dapaong,Savanes,9,min,23
+2014-12-01,2014,12,Dapaong,Savanes,9,max,35
+2014-12-01,2014,12,Dapaong,Savanes,9,min,21
+2015-01-01,2015,1,Dapaong,Savanes,9,max,33
+2015-01-01,2015,1,Dapaong,Savanes,9,min,19
+2015-02-01,2015,2,Dapaong,Savanes,9,max,38
+2015-02-01,2015,2,Dapaong,Savanes,9,min,24
+2015-03-01,2015,3,Dapaong,Savanes,9,max,38
+2015-03-01,2015,3,Dapaong,Savanes,9,min,26
+2015-04-01,2015,4,Dapaong,Savanes,9,max,39
+2015-04-01,2015,4,Dapaong,Savanes,9,min,27
+2015-05-01,2015,5,Dapaong,Savanes,9,max,38
+2015-05-01,2015,5,Dapaong,Savanes,9,min,26
+2015-06-01,2015,6,Dapaong,Savanes,9,max,34
+2015-06-01,2015,6,Dapaong,Savanes,9,min,24
+2015-07-01,2015,7,Dapaong,Savanes,9,max,32
+2015-07-01,2015,7,Dapaong,Savanes,9,min,23
+2015-08-01,2015,8,Dapaong,Savanes,9,max,30
+2015-08-01,2015,8,Dapaong,Savanes,9,min,22
+2015-09-01,2015,9,Dapaong,Savanes,9,max,31
+2015-09-01,2015,9,Dapaong,Savanes,9,min,22
+2015-10-01,2015,10,Dapaong,Savanes,9,max,33
+2015-10-01,2015,10,Dapaong,Savanes,9,min,23
+2015-11-01,2015,11,Dapaong,Savanes,9,max,36
+2015-11-01,2015,11,Dapaong,Savanes,9,min,23
+2015-12-01,2015,12,Dapaong,Savanes,9,max,32
+2015-12-01,2015,12,Dapaong,Savanes,9,min,19
+2016-01-01,2016,1,Dapaong,Savanes,9,max,34
+2016-01-01,2016,1,Dapaong,Savanes,9,min,21
+2016-02-01,2016,2,Dapaong,Savanes,9,max,36
+2016-02-01,2016,2,Dapaong,Savanes,9,min,23
+2016-03-01,2016,3,Dapaong,Savanes,9,max,38
+2016-03-01,2016,3,Dapaong,Savanes,9,min,26
+2016-04-01,2016,4,Dapaong,Savanes,9,max,38
+2016-04-01,2016,4,Dapaong,Savanes,9,min,27
+2016-05-01,2016,5,Dapaong,Savanes,9,max,36
+2016-05-01,2016,5,Dapaong,Savanes,9,min,25
+2016-06-01,2016,6,Dapaong,Savanes,9,max,32
+2016-06-01,2016,6,Dapaong,Savanes,9,min,24
+2016-07-01,2016,7,Dapaong,Savanes,9,max,30
+2016-07-01,2016,7,Dapaong,Savanes,9,min,22
+2016-08-01,2016,8,Dapaong,Savanes,9,max,30
+2016-08-01,2016,8,Dapaong,Savanes,9,min,22
+2016-09-01,2016,9,Dapaong,Savanes,9,max,31
+2016-09-01,2016,9,Dapaong,Savanes,9,min,21
+2016-10-01,2016,10,Dapaong,Savanes,9,max,34
+2016-10-01,2016,10,Dapaong,Savanes,9,min,23
+2016-11-01,2016,11,Dapaong,Savanes,9,max,37
+2016-11-01,2016,11,Dapaong,Savanes,9,min,24
+2016-12-01,2016,12,Dapaong,Savanes,9,max,37
+2016-12-01,2016,12,Dapaong,Savanes,9,min,23
+2017-01-01,2017,1,Dapaong,Savanes,9,max,35
+2017-01-01,2017,1,Dapaong,Savanes,9,min,22
+2017-02-01,2017,2,Dapaong,Savanes,9,max,37
+2017-02-01,2017,2,Dapaong,Savanes,9,min,23
+2017-03-01,2017,3,Dapaong,Savanes,9,max,40
+2017-03-01,2017,3,Dapaong,Savanes,9,min,26
+2017-04-01,2017,4,Dapaong,Savanes,9,max,39
+2017-04-01,2017,4,Dapaong,Savanes,9,min,26
+2017-05-01,2017,5,Dapaong,Savanes,9,max,35
+2017-05-01,2017,5,Dapaong,Savanes,9,min,24
+2017-06-01,2017,6,Dapaong,Savanes,9,max,32
+2017-06-01,2017,6,Dapaong,Savanes,9,min,23
+2017-07-01,2017,7,Dapaong,Savanes,9,max,30
+2017-07-01,2017,7,Dapaong,Savanes,9,min,22
+2017-08-01,2017,8,Dapaong,Savanes,9,max,30
+2017-08-01,2017,8,Dapaong,Savanes,9,min,22
+2017-09-01,2017,9,Dapaong,Savanes,9,max,31
+2017-09-01,2017,9,Dapaong,Savanes,9,min,22
+2017-10-01,2017,10,Dapaong,Savanes,9,max,34
+2017-10-01,2017,10,Dapaong,Savanes,9,min,22
+2017-11-01,2017,11,Dapaong,Savanes,9,max,37
+2017-11-01,2017,11,Dapaong,Savanes,9,min,22
+2017-12-01,2017,12,Dapaong,Savanes,9,max,35
+2017-12-01,2017,12,Dapaong,Savanes,9,min,22
+2018-01-01,2018,1,Dapaong,Savanes,9,max,33
+2018-01-01,2018,1,Dapaong,Savanes,9,min,20
+2018-02-01,2018,2,Dapaong,Savanes,9,max,37
+2018-02-01,2018,2,Dapaong,Savanes,9,min,24
+2018-03-01,2018,3,Dapaong,Savanes,9,max,39
+2018-03-01,2018,3,Dapaong,Savanes,9,min,26
+2018-04-01,2018,4,Dapaong,Savanes,9,max,39
+2018-04-01,2018,4,Dapaong,Savanes,9,min,27
+2018-05-01,2018,5,Dapaong,Savanes,9,max,36
+2018-05-01,2018,5,Dapaong,Savanes,9,min,25
+2018-06-01,2018,6,Dapaong,Savanes,9,max,32
+2018-06-01,2018,6,Dapaong,Savanes,9,min,23
+2018-07-01,2018,7,Dapaong,Savanes,9,max,30
+2018-07-01,2018,7,Dapaong,Savanes,9,min,22
+2018-08-01,2018,8,Dapaong,Savanes,9,max,30
+2018-08-01,2018,8,Dapaong,Savanes,9,min,22
+2018-09-01,2018,9,Dapaong,Savanes,9,max,31
+2018-09-01,2018,9,Dapaong,Savanes,9,min,22
+2018-10-01,2018,10,Dapaong,Savanes,9,max,34
+2018-10-01,2018,10,Dapaong,Savanes,9,min,22
+2018-11-01,2018,11,Dapaong,Savanes,9,max,37
+2018-11-01,2018,11,Dapaong,Savanes,9,min,23
+2018-12-01,2018,12,Dapaong,Savanes,9,max,34
+2018-12-01,2018,12,Dapaong,Savanes,9,min,21
+2019-01-01,2019,1,Dapaong,Savanes,9,max,35
+2019-01-01,2019,1,Dapaong,Savanes,9,min,21
+2019-02-01,2019,2,Dapaong,Savanes,9,max,36
+2019-02-01,2019,2,Dapaong,Savanes,9,min,23
+2019-03-01,2019,3,Dapaong,Savanes,9,max,39
+2019-03-01,2019,3,Dapaong,Savanes,9,min,26
+2019-04-01,2019,4,Dapaong,Savanes,9,max,39
+2019-04-01,2019,4,Dapaong,Savanes,9,min,27
+2019-05-01,2019,5,Dapaong,Savanes,9,max,36
+2019-05-01,2019,5,Dapaong,Savanes,9,min,26
+2019-06-01,2019,6,Dapaong,Savanes,9,max,33
+2019-06-01,2019,6,Dapaong,Savanes,9,min,23
+2019-07-01,2019,7,Dapaong,Savanes,9,max,31
+2019-07-01,2019,7,Dapaong,Savanes,9,min,22
+2019-08-01,2019,8,Dapaong,Savanes,9,max,30
+2019-08-01,2019,8,Dapaong,Savanes,9,min,22
+2019-09-01,2019,9,Dapaong,Savanes,9,max,31
+2019-09-01,2019,9,Dapaong,Savanes,9,min,22
+2019-10-01,2019,10,Dapaong,Savanes,9,max,32
+2019-10-01,2019,10,Dapaong,Savanes,9,min,22
+2019-11-01,2019,11,Dapaong,Savanes,9,max,37
+2019-11-01,2019,11,Dapaong,Savanes,9,min,23
+2019-12-01,2019,12,Dapaong,Savanes,9,max,35
+2019-12-01,2019,12,Dapaong,Savanes,9,min,21
