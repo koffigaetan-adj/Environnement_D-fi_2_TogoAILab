@@ -9,8 +9,8 @@ import plotly.express as px  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (PALETTE, REG_COLORS, apply_theme, fnum, foret_points,  # noqa: E402
-                     geojson, interpret, load, set_accent, show, source, togo_map)
+from _shared import (PALETTE, REG_COLORS, apply_theme, export_view, fnum,  # noqa: E402
+                     foret_points, geojson, interpret, load, set_accent, show, source, togo_map)
 from src.viz import SEQ_FORET, VILLES_COORDS, VILLES_REGION  # noqa: E402
 
 set_accent("forets")
@@ -24,11 +24,22 @@ pts = foret_points()
 foret_nat = load("foret_surface.csv")
 clim = load("temp_climatologie.csv")
 
+superf_tot = forets.superficie_km2.sum()
+foret_nat_now = foret_nat.surface_km2.iloc[-1]
+pct_protege = 100 * superf_tot / foret_nat_now
+med_classement = int(forets.annee_creation.median())
+sav = forets[forets.region == "Savanes"]
+plus_grande = forets.loc[forets.superficie_km2.idxmax()]
+perte_an = ((foret_nat.surface_km2.iloc[0] - foret_nat_now)
+            / (foret_nat.annee.iloc[-1] - foret_nat.annee.iloc[0]))
+
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Aires protégées", f"{len(forets)} sites")
-k2.metric("Superficie totale", f"{fnum(forets.superficie_km2.sum())} km²", "≈ 7,5 % de la forêt nationale")
-k3.metric("Médiane de classement", "1953", "réseau figé depuis l'indépendance")
-k4.metric("Savanes (front sahélien)", "92 km²", "4 sites seulement")
+k2.metric("Superficie totale", f"{fnum(superf_tot)} km²",
+          f"≈ {fnum(pct_protege, 1)} % de la forêt nationale")
+k3.metric("Médiane de classement", f"{med_classement}", "réseau figé depuis l'indépendance")
+k4.metric("Savanes (front sahélien)", f"{fnum(sav.superficie_km2.sum())} km²",
+          f"{len(sav)} sites seulement")
 
 st.markdown("<div class='takeaway'>L'effort de conservation est <b>concentré dans la bande centrale humide</b> et "
             "<b>quasi absent là où la pression climatique est la plus forte</b> : le Nord.</div>",
@@ -76,7 +87,8 @@ with m1:
         "Chaque point est d'autant plus <b>gros</b> et <b>vert foncé</b> que la forêt est étendue. On "
         "voit tout de suite que les grands sites sont concentrés dans la <b>bande centrale</b> "
         "(Plateaux, Centrale, Kara) et que le <b>Nord et le littoral sont clairsemés</b>. Filtrez par "
-        "région ci-dessus pour isoler un territoire. La plus grande : <b>Sadjibou</b> (Kara, 183 km²).",
+        f"région ci-dessus pour isoler un territoire. La plus grande : <b>{plus_grande['nom']}</b> "
+        f"({plus_grande['region']}, {fnum(plus_grande['superficie_km2'])} km²).",
     )
 with m2:
     fig = togo_map(sel, gj, color="region", title="Aires par région + gradient de température",
@@ -119,13 +131,19 @@ with c1:
     apply_theme(fig, "Un réseau très inégal selon les régions")
     fig.update_layout(showlegend=False)
     show(fig)
+    t3 = agg.head(3).reset_index(drop=True)
+    mar = agg[agg.region == "Maritime"].iloc[0]
+    sv = agg[agg.region == "Savanes"].iloc[0]
     interpret(
         "Ce que montre le graphique",
         "la superficie totale classée par région (barres) et le nombre de sites (étiquettes). "
-        "L'effort se concentre sur <b>Plateaux (320 km²), Centrale (256), Kara (247)</b>. Les "
-        "<b>Savanes</b>, front sahélien, n'ont que <b>4 sites / 92 km²</b>. La <b>Maritime</b> "
-        "affiche 10 sites… pour <b>1 km² au total</b> : des reliquats péri-urbains grignotés par "
-        "l'étalement urbain. Nombre de sites et surface protégée ne disent pas la même chose.",
+        f"L'effort se concentre sur <b>{t3.loc[0, 'region']} ({fnum(t3.loc[0, 'superficie_km2'])} km²), "
+        f"{t3.loc[1, 'region']} ({fnum(t3.loc[1, 'superficie_km2'])}), {t3.loc[2, 'region']} "
+        f"({fnum(t3.loc[2, 'superficie_km2'])})</b>. Les <b>Savanes</b>, front sahélien, n'ont que "
+        f"<b>{int(sv.nb_sites)} sites / {fnum(sv.superficie_km2)} km²</b>. La <b>Maritime</b> affiche "
+        f"{int(mar.nb_sites)} sites… pour <b>{fnum(mar.superficie_km2)} km² au total</b> : des reliquats "
+        "péri-urbains grignotés par l'étalement urbain. Nombre de sites et surface protégée ne disent "
+        "pas la même chose.",
     )
 with c2:
     cre = forets.dropna(subset=["annee_creation"]).copy()
@@ -139,11 +157,11 @@ with c2:
     show(fig)
     interpret(
         "Ce que montre le graphique",
-        "le nombre d'aires classées par décennie, sur les 37 sites dont on connaît la date. "
-        "L'écrasante majorité date d'<b>avant 1960</b> (médiane : <b>1953</b>), c'est-à-dire de la "
-        "période coloniale ; les barres <b>après l'indépendance</b> sont minces. Le réseau protégé "
+        f"le nombre d'aires classées par décennie, sur les {len(cre)} sites dont on connaît la date. "
+        f"L'écrasante majorité date d'<b>avant 1960</b> (médiane : <b>{med_classement}</b>), c'est-à-dire "
+        "de la période coloniale ; les barres <b>après l'indépendance</b> sont minces. Le réseau protégé "
         "n'a donc <b>quasiment pas été étendu depuis 60 ans</b>, alors que la pression, elle, a "
-        "beaucoup augmenté. (16/53 sites n'ont pas de date exploitable.)",
+        f"beaucoup augmenté. ({len(forets) - len(cre)}/{len(forets)} sites n'ont pas de date exploitable.)",
     )
 
 st.divider()
@@ -154,17 +172,18 @@ with c3:
     fig = px.area(foret_nat, x="annee", y="surface_km2",
                   labels={"surface_km2": "Forêt nationale (km²)", "annee": ""})
     fig.update_traces(line_color=PALETTE["foret"], fillcolor="rgba(46,125,70,0.15)")
-    fig.add_hline(y=forets.superficie_km2.sum(), line_dash="dot", line_color=PALETTE["emission"],
-                  annotation_text=f"Total des 53 aires : {fnum(forets.superficie_km2.sum())} km²")
+    fig.add_hline(y=superf_tot, line_dash="dot", line_color=PALETTE["emission"],
+                  annotation_text=f"Total des {len(forets)} aires : {fnum(superf_tot)} km²")
     apply_theme(fig, "La forêt nationale recule sous le réseau protégé")
     show(fig)
     interpret(
         "Ce que montre le graphique",
-        "la forêt nationale totale (aire verte) avec, en pointillé, la <b>somme des 53 aires "
-        "classées (915 km²)</b>. Deux enseignements : le réseau protégé ne représente que "
-        "<b>~7,5 %</b> de la forêt du pays, et la <b>perte nette annuelle (~50 km²) équivaut à 5 % "
-        "de tout ce réseau, chaque année</b>. Protéger 7,5 % pendant qu'on perd l'équivalent "
-        "ailleurs ne suffit pas : d'où l'axe « protéger <i>et étendre</i> ».",
+        f"la forêt nationale totale (aire verte) avec, en pointillé, la <b>somme des {len(forets)} aires "
+        f"classées ({fnum(superf_tot)} km²)</b>. Deux enseignements : le réseau protégé ne représente que "
+        f"<b>≈ {fnum(pct_protege, 1)} %</b> de la forêt du pays, et la <b>perte nette annuelle "
+        f"(≈ {fnum(perte_an)} km²) équivaut à {fnum(100 * perte_an / superf_tot)} % de tout ce réseau, "
+        f"chaque année</b>. Protéger {fnum(pct_protege, 1)} % pendant qu'on perd l'équivalent ailleurs "
+        "ne suffit pas : d'où l'axe « protéger <i>et étendre</i> ».",
     )
 with c4:
     reg_t = (clim[clim.mesure == "max"].assign(region=lambda x: x.ville.map(VILLES_REGION))
@@ -172,7 +191,7 @@ with c4:
     syn = agg.merge(reg_t, on="region", how="left")
     fig = px.scatter(syn, x="tmax", y="superficie_km2", size="nb_sites", color="region", text="region",
                      color_discrete_map=REG_COLORS, size_max=45,
-                     labels={"tmax": "T° maximale moyenne de la région (°C)", "superficie_km2": "Superficie protégée (km²)"})
+                     labels={"tmax": "T° max moyenne régionale (°C)", "superficie_km2": "Superficie protégée (km²)"})
     fig.update_traces(textposition="top center")
     apply_theme(fig, "Chaleur régionale vs effort de protection")
     fig.update_layout(showlegend=False)
@@ -185,5 +204,9 @@ with c4:
         "les plus chaudes, presque pas protégées. C'est la synthèse de la page : <b>la zone la plus "
         "vulnérable est aussi la moins couverte</b>, elle doit être la priorité de reboisement.",
     )
+
+vue = sel.drop(columns=[c for c in ("geometry", "wkt") if c in sel.columns])
+export_view(vue, "forets_selection.csv",
+            caption=f"Les {len(sel)} forêts classées des régions sélectionnées : {', '.join(regions)}.")
 
 source("Cadastre des forêts classées (MERF) · superficies recalculées (UTM 31N) · Banque Mondiale AG.LND.FRST.K2 · relevés météo 10 villes")

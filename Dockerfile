@@ -7,10 +7,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# Dépendances système minimales pour geopandas / shapely / pyogrio
-RUN apt-get update && apt-get install -y --no-install-recommends \
-        libexpat1 && rm -rf /var/lib/apt/lists/*
-
+# requirements.txt = jeu minimal orienté dashboard (streamlit, pandas, numpy,
+# plotly, shapely) ; les wheels shapely embarquent GEOS, aucune dép. système.
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 

@@ -21,8 +21,8 @@ lc1.link_button("Code source (GitHub)", REPO_URL or GITHUB_URL,
 lc2.link_button("Rapport d'analyse (présentation en ligne)", PPTX_URL or REPO_URL or GITHUB_URL,
                 icon=":material/slideshow:", use_container_width=True,
                 disabled=not PPTX_URL, help=None if PPTX_URL else "Lien à ajouter")
-st.caption("Deux rapports : le **rapport d'analyse** est la présentation (PPTX) ; le **rapport "
-           "détaillé** est le PDF (couverture + une section par analyse).")
+st.caption("Le **rapport d'analyse** est la présentation en ligne (Canva) ; le **code source** "
+           "complet du projet est sur GitHub.")
 
 st.subheader("Sources et couverture")
 st.markdown(
@@ -82,4 +82,4 @@ st.markdown(
 st.divider()
 st.subheader("Télécharger les données")
 st.caption("Les 12 fichiers `data/processed/`, produits par `notebooks/01_nettoyage_export.ipynb`.")
-download_buttons(report=False)
+download_buttons()

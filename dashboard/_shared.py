@@ -20,7 +20,6 @@ if str(ROOT) not in sys.path:
 from src.viz import PALETTE, SEQ_FORET, apply_theme  # noqa: E402
 
 PROC = ROOT / "data" / "processed"
-FIGURES = ROOT / "reports" / "figures"
 
 REG_COLORS = {"Maritime": "#8CC79A", "Plateaux": "#4CA265", "Centrale": "#2E7D46",
               "Kara": "#C08A2E", "Savanes": "#D64545"}
@@ -110,10 +109,11 @@ h1, h2, h3, h4, [data-testid="stHeading"] {
 }
 @keyframes splashout { to { opacity: 0; visibility: hidden; } }
 
-/* Bandeau natif Streamlit : fin, vert #006A4E + flou */
+/* Bandeau natif Streamlit : même dégradé que le cadre d'accueil (.hero) + flou */
 [data-testid="stHeader"] {
     height: 2.8rem;
-    background: rgba(0, 106, 78, 0.85);
+    background: linear-gradient(110deg, rgba(0,109,90,.86) 0%,
+                rgba(4,117,146,.86) 60%, rgba(10,143,168,.86) 100%);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
 }
@@ -206,14 +206,19 @@ h2, h3 { color: #044E56; }
     letter-spacing: .01em;
 }
 [data-testid="stSidebarNav"] a:hover { background: rgba(255,255,255,.13); }
-[data-testid="stSidebarNav"] a[aria-current="page"] {
-    background: rgba(255,255,255,.22);
-}
+/* Élément actif : pastille claire, texte + icône en vert Togo */
+[data-testid="stSidebarNav"] a[aria-current="page"],
+[data-testid="stSidebarNav"] a[aria-current="page"]:hover { background: #FAFBFC; }
 [data-testid="stSidebarNav"] a[aria-current="page"] span,
-[data-testid="stSidebarNav"] a[aria-current="page"] p { font-weight: 700 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"] p {
+    color: #006A4E !important; font-weight: 700 !important;
+}
 [data-testid="stSidebarNav"] a [data-testid="stIconMaterial"] {
     font-family: 'Material Symbols Rounded' !important;
     color: #EAF7F4 !important; font-size: 1.15rem !important;
+}
+[data-testid="stSidebarNav"] a[aria-current="page"] [data-testid="stIconMaterial"] {
+    color: #006A4E !important;
 }
 [data-testid="stSidebarNavSeparator"] { display: none !important; }
 section[data-testid="stSidebar"] .stMarkdown,
@@ -256,11 +261,11 @@ section[data-testid="stSidebar"] p { color: #EAF7F4 !important; }
     background: #FFFFFF;
     border: 1px solid #E4EAE9;
     border-radius: 14px;
-    padding: 8px 10px 2px 10px;
+    padding: 8px 10px 8px 10px;
     box-shadow: 0 1px 2px rgba(4,79,86,.05), 0 6px 18px rgba(4,79,86,.04);
-    overflow: hidden;
+    overflow-x: hidden;   /* pas de scroll horizontal, mais on ne rogne pas les titres d'axe */
 }
-[data-testid="stPlotlyChart"] > div, .js-plotly-plot, .plot-container { overflow: hidden !important; }
+[data-testid="stPlotlyChart"] > div, .js-plotly-plot, .plot-container { overflow-x: hidden !important; }
 
 .hero {
     position: relative; overflow: hidden;
@@ -284,6 +289,28 @@ section[data-testid="stSidebar"] p { color: #EAF7F4 !important; }
     padding: 6px 16px; margin-bottom: 10px;
 }
 .takeaway b { color: #044E56; }
+
+/* Panneau « Exporter cette vue » (bas de chaque page d'analyse) */
+.export-note { display: flex; flex-direction: column; gap: 2px; padding: 2px 0; }
+.export-note .t {
+    font-family: 'Poppins', sans-serif; font-weight: 600; font-size: .92rem; color: #044E56;
+}
+.export-note .d { font-size: .82rem; line-height: 1.4; color: #6B7C7A; }
+[data-testid="stDownloadButton"] button {
+    border-radius: 10px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    background: #FFFFFF;
+    background: color-mix(in srgb, var(--accent) 6%, #FFFFFF);
+    font-weight: 600;
+    transition: background .12s ease, color .12s ease;
+}
+[data-testid="stDownloadButton"] button p { font-weight: 600; }
+[data-testid="stDownloadButton"] button [data-testid="stIconMaterial"] { color: var(--accent); }
+[data-testid="stDownloadButton"] button:hover {
+    background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+}
+[data-testid="stDownloadButton"] button:hover [data-testid="stIconMaterial"] { color: #FFFFFF; }
 
 /* Bloc « lecture détaillée » sous un graphique */
 .reading {
@@ -338,6 +365,22 @@ def set_accent(page: str) -> None:
     st.markdown(f"<style>:root {{ --accent: {color}; }}</style>", unsafe_allow_html=True)
 
 
+def export_view(df: pd.DataFrame, name: str, *, caption: str,
+                label: str = "Télécharger le CSV") -> None:
+    """Panneau de téléchargement du tableau courant, déjà filtré par les contrôles
+    de la page. Interaction transverse : présente sur toutes les pages d'analyse."""
+    st.write("")
+    with st.container(border=True):
+        left, right = st.columns([0.66, 0.34], vertical_alignment="center")
+        left.markdown(
+            f"<div class='export-note'><span class='t'>Exporter cette vue</span>"
+            f"<span class='d'>{caption}</span></div>", unsafe_allow_html=True)
+        right.download_button(label, df.to_csv(index=False).encode("utf-8-sig"),
+                              file_name=name, mime="text/csv",
+                              icon=":material/download:", key=f"exp_{name}",
+                              use_container_width=True)
+
+
 def interpret(lead: str, body: str) -> None:
     """Bloc de lecture détaillée sous un graphique (titre + analyse)."""
     st.markdown(f"<div class='reading'><span class='lead'>{lead} :</span> {body}</div>",
@@ -357,25 +400,8 @@ def fnum(x, decimals: int = 0, unit: str = "") -> str:
     return f"{s} {unit}".strip() if unit else s
 
 
-def download_buttons(*, report: bool = True) -> None:
-    """Boutons de téléchargement des rapports puis des données traitées."""
-    if report:
-        st.markdown("**Rapports**")
-        reps = [
-            ("Rapport_Defi2_Togo.pdf", "application/pdf", ":material/picture_as_pdf:"),
-            ("Rapport_Defi2_Togo.pptx",
-             "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-             ":material/slideshow:"),
-            ("rapport_powerpoint.txt", "text/plain", ":material/description:"),
-        ]
-        rc = st.columns(3)
-        for i, (name, mime, icon) in enumerate(reps):
-            p = ROOT / "reports" / name
-            if p.exists():
-                rc[i].download_button(name, p.read_bytes(), file_name=name, mime=mime,
-                                      icon=icon, key=f"dl_rep_{name}")
-        st.markdown("**Données traitées** (`data/processed/`)")
-
+def download_buttons() -> None:
+    """Boutons de téléchargement des 12 fichiers `data/processed/`."""
     files = sorted(PROC.glob("*.csv")) + sorted(PROC.glob("*.geojson"))
     cols = st.columns(3)
     for i, p in enumerate(files):

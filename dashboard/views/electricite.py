@@ -10,8 +10,8 @@ import plotly.express as px  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
-                     show, source)
+from _shared import (set_accent, PALETTE, apply_theme, export_view, fnum,  # noqa: E402
+                     interpret, load, show, source)
 
 set_accent("electricite")
 
@@ -163,5 +163,13 @@ with c6:
         "faudrait <b>tripler le rythme</b>. Sans rupture de méthode, l'objectif d'accès universel "
         "en 2030 n'est pas atteignable. La page <i>Simulation 2030</i> permet de tester l'effort nécessaire.",
     )
+
+vue = pd.DataFrame({
+    "zone": ["national", "rural", "urbain"],
+    f"acces_{piv.index[0]}_pct": [prev["national"], prev["rural"], prev["urbain"]],
+    f"acces_{an}_pct": [piv.loc[an, "national"], piv.loc[an, "rural"], piv.loc[an, "urbain"]],
+})
+export_view(vue, "electricite_acces.csv",
+            caption=f"Accès à l'électricité : {piv.index[0]} vs {an} (année de référence réglée ci-dessus).")
 
 source("Banque Mondiale : EG.ELC.ACCS.* (accès), IC.ELC.* (fiabilité), SP.POP/RUR.TOTL (population) · objectif national d'accès universel")

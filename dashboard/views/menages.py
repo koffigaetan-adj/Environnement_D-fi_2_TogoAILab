@@ -9,8 +9,8 @@ import pandas as pd  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
-                     show, source)
+from _shared import (set_accent, PALETTE, apply_theme, export_view, fnum,  # noqa: E402
+                     interpret, load, show, source)
 
 set_accent("menages")
 
@@ -26,18 +26,29 @@ demo = load("demographie.csv")
 lig = menages[menages.combustible.isin(["bois", "charbon_de_bois"])].groupby("annee").part_menages_pct.sum()
 cp = acces[acces.indicateur == "cuisson_propre"].pivot(index="annee", columns="zone", values="valeur")
 perte_an = foret.perte_cumulee_km2.iloc[-1] / (foret.annee.iloc[-1] - foret.annee.iloc[0])
+AN_ENQ = int(menages.annee.max())          # dernière enquête ménages (2017)
+AN_CP = int(cp.index.max())                # dernière année cuisson propre (2022)
+
+
+def cmb(name, an=AN_ENQ):
+    """Part des ménages (%) pour un combustible et une année donnés."""
+    return menages[(menages.combustible == name) & (menages.annee == an)].part_menages_pct.sum()
+
+
+elec_rural_now = acces[(acces.indicateur == "electricite") & (acces.zone == "rural")
+                       & (acces.annee == AN_CP)].valeur.iloc[0]
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Ménages au bois / charbon", fnum(lig.loc[2017], unit="%"), "en 2017")
-k2.metric("GPL / gaz", "9 %", "électricité : 0,3 %")
-k3.metric("Cuisson propre : villages", fnum(cp.loc[2022, 'rural'], 1, "%"),
-          f"villes {fnum(cp.loc[2022, 'urbain'])} %")
+k1.metric("Ménages au bois / charbon", fnum(lig.loc[AN_ENQ], unit="%"), f"en {AN_ENQ}")
+k2.metric("GPL / gaz", fnum(cmb("gpl_gaz"), unit="%"), f"électricité : {fnum(cmb('electricite'), 1)} %")
+k3.metric("Cuisson propre : villages", fnum(cp.loc[AN_CP, 'rural'], 1, "%"),
+          f"villes {fnum(cp.loc[AN_CP, 'urbain'])} %")
 k4.metric("Recul de la forêt", f"~{fnum(perte_an)} km²/an",
           f"−{fnum(foret.perte_cumulee_km2.iloc[-1])} km² depuis 1990")
 
-st.markdown("<div class='takeaway'>La transition de la cuisson <b>n'a pas commencé hors des villes</b> : le milieu "
-            "rural a un meilleur accès à l'électricité (25 %) qu'à une cuisson propre (0,9 %).</div>",
-            unsafe_allow_html=True)
+st.markdown("<div class='takeaway'>La transition de la cuisson <b>n'a pas commencé hors des villes</b> : le "
+            f"milieu rural a un meilleur accès à l'électricité ({fnum(elec_rural_now)} %) qu'à une cuisson "
+            f"propre ({fnum(cp.loc[AN_CP, 'rural'], 1)} %).</div>", unsafe_allow_html=True)
 
 # --- rangée 1 : combustible + agrégat ligneux -----------------------------
 lib = {"bois": "Bois de chauffe", "charbon_de_bois": "Charbon de bois", "gpl_gaz": "GPL / gaz", "electricite": "Électricité"}
@@ -52,13 +63,16 @@ with c1:
     fig.update_xaxes(tickvals=[2014, 2017])
     apply_theme(fig, "Combustible de cuisson principal des ménages")
     show(fig)
+    an0 = int(menages.annee.min())
     interpret(
         "Ce que montre le graphique",
         "la répartition des ménages selon leur combustible de cuisson <i>principal</i>, aux deux "
-        "seules enquêtes disponibles (2014 et 2017). Le <b>bois de chauffe</b> progresse même "
-        "(48 → 52 %), le <b>charbon de bois</b> recule légèrement (42 → 38 %) : un simple transfert "
-        "à l'intérieur du bois-énergie, pas une sortie. Le <b>GPL</b> stagne autour de 8 %, "
-        "l'<b>électricité</b> est nulle. En trois ans, la structure n'a pas bougé.",
+        f"seules enquêtes disponibles ({an0} et {AN_ENQ}). Le <b>bois de chauffe</b> progresse même "
+        f"({fnum(cmb('bois', an0))} → {fnum(cmb('bois'))} %), le <b>charbon de bois</b> recule "
+        f"légèrement ({fnum(cmb('charbon_de_bois', an0))} → {fnum(cmb('charbon_de_bois'))} %) : un simple "
+        f"transfert à l'intérieur du bois-énergie, pas une sortie. Le <b>GPL</b> stagne autour de "
+        f"{fnum((cmb('gpl_gaz', an0) + cmb('gpl_gaz')) / 2)} %, l'<b>électricité</b> est quasi nulle. "
+        "En trois ans, la structure n'a pas bougé.",
     )
 with c2:
     agg = pd.DataFrame({"annee": lig.index.astype(str), "Bois + charbon de bois": lig.values})
@@ -156,4 +170,10 @@ with c6:
 st.markdown("<div class='takeaway'>Les données ne permettent pas d'attribuer un % précis du recul forestier à la "
             "cuisson : mais <b>90 % de dépendance + recul ininterrompu + « renouvelable » = bois</b> établissent le lien.</div>",
             unsafe_allow_html=True)
+
+vue = courbe.rename(columns={"kg": "kg_par_personne_jour", "mt": "bois_preleve_mt_par_an"}).round(3)
+vue["hypothese_retenue"] = vue.kg_par_personne_jour == kg
+export_view(vue, "menages_bois_energie_estimation.csv",
+            caption=f"Prélèvement de bois-énergie selon l'hypothèse kg/j (curseur réglé sur {fnum(kg, 1)} kg/j).")
+
 source("Banque Mondiale : SG.COK.* (cuisson), EG.CFT.ACCS.* , EG.FEC.RNEW.ZS, AG.LND.FRST.K2 (forêt), SP.RUR.TOTL · fourchette FAO Afrique subsaharienne")

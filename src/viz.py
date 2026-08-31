@@ -97,17 +97,23 @@ _TOGO_TEMPLATE = go.layout.Template(
     layout=dict(
         font=dict(family="Segoe UI, Roboto, Helvetica, Arial, sans-serif", size=14,
                   color="#22282F"),
-        title=dict(font=dict(size=19), x=0.02, xanchor="left"),
+        # Titre épinglé tout en haut, légende compacte juste en dessous ; les
+        # deux axes en `automargin` -> les titres d'axe (X compris) ne sont
+        # jamais rognés, même dans les colonnes étroites du dashboard.
+        title=dict(font=dict(size=16), x=0.02, xanchor="left", y=0.98, yanchor="top"),
         colorway=[PALETTE["energie"], PALETTE["foret"], PALETTE["emission"],
                   PALETTE["climat_froid"], PALETTE["climat_chaud"], PALETTE["neutre"]],
         paper_bgcolor="white",
         plot_bgcolor="white",
-        xaxis=dict(showgrid=False, zeroline=False, ticks="outside",
-                   linecolor="#D0D5DD"),
-        yaxis=dict(showgrid=True, gridcolor="#EDF0F3", zeroline=False,
-                   linecolor="#D0D5DD"),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
-        margin=dict(l=70, r=30, t=70, b=55),
+        xaxis=dict(showgrid=False, zeroline=False, ticks="outside", linecolor="#D0D5DD",
+                   automargin=True, title=dict(standoff=6, font=dict(size=12.5))),
+        yaxis=dict(showgrid=True, gridcolor="#EDF0F3", zeroline=False, linecolor="#D0D5DD",
+                   automargin=True, title=dict(standoff=6, font=dict(size=12.5))),
+        legend=dict(orientation="h", yanchor="bottom", y=1.0, xanchor="left", x=0,
+                    font=dict(size=10.5)),
+        # bas généreux : les titres d'axe X ne doivent jamais toucher le bord de
+        # la carte (qui est en overflow:hidden dans le dashboard).
+        margin=dict(l=74, r=28, t=76, b=82),
         hovermode="x unified",
     )
 )

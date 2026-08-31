@@ -9,8 +9,8 @@ import numpy as np  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (set_accent, PALETTE, REG_COLORS, apply_theme, fnum, interpret,  # noqa: E402
-                     load, show, source)
+from _shared import (set_accent, PALETTE, REG_COLORS, apply_theme, export_view,  # noqa: E402
+                     fnum, interpret, load, show, source)
 
 set_accent("climat")
 from src.viz import VILLES_REGION, VILLES_SUD_NORD  # noqa: E402
@@ -27,11 +27,16 @@ g = temp.groupby(["ordre_sud_nord", "ville", "region", "mesure"]).valeur.mean().
 g["amplitude"] = g["max"] - g["min"]
 gi = g.set_index("ville")
 
+pic_premousson = clim[clim.mesure == "max"].valeur_moy.max()
+delta_nord_cote = gi.loc["Mango", "max"] - gi.loc["Lomé", "max"]
+amp_cote, amp_nord = gi.loc["Lomé", "amplitude"], g.amplitude.max()
+
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Côte (Lomé)", fnum(gi.loc['Lomé', 'max'], 0, "°C"), "T° max moyenne")
-k2.metric("Savanes (Mango)", fnum(gi.loc['Mango', 'max'], 0, "°C"), "+3 °C vs la côte")
-k3.metric("Pic pré-mousson", "≈ 40 °C", "Mango, Dapaong : fév-mars")
-k4.metric("Amplitude jour/nuit", "7,5 → 13 °C", "côte → Nord")
+k2.metric("Savanes (Mango)", fnum(gi.loc['Mango', 'max'], 0, "°C"),
+          f"+{fnum(delta_nord_cote)} °C vs la côte")
+k3.metric("Pic pré-mousson", f"≈ {fnum(pic_premousson)} °C", "mois le plus chaud, une ville")
+k4.metric("Amplitude jour/nuit", f"{fnum(amp_cote, 1)} → {fnum(amp_nord)} °C", "côte → Nord")
 
 st.markdown("<div class='takeaway'>Il fait <b>le plus chaud là où il y a le moins d'électricité</b> : "
             "les Savanes et la Kara cumulent chaleur maximale, accès le plus faible et dépendance au bois la plus forte.</div>",
@@ -96,9 +101,6 @@ with c4:
     fig = px.line(cr, x="mois_lbl", y="valeur_moy", color="region", color_discrete_map=REG_COLORS,
                   category_orders={"mois_lbl": MOIS}, labels={"valeur_moy": "T° max moyenne (°C)", "mois_lbl": "", "region": ""})
     apply_theme(fig, "Cycle annuel : pic de mars")
-    # colonne étroite : légende sous le graphique pour ne pas chevaucher le titre
-    fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="left", x=0),
-                      margin=dict(t=52, b=82))
     show(fig)
     interpret(
         "Ce que montre le graphique",
@@ -119,8 +121,10 @@ with c5:
     fig = px.line(ann, x="annee", y="valeur", color="mesure", markers=True,
                   color_discrete_map={"T° max": PALETTE["climat_chaud"], "T° min": PALETTE["climat_froid"]},
                   labels={"valeur": "°C (moyenne nationale)", "annee": "", "mesure": ""})
+    pentes = {}
     for mes, sub in ann.groupby("mesure"):
         sl = np.polyfit(sub.annee, sub.valeur, 1)[0]
+        pentes[mes] = sl
         fig.add_annotation(x=2019, y=sub.valeur.iloc[-1],
                            text=f"{'+' if sl >= 0 else '−'}{fnum(abs(sl), 2)} °C/an",
                            showarrow=False, xshift=42, font=dict(size=10))
@@ -130,8 +134,10 @@ with c5:
     interpret(
         "Ce que montre le graphique",
         "la moyenne nationale des maximales et des minimales, année par année, avec la pente "
-        "estimée. Les <b>maximales sont stables</b> (+0,00 °C/an) ; les <b>minimales montrent un "
-        "léger réchauffement</b> (+0,09 °C/an, soit des nuits plus chaudes). <b>7 ans, c'est "
+        f"estimée. Les <b>maximales sont quasi stables</b> ({'+' if pentes['T° max'] >= 0 else '−'}"
+        f"{fnum(abs(pentes['T° max']), 2)} °C/an) ; les <b>minimales montrent un léger "
+        f"réchauffement</b> ({'+' if pentes['T° min'] >= 0 else '−'}{fnum(abs(pentes['T° min']), 2)} "
+        "°C/an, soit des nuits plus chaudes). <b>7 ans, c'est "
         "trop court</b> pour parler de tendance climatique : le bruit interannuel domine. On note "
         "le signal, cohérent avec le réchauffement sahélien, sans en tirer de conclusion.",
     )
@@ -174,6 +180,9 @@ if len(duo) >= 2:
               f"<b>{duo[1]}</b> ({fnum(ecs.loc[duo[1], 'mean'], 1)} °C) est de "
               f"<b>{fnum(abs(ecs.loc[duo[0], 'mean'] - ecs.loc[duo[1], 'mean']), 1)} °C</b> ; il se creuse "
               "surtout en saison sèche (déc-mars) et se referme pendant la mousson.")
+    vue = cc[["ville", "mois", "mois_lbl", "valeur_moy"]].rename(columns={"valeur_moy": "tmax_moy_c"})
+    export_view(vue, "climat_villes_comparees.csv",
+                caption=f"Climatologie mensuelle (T° max) des villes comparées : {', '.join(duo)}.")
 else:
     st.info("Sélectionnez au moins deux villes.")
 

@@ -2,7 +2,7 @@
 
 Diagnostic outillé de la transition énergétique togolaise : accès à l'électricité,
 énergie des ménages, émissions de GES, climat et aires protégées. Le projet livre
-**un tableau de bord interactif** (Streamlit) et **un rapport PowerPoint**.
+**un tableau de bord interactif** (Streamlit) et **un rapport d'analyse** (PDF).
 
 Réalisé par **Gaëtan Adjaï** -
 [GitHub](https://github.com/koffigaetan-adj) ·
@@ -15,10 +15,7 @@ Réalisé par **Gaëtan Adjaï** -
 | Livrable | Emplacement |
 |---|---|
 | Tableau de bord interactif | `dashboard/` (voir `dashboard/README.md`) |
-| Rapport détaillé (PDF) | `reports/Rapport_Defi2_Togo.pdf` · `python reports/build_pdf.py` |
-| Présentation (PPTX, 10 diapos) | `reports/Rapport_Defi2_Togo.pptx` · `python reports/build_pptx.py` |
-| Script détaillé du rapport | `reports/rapport_powerpoint.txt` |
-| Figures exportées | `reports/figures/` (30 PNG + HTML) |
+| Rapport d'analyse (PDF) | `reports/Rapport_Analyse_Defi2_TogoAILab.gaetan.adjai.pdf` |
 | Archive à rendre | `Defi2_Togo_dashboard.zip` (générée par `python package_dashboard.py`) |
 
 ---
@@ -29,10 +26,10 @@ Réalisé par **Gaëtan Adjaï** -
 data/raw/            7 CSV d'origine, non modifiés
 data/processed/      12 fichiers tidy, produits par notebooks/01_nettoyage_export.ipynb
 data/togo_boundary.geojson   contour national du Togo (carte hors ligne du dashboard)
-notebooks/           00 → 07 : exploration, nettoyage, 5 analyses, synthèse
+notebooks/           00 → 08 : exploration, nettoyage, 5 analyses, synthèse, simulation
 src/                 loaders / cleaning / viz · partagés notebooks + dashboard
 dashboard/           application Streamlit (routeur Accueil.py + views/)
-reports/             rapport .pptx, script .txt, build_pptx.py, figures/
+reports/             Rapport_Analyse_Defi2_TogoAILab.gaetan.adjai.pdf (rapport d'analyse)
 tests/               pytest : chargeurs (src) + fumée des pages du dashboard
 ```
 
@@ -61,13 +58,7 @@ streamlit run dashboard/Accueil.py
 
 Ou en conteneur : `docker build -t togo-dashboard . && docker run -p 8501:8501 togo-dashboard`
 
-**3. (Re)générer le rapport PowerPoint**
-
-```bash
-python reports/build_pptx.py
-```
-
-**4. Tests**
+**3. Tests**
 
 ```bash
 pytest tests/

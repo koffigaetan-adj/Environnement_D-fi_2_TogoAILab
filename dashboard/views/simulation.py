@@ -13,7 +13,8 @@ import pandas as pd  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import set_accent, PALETTE, apply_theme, fnum, interpret, load, show, source  # noqa: E402
+from _shared import (set_accent, PALETTE, apply_theme, export_view, fnum,  # noqa: E402
+                     interpret, load, show, source)
 
 set_accent("simulation")
 
@@ -28,13 +29,26 @@ demo = load("demographie.csv")
 er = acces[(acces.indicateur == "electricite") & (acces.zone == "rural")].sort_values("annee")
 cr = acces[(acces.indicateur == "cuisson_propre") & (acces.zone == "rural")].sort_values("annee")
 
-# --- points de départ & tendances observées -------------------------------
-ELEC0, ELEC_TREND = 25.0, 0.9          # % en 2022 ; pente historique (pt/an)
-CUIS0, CUIS_TREND = 0.9, 0.03
-FOR0, FOR_LOSS = 12063.0, 50.0         # km² en 2021 ; perte nette (km²/an)
-POP_RUR_2030 = 5.48e6                  # extrapolation linéaire de la population rurale
-Y0, Y1 = 2022, 2030
-YF0 = 2021
+# --- points de départ & tendances observées (calculés depuis data/processed/) ---
+Y1 = 2030
+
+
+def _pente(df, col):
+    """Pente linéaire simple (première → dernière observation), en unité/an."""
+    d = df.dropna(subset=[col]).sort_values("annee")
+    return (d[col].iloc[-1] - d[col].iloc[0]) / (d.annee.iloc[-1] - d.annee.iloc[0])
+
+
+Y0 = int(er.annee.max())                       # dernière année d'accès (2022)
+YF0 = int(foret_nat.annee.max())              # dernière année de surface forestière (2021)
+ELEC0, ELEC_TREND = er.valeur.iloc[-1], _pente(er, "valeur")
+CUIS0, CUIS_TREND = cr.valeur.iloc[-1], _pente(cr, "valeur")
+FOR0 = foret_nat.surface_km2.iloc[-1]
+FOR_LOSS = -_pente(foret_nat, "surface_km2")   # perte nette annuelle (km²/an, > 0)
+
+_pr = demo[["annee", "population_rurale"]].dropna().sort_values("annee").tail(11)
+POP_RUR_2030 = (_pr.population_rurale.iloc[-1]
+                + _pente(_pr, "population_rurale") * (Y1 - _pr.annee.iloc[-1]))
 
 ELEC_LVL = {"Tendance": 0.0, "Modéré": 2.0, "Soutenu": 3.5, "Volontariste": 5.5}
 CUIS_LVL = {"Tendance": 0.0, "Modéré": 0.8, "Soutenu": 1.5, "Volontariste": 2.5}
@@ -190,15 +204,23 @@ interpret(
 
 st.divider()
 st.markdown(
-    """
+    f"""
     ##### Hypothèses du modèle
-    - Points de départ : accès rural **25 %** (2022), cuisson propre rurale **0,9 %** (2022),
-      forêt **12 063 km²** (2021).
-    - Tendances « au fil de l'eau » = pentes linéaires observées (~0,9 pt/an pour l'électricité,
-      ~0,03 pt/an pour la cuisson, −50 km²/an pour la forêt).
-    - Population rurale 2030 ≈ **5,48 M** (extrapolation linéaire).
-    - L'« effort » est supposé **constant** sur 2022-2030 et **s'ajoute** à la tendance. Aucun effet de
+    - Points de départ : accès rural **{fnum(ELEC0, 1)} %** ({Y0}), cuisson propre rurale
+      **{fnum(CUIS0, 1)} %** ({Y0}), forêt **{fnum(FOR0)} km²** ({YF0}).
+    - Tendances « au fil de l'eau » = pentes linéaires observées (~{fnum(ELEC_TREND, 1)} pt/an pour
+      l'électricité, ~{fnum(CUIS_TREND, 2)} pt/an pour la cuisson, −{fnum(FOR_LOSS)} km²/an pour la forêt).
+    - Population rurale {Y1} ≈ **{fnum(POP_RUR_2030 / 1e6, 2)} M** (extrapolation linéaire).
+    - L'« effort » est supposé **constant** sur {Y0}-{Y1} et **s'ajoute** à la tendance. Aucun effet de
       saturation ni de rebond n'est modélisé au-delà du plafond à 100 %.
     """
 )
+proj = (pd.DataFrame({"annee": ye, "elec_rural_fil_eau_pct": elec_base, "elec_rural_avec_effort_pct": elec_scen,
+                      "cuisson_rurale_fil_eau_pct": cuis_base, "cuisson_rurale_avec_effort_pct": cuis_scen})
+        .merge(pd.DataFrame({"annee": yf, "foret_fil_eau_km2": for_base, "foret_avec_effort_km2": for_scen}),
+               on="annee", how="outer").sort_values("annee").round(2))
+export_view(proj, "simulation_2030_trajectoires.csv",
+            caption=f"Trajectoires projetées selon l'effort réglé : électricité +{fnum(eff_elec, 1)} pt/an, "
+                    f"cuisson +{fnum(eff_cuis, 2)} pt/an, {fnum(eff_for)} % de perte forestière évitée.")
+
 source("Projection propre à partir de `data/processed/` (acces, foret_surface, demographie) · Banque Mondiale")

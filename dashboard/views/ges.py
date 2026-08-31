@@ -9,8 +9,8 @@ import pandas as pd  # noqa: E402
 import plotly.express as px  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from _shared import (set_accent, PALETTE, apply_theme, fnum, interpret, load,  # noqa: E402
-                     show, source)
+from _shared import (set_accent, PALETTE, apply_theme, export_view, fnum,  # noqa: E402
+                     interpret, load, show, source)
 
 set_accent("ges")
 
@@ -33,9 +33,11 @@ agg = w.groupby("secteur_court", as_index=False).co2e.sum()
 agg["part"] = 100 * agg.co2e / agg.co2e.sum()
 masse_energie = gs[(gs.secteur == "Energie") & (gs.gaz == "Total")].part_pct.iloc[0]
 co2e_energie = agg.loc[agg.secteur_court == "Énergie", "part"].iloc[0]
+top_masse = gs[(gs.gaz == "Total") & (gs.secteur != "Total")].sort_values("part_pct").iloc[-1]
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Poste n°1 (masse)", "AFAT : 88 %", "déforestation, feux, sols")
+k1.metric("Poste n°1 (masse)", f"{top_masse.secteur_court.split(' (')[0]} : {fnum(top_masse.part_pct)} %",
+          "déforestation, feux, sols")
 k2.metric("Part énergie : masse", fnum(masse_energie, unit="%"))
 k3.metric("Part énergie : en CO₂e", f"~{fnum(co2e_energie)} %", "GWP 100 ans")
 k4.metric("CO₂ du secteur électrique", f"{fnum(ge[ge.gaz == 'CO2'].valeur_mt_co2e.iloc[-1], 2)} Mt",
@@ -51,7 +53,7 @@ with c1:
     s = gs[(gs.gaz == "Total") & (gs.secteur != "Total")].sort_values("valeur_gg")
     s = s.assign(lbl=s.part_pct.map(lambda v: f"{fnum(v, 1)} %"))
     fig = px.bar(s, x="valeur_gg", y="secteur_court", orientation="h", text="lbl",
-                 labels={"valeur_gg": "Émissions 2018 (Gg, masse déclarée)", "secteur_court": ""})
+                 labels={"valeur_gg": "Masse brute déclarée (Gg, 2018)", "secteur_court": ""})
     fig.update_traces(marker_color=PALETTE["neutre"], textposition="outside")
     apply_theme(fig, "Par secteur : masse brute de gaz")
     show(fig)
@@ -65,7 +67,7 @@ with c1:
 with c2:
     d2 = agg.sort_values("co2e").assign(lbl=lambda x: x.part.map(lambda v: f"{fnum(v)} %"))
     fig = px.bar(d2, x="co2e", y="secteur_court", orientation="h", text="lbl",
-                 labels={"co2e": "Émissions 2018 (Gg CO₂e, estimation GWP100)", "secteur_court": ""})
+                 labels={"co2e": "CO₂-équivalent (Gg, GWP 100 ans)", "secteur_court": ""})
     fig.update_traces(marker_color=PALETTE["climat_chaud"], textposition="outside")
     apply_theme(fig, "Par secteur : en CO₂-équivalent")
     show(fig)
@@ -132,4 +134,10 @@ interpret(
     "n'est pas encore un problème climatique au Togo : c'est la <b>fenêtre</b> pour verrouiller un "
     "mix solaire <i>avant</i> que le parc thermique ne s'installe durablement.",
 )
+vue = (gs[(gs.gaz == "Total") & (gs.secteur != "Total")][["secteur_court", "valeur_gg", "part_pct"]]
+       .merge(agg.rename(columns={"co2e": "co2e_gg", "part": "part_co2e_pct"}), on="secteur_court", how="left")
+       .round(2))
+export_view(vue, "ges_masse_vs_co2e.csv",
+            caption="Émissions 2018 par secteur : masse brute déclarée vs CO₂-équivalent recalculé (GWP 100 ans).")
+
 source("Inventaire GES national 2018 (observationdata-xorttne) · Banque Mondiale EN.GHG.CO2.PI.MT.CE.AR5 · facteurs GWP100 GIEC AR5")

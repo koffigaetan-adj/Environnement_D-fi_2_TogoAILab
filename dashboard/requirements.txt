@@ -1,0 +1,8 @@
+# Dépendances d'exécution du tableau de bord uniquement.
+# (Notebooks et génération des rapports : requirements.txt à la racine du dépôt.)
+
+streamlit==1.62.0     # version testée ; les styles CSS sont calés dessus
+pandas>=2.2,<3        # pandas 3 impose pyarrow -> on reste en 2.x
+numpy
+plotly>=5.18
+shapely>=2            # centroïdes des forêts pour la carte
